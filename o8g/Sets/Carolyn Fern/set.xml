@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Carolyn Fern" id="3419ba6e-016f-449e-95d5-0c7018f84703" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="abb161ba-cc3d-4d5b-aaa9-bed81869d928" name="Carolyn Fern" size="InvestigatorCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Psychologist"/>
+            <property name="Traits" value="Medic. Scholar."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Willpower" value="3"/>
+            <property name="Intellect" value="5"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="6"/>
+            <property name="Sanity" value="9"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After you heal 1 or more horror from an investigator or Ally asset: Discover 1 clue at your location. (Limit once per round.)&#10;ε effect: +1. Heal 1 horror from an investigator at your location."/>
+	    <alternate name="Carolyn Fern" size="InvestigatorCard" type="B">
+	      <property name="Subtitle" value="The Psychologist"/>
+	      <property name="Type" value="Investigator"/>
+	      <property name="Class" value="Seeker"/>
+	      <property name="Unique" value="ο"/>
+	      <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Seeker cards (λ) level 0-5, Neutral cards level 0-5.&#10;Deckbuilding Requirements (do not count toward deck size): Experimental Psychology, Unbroken Web, 1 random basic weakness."/>
+	    </alternate>
+        </card>
+        <card id="b568ec4b-7b6b-4424-9624-9fbd522dfe63" name="Experimental Psychology">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="From Mind to Behavior"/>
+            <property name="Traits" value="Item. Tome. Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Carolyn Fern deck only.&#10;η: Test έ (2). If you succeed, heal 1 horror from an investigator or Ally asset at your location.&#10;ι After you heal horror from an investigator, exhaust Experimental Psychology: That investigator gets +2 skill value to their next skill test this round."/>
+        </card>
+        <card id="90f37df7-19ea-4366-a168-38c0f965d3e4" name="Unbroken Web">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Terror. Dreamlands."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put this card into play in your threat area.&#10;ι When you would discover any number of clues: Place that much horror on Unbroken Web, instead. Then, discard this card if there is 4 or more horror on it.&#10;Forced - When the game ends or you are eliminated: You earn 2 fewer experience."/>
+        </card>
+        <card id="cbf81861-3eb7-4be5-bfa6-f3d17647e7b7" name="Lethal Curiosity">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Test ά (4). For each point you fail by, you must either take 1 damage or place 1 of your clues on your location."/>
+        </card>
+        <card id="4665d383-8fc0-4753-a115-66ee55a4eaa0" name="Dreamer&apos;s Chronicle">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tome."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Uses (4 secrets).&#10;η Spend 1 secret: Investigate (έ). The first card you commit to this investigation gains ΰ. If you succeed, you may take 1 horror to discover 1 additional clue at your location."/>
+        </card>
+        <card id="5be6e29e-2538-4826-a614-a46f89f0eddd" name="Occult Records">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tome. Occult."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Uses (3 secrets).&#10;θ During your turn, spend 1 secret and exhaust Occult Records: Heal 2 horror from an investigator at your location. Then, test ά (2). If you fail, discard 1 card at random from your hand."/>
+        </card>
+        <card id="52382af9-36fb-4f85-87c4-daa0cebd9812" name="Private Practice">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Profession."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Text" value="Limit 1 per investigator.&#10;ι After you heal 1 or more horror, exhaust Private Practice: Gain 1 resource."/>
+        </card>
+        <card id="518926d2-f2a2-4e24-aaf1-e520c8db0627" name="Psychology Student">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Miskatonic."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="ι After you play Psychology Student: Heal 2 horror from an investigator or Ally asset at your location."/>
+        </card>
+        <card id="446411e9-806a-44a2-9992-159a8c5ca712" name="Scroll of the Pharaohs">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Untranslated"/>
+            <property name="Traits" value="Item. Relic. Tome."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Uses (4 secrets).&#10;η Spend 1 secret and exhaust Scroll of the Pharaohs: Deal 1 horror to an investigator or Ally asset at your location. Then, if there are no secrets on Scroll of the Pharaohs, discard it, draw 3 cards, and record &quot;you have unearthed the secrets of the Pharaohs&quot; in your campaign log."/>
+        </card>
+        <card id="9047a872-b614-4280-86c6-613f110092b7" name="University Archivist">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Miskatonic."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="You have 1 additional hand slot, which can only be used to hold a Tome asset.&#10;ι After University Archivist enters play: Search the top 6 cards of your deck for a Tome asset and add it to your hand. Shuffle your deck."/>
+        </card>
+        <card id="aed66466-a9f5-4f7c-a9dd-c914ff849a12" name="Caustic Reaction">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Text" value="Fight (έ). You get +1 έ for this attack. If you control 2 or more clues, this attack deals +1 damage."/>
+        </card>
+        <card id="70697786-8174-4df0-a0a6-8a48384a2722" name="Unflappable">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Text" value="Evade (ί). You get +2 ί for this evasion. If you succeed and you control 2 or more clues, heal 1 horror."/>
+        </card>
+        <card id="e4bba54a-7bc5-4961-9ae0-2d92d894233b" name="Preposterous Sketches">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Text" value="Play only if there is a clue on your location.&#10;Draw 3 cards."/>
+        </card>
+        <card id="52227374-ce71-47d8-a747-8ad87c30ed5f" name="Psychoanalysis">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έΰ"/>
+            <property name="Text" value="Choose an investigator at your location and reveal the top 3 cards of their deck. That investigator may choose to either draw 1 revealed card and shuffle the rest into their deck, or heal 2 horror and return the revealed cards to the top of their owner&apos;s deck in any order."/>
+        </card>
+        <card id="ccb11a89-9db6-4a9c-8c2d-5fec507d71a5" name="De-Escalate">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Text" value="Parley. Choose an enemy at your location. Heal horror equal to that enemy&apos;s horror value."/>
+        </card>
+        <card id="bc39e019-ba58-425b-9c26-596f4174e8db" name="Insidious Truths">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Cursed."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Text" value="As an additional cost to play Insidious Truths, you may discard up to 2 cards from hand.&#10;Fight (ή). For each card discarded as part of this card&apos;s cost, you get +2 ή and deal +1 damage for this attack."/>
+        </card>
+        <card id="8107d5ab-e5a5-4eec-af0c-845a687e5d93" name="Deduction">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Text" value="If this skill test is successful while investigating a location, discover 1 additional clue at that location."/>
+        </card>
+        <card id="d9ae23a7-a10e-4372-88eb-dd65ae5e621a" name="Establish Motive">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="If this skill test is successful, the performing investigator searches the top 6 cards of their deck for an Insight event, draws it, and shuffles their deck."/>
+        </card>
+        <card id="e7d62393-8d50-4a90-a671-9a62083e2d74" name="Literary Analysis">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Text" value="If this skill test is successful, replenish 1 secret on a Tome asset at your location."/>
+        </card>
+        <card id="329a86fb-37ec-43b9-9caf-100c3a9ac467" name="Magnifying Glass">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Fast.&#10;You get +1 έ while investigating.&#10;θ If there are no clues on your location: Return Magnifying Glass to your hand."/>
+        </card>
+        <card id="c474ab9c-8670-4677-8995-626fc4c48a5d" name="Unflappable">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="έίΰ"/>
+            <property name="Text" value="Evade (ί). You get +3 ί for this evasion. If you succeed, heal 2 horror from among cards you control."/>
+        </card>
+        <card id="7cee05bf-bdc1-4f72-b15b-6e005eaae3f4" name="Typewriter">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Text" value="Uses (3 secrets). If there are no secrets on Typewriter, discard it.&#10;Secrets on Typewriter may be spent as if they were on Tome assets you control."/>
+        </card>
+        <card id="58fc6955-f3a8-42c9-a644-6523197606fb" name="Caustic Reaction">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="έήή"/>
+            <property name="Text" value="Fight (έ). You get +2 έ and deal +1 damage for this attack. If you succeed and you control 2 or more clues, this attack deals +2 damage instead."/>
+        </card>
+        <card id="d6baaddb-5287-4bbe-9844-4c69f361be91" name="Hypnotize">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Text" value="Parley (έ). You get +2 έ for this parley. Choose a non-Elite enemy at your location. This test&apos;s difficulty is equal to that enemy&apos;s remaining health. If you succeed, shuffle that enemy into the encounter deck."/>
+        </card>
+        <card id="8a91de1c-1245-4057-95d2-d00def79524a" name="Deduction">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced. Expert."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Text" value="If this skill test is successful while investigating a location, discover 1 additional clue at that location (2 additional clues instead if it succeeds by 2 or more)."/>
+        </card>
+        <card id="fe737bdd-282e-4c4e-88c9-1d96dbefffb1" name="Autopsy Report">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tome. Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="ι After an enemy at your location is defeated, exhaust Autopsy Report: Investigate (έ). You get +X έ for this investigation, where X is the defeated enemy&apos;s printed health (to a maximum of +5)."/>
+        </card>
+        <card id="884d79a1-474e-49d5-8649-1be9071a76f5" name="Sharp Rhetoric">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Text" value="Starting. (You may begin the game with 1 copy of a starting card in your opening hand.)&#10;θ Spend 1 resource: You get +1 έ for this skill test (+2 έ instead if this is an investigation or parley).&#10;θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is an investigation or parley)."/>
+        </card>
+        <card id="bc3a2c25-626a-471b-994a-a0afdccf2d48" name="Psychoanalysis">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Science."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Text" value="One at a time, each investigator at your location reveals the top 3 cards of their deck, draws 1 of those cards, shuffles the remaining cards into their deck, and heals 2 horror."/>
+        </card>
+        <card id="c15e19d5-d1df-464d-a206-a42098cd87b0" name="Scroll of the Pharaohs">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Words of Bast"/>
+            <property name="Traits" value="Item. Relic. Tome."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="4"/>
+            <property name="Skill Icons" value="άΰΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Researched. Uses (4 secrets).&#10;η Take 1 horror and spend 1 or 2 secrets: For each secret you spent as part of this ability&apos;s cost, reveal 3 cards from the top of the encounter deck. Choose and discard 1 non-peril, non-Elite card among them, then return the rest to the top of the encounter deck in any order."/>
+        </card>
+        <card id="79e8053c-08b6-4b2d-8cd9-529d6709b791" name="Scroll of the Pharaohs">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Words of Ra"/>
+            <property name="Traits" value="Item. Relic. Tome."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="4"/>
+            <property name="Skill Icons" value="έΰΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Researched. Uses (4 secrets).&#10;η Take 1 horror and spend 1 or 2 secrets: Fight (έ). You get +3 έ for this attack. If you succeed, this attack deals +1 damage for each secret you spent as part of this ability&apos;s cost."/>
+        </card>
+        <card id="7c9f9174-db66-41ba-8aee-51782c4b445f" name="Scroll of the Pharaohs">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Words of Set"/>
+            <property name="Traits" value="Item. Relic. Tome."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="4"/>
+            <property name="Skill Icons" value="έΰΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Researched. Uses (4 secrets).&#10;η Take 1 horror and spend 1 or 2 secrets: Investigate (έ). You get +3 έ for this investigation. If you succeed, discover 1 additional clue at your location for each secret you spent as part of this ability&apos;s cost."/>
+        </card>
+        <card id="42be31e5-1598-4835-8a00-39f0e264ef00" name="Commune with the Cosmos">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="5"/>
+            <property name="Skill Icons" value="έέΰ"/>
+            <property name="Text" value="When you play Commune with the Cosmos, you may take up to 3 horror.&#10;Investigate (έ). You get +2 έ for this investigation. If you succeed, discover X additional clues at your location, where X is the amount of horror on you (to a maximum of 4 additional clues)."/>
+        </card>
+	<card id="241056a3-d0e0-4aed-966b-040540c65406" name="Carolyn Fern" size="MiniCard">
+	  <property name="Card Number" value="901"/>
+	  <property name="Quantity" value="1"/>
+	  <property name="Type" value="Mini"/>
+	  <property name="Class" value="Seeker"/>
+	  <alternate name="Carolyn Fern" size="MiniCard" type="B">
+       	    <property name="Type" value="Mini"/>
+       	    <property name="Class" value="Seeker"/>
+	  </alternate>
+	</card>
+
+
+    </cards>
+</set>

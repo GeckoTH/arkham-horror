@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Miguel de la Cruz" id="f4ac49fe-1d52-4d83-b830-75c9d106c9c8" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="400e4ba1-5930-48d5-b07b-7b7abc80765d" name="Miguel de la Cruz" size="InvestigatorCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Rancher"/>
+            <property name="Traits" value="Hunter. Warden."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Willpower" value="3"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Sanity" value="8"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You may take an additional action during your turn, which may only be used to play an event.&#10;ε effect: +1. You may add a Trick or Trap card in your discard pile to your hand."/>
+            <alternate name="Miguel de la Cruz" size="InvestigatorCard" type="B">
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Survivor cards (ξ) level 0-5, Neutral cards level 0-5.&#10;Deckbuilding Requirements (do not count toward deck size): Miguel&apos;s Knapsack, Feline Hybrid, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="c561bceb-2bd4-4ad8-aa16-266feea32fde" name="Miguel&apos;s Knapsack">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Slot" value="Body"/>
+            <property name="Health" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Miguel de la Cruz deck only.&#10;ι When you play an event, exhaust Miguel&apos;s Knapsack: Either play that event at a connecting location as if you were at that location, or draw 1 card."/>
+        </card>
+        <card id="3a77c0d3-6285-4b2a-9c67-386e32800638" name="Feline Hybrid">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Creature. Mutated."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Elusive. Hunter. Prey (Miguel de la Cruz only).&#10;Feline Hybrid is immune to player card effects."/>
+        </card>
+        <card id="ae5600f3-fcca-4f98-b172-b721d9ede962" name="Blood Drinker">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Hunter. Retaliate.&#10;Forced - After Blood Drinker attacks: Heal 1 damage from it."/>
+        </card>
+        <card id="430e510d-ef0f-4de6-9cc3-220f8eb4b3ae" name="Daniel Jameson">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Seasoned Hunter"/>
+            <property name="Traits" value="Ally. Hunter."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ί.&#10;ι After you fail an attack or evasion, exhaust Daniel Jameson: Attempt that skill test again, with +1 skill value."/>
+        </card>
+        <card id="eb5b72fe-2069-47df-ae03-7f97fe3bc3d0" name="Hunting Dog">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Creature."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="ι When an enemy enters play, exhaust Hunting Dog: Move once toward that enemy&apos;s location."/>
+        </card>
+        <card id="f1537769-d238-4181-aa28-ea0c68d473c1" name="Loner">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Condition."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Text" value="Limit 1 per investigator.&#10;θ During your turn, exhaust Loner: Move to an empty connecting location."/>
+        </card>
+        <card id="3313a415-d7e8-4096-9581-823ba67fe7e4" name="Old Compass">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="η: Investigate (έ). Your location gets -1 shroud for this investigation. If you fail, you may exhaust Old Compass to attempt this skill test again."/>
+        </card>
+        <card id="a0d00e5d-2f47-4c88-9ea9-9a412a46fac2" name="Pocketknife">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Weapon. Melee."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="η: Fight (ή or ί). You get +1 skill value for this test. If this attack defeats an enemy, you may exhaust Pocketknife to gain 1 resource."/>
+        </card>
+        <card id="19938472-5e8a-4edf-b38d-c86a46baf90d" name="Rabbit&apos;s Foot">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Text" value="ι After you fail a skill test, exhaust Rabbit&apos;s Foot: Draw 1 card."/>
+        </card>
+        <card id="5eee3055-6980-4ace-bdeb-0881a9ffce8b" name="Same Old Thing">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Condition."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Text" value="Uses (5 supplies). If there are no supplies on Same Old Thing, discard it.&#10;You may spend supplies on Same Old Thing as resources to pay for events played by any investigator at your location."/>
+        </card>
+        <card id="23339a94-723c-4d3c-8fea-23cb84e1379e" name="Decoy Trap">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trap. Trick."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Text" value="Fast. Attach to your location. Limit 1 Trap per location.&#10;ι After an enemy enters attached location, exhaust Decoy Trap: Evade (έ or ί). Evade that enemy. You get +1 skill value for this evasion. If this test succeeds, you may discard Decoy Trap to move to this location. (You may trigger this ability from any location.)"/>
+        </card>
+        <card id="e40b84b2-e170-4407-ac08-54a2a0012950" name="Glassing">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Trap."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έίΰ"/>
+            <property name="Text" value="Fast. Attach to your location. Limit 1 Trap per location.&#10;ι After an enemy enters attached location, exhaust Glassing: Investigate (έ or ί). Investigate attached location. You get +1 skill value for this investigation. If you succeed, you may discard Glassing to discover 1 additional clue at this location. (You may trigger this ability from any location.)"/>
+        </card>
+        <card id="9f81e841-038a-40b6-9afc-1a224291408a" name="Guerrilla Tactics">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Text" value="Fight (ή) or Evade (ί). You get +1 skill value for this test and you may target an enemy at a connecting location as if you were engaged with that enemy."/>
+        </card>
+        <card id="eda9d9d0-42a9-4d30-b5f9-fe1876707dc5" name="Hidden Shelter">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Supply. Trick."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Attach to your location. Limit 1 per location.&#10;ι When the round ends, each investigator at this location may choose one of the following: Draw 1 card, gain 1 resource, heal 1 damage, or heal 1 horror.&#10;Forced - After an enemy enters this location: Discard Hidden Shelter."/>
+        </card>
+        <card id="b54f6ec5-fd46-4342-b7df-64d42833c48d" name="Lie in Wait">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trap."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Text" value="Fast. Attach to your location. Limit 1 Trap per location.&#10;ι After an enemy enters this location, exhaust Lie in Wait: Fight (ή or ί). Fight that enemy. You get +1 skill value for this attack. If you succeed, you may discard Lie in Wait for this attack to deal +1 damage. (You may trigger this ability from any location.)"/>
+        </card>
+        <card id="3abb9499-f31d-4d7d-8112-5c0021922bd2" name="Stalk Prey">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Text" value="Search the top 9 cards of the encounter deck for an enemy, draw it, and shuffle the encounter deck. Then, draw 1 card and discover 1 clue at your location. If that enemy is not at your location, you may move once toward its location."/>
+        </card>
+        <card id="8db975ea-4b27-4e90-b674-9f763ecd4261" name="Do-or-Die">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άέί"/>
+            <property name="Text" value="If this skill test is successful, choose a ξ asset or event in your discard pile and add it to your hand."/>
+        </card>
+        <card id="2c9bae8c-e6e9-4c55-991a-b505590d4988" name="On the Brink">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Gambit. Desperate."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test fails, return each other card committed to this test to its owner&apos;s hand."/>
+        </card>
+        <card id="c901b437-32a2-4ff1-8010-f051f6917406" name="Extra Rations">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Supply."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Uses (4 supplies). If there are no supplies on Extra Rations, discard it.&#10;θ Spend 1 supply and exhaust Extra Rations: Heal 1 damage from your investigator or an Ally asset you control."/>
+        </card>
+        <card id="be483fa7-e686-4416-a66f-6e12dc6dc362" name="Field Dressing">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spirit."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Text" value="Fast. Play after a Creature or Monster enemy at your location is defeated.&#10;Heal up to 3 damage from among investigators and/or Ally assets at your location."/>
+        </card>
+        <card id="4b103449-b029-495f-8bd2-2553640f0ca9" name="Rough">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="ήΰ"/>
+            <property name="Text" value="For every 2 damage on you (rounded up), Rough gains ΰ."/>
+        </card>
+        <card id="b6a97809-a22a-4b71-a5f8-c03f4488c35e" name="Canteen">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Text" value="Uses (3 supplies).&#10;θ Spend 1 supply and exhaust Canteen: Heal 2 horror."/>
+        </card>
+        <card id="2acf4951-5249-41b9-b370-d69ec08712ed" name="Hunter&apos;s Instinct">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Text" value="Limit 1 per investigator. Uses (3 supplies). If there are no supplies on Hunter&apos;s Instinct, discard it.&#10;ι After you engage an enemy, spend 1 supply and exhaust Hunter&apos;s Instinct: Add a level 0-2 event in your discard pile to your hand."/>
+        </card>
+        <card id="ae23de09-4fb3-4eec-b46b-c4596a4ef788" name="Winchester Model 52">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Text" value="Uses (2 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +3 ή and deal +1 damage for this attack.&#10;η Discard Winchester Model 52: Fight (ή). You get +3 ή for this attack. If you succeed, automatically evade the targeted enemy."/>
+        </card>
+        <card id="d2b4da28-8597-41b0-b129-581a161b6387" name="Guerrilla Tactics">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Text" value="Fight (ή) or Evade (ί). You get +2 skill value for this test and you may target an enemy at a connecting location as if you were engaged with that enemy. If you succeed, deal 1 damage to that enemy (in addition to its standard damage)."/>
+        </card>
+        <card id="d0828be4-e146-40b4-b1c7-7555be145d71" name="Respite">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spirit."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Text" value="Play only if there are no enemies at your location.&#10;Choose up to 3 level 0 event and/or skill cards in your discard pile and shuffle them into your deck. Draw 1 card."/>
+        </card>
+        <card id="1a529578-eabc-4412-ab2a-3a8682a61dc4" name="Rope Trap">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trap. Trick."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Text" value="Attach to your location. Limit 1 Trap attached.&#10;ι When an enemy enters attached location, exhaust Rope Trap: Deal 1 damage to that enemy. Reveal a random token from the chaos bag. If a α or [auto_fail] token is revealed, discard Rope Trap. (You may trigger this ability from any location.)"/>
+        </card>
+        <card id="657c8eb2-2bcb-443d-b4a6-71d1d6073420" name="Levelheaded">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άίΰ"/>
+            <property name="Text" value="Starting. (You may begin the game with 1 copy of a starting card in your opening hand.)&#10;θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this test is on a scenario card).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this test is on a scenario card)."/>
+        </card>
+        <card id="ac528f44-1890-4105-b077-d4c4e8553034" name="Longbow">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Ranged."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Text" value="Uses (1 arrow).&#10;η Spend 1 arrow: Fight (ί). You get +2 ί and deal +2 damage for this attack. This attack ignores the aloof keyword.&#10;η: Replenish 1 arrow on Longbow."/>
+        </card>
+        <card id="3fcfc877-16fb-4db8-9371-1a6c8e96e31f" name="Makeshift Bomb">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trap."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Text" value="Attach to your location. Limit 1 Trap attached.&#10;ι After an enemy or investigator enters attached location, discard Makeshift Bomb: Deal 3 damage to each enemy and investigator at that location. (You may trigger this ability from any location.)"/>
+        </card>
+        <card id="6262f4bf-9ed8-4928-b5ad-84aab95e19da" name="Timely Intervention">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ΰΰΰ"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;You may commit Timely Intervention from your hand after revealing chaos tokens during a skill test you are performing."/>
+        </card>
+	<card id="5ca862d8-fa53-49ac-81e7-d8bf3c727435" name="Miguel de la Cruz" size="MiniCard">
+	  <property name="Card Number" value="901"/>
+	  <property name="Quantity" value="1"/>
+	  <property name="Type" value="Mini"/>
+	  <property name="Class" value="Survivor"/>
+	  <alternate name="Miguel de la Cruz" size="MiniCard" type="B">
+	    <property name="Type" value="Mini"/>
+	    <property name="Class" value="Survivor"/>
+	  </alternate>
+	</card>
+
+
+    </cards>
+</set>

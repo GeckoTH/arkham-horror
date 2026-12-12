@@ -1,0 +1,1418 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Core Set 2026" id="fc331184-c941-40cd-8367-059ee39feeb6" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="b3f8eb98-403b-47e6-8f92-3888dc7ae300" name="Daniela Reyes" size="InvestigatorCard">
+            <property name="Card Number" value="1a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Mechanic"/>
+            <property name="Traits" value="Warden. Worker."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Willpower" value="3"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="5"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="9"/>
+            <property name="Sanity" value="5"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After an enemy attacks an investigator at your location: Fight that enemy (using either a basic fight action or a Fight ability on a card). (Limit once per round.)&#10;ε effect: +1. Deal 1 damage to an enemy at your location."/>
+            <alternate name="Daniela Reyes" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="1b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Mechanic"/>
+                <property name="Class" value="Guardian"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Guardian cards (κ) level 0–5, Survivor cards (ξ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Daniela&apos;s Wrench, In Harm&apos;s Way, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="a34e23cd-2425-433d-8e60-85fb43a2b014" name="Daniela&apos;s Wrench">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="New and Improved"/>
+            <property name="Traits" value="Item. Tool. Weapon. Melee."/>
+            <property name="Skill Icons" value="ήΰ"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Combat" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Daniela Reyes deck only.&#10;θ Exhaust Daniela&apos;s Wrench: Choose an enemy at your location. That enemy engages you and makes an immediate attack.&#10;η: Fight (ή). You get +2 ή for this attack. If this enemy attacked you this round, this attack deas +1 damage."/>
+        </card>
+        <card id="6bfdb6f5-015a-4f9f-ba6a-0fdcb0166063" name="In Harm&apos;s Way">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put In Harm&apos;s Way into play in your threat area.&#10;As an additional cost for you to play an event, take 1 horror.&#10;Forced – After you dea damage to an enemy: Take 1 damage and place 1 damage on In Harm&apos;s Way. If there is 3 or more damage on this card, discard it.&#10;Forced – When the game ends: Suffer 1 physical trauma"/>
+        </card>
+        <card id="f7012563-579f-4ebd-abfe-05bae65710f2" name="Joe Diamond" size="InvestigatorCard">
+            <property name="Card Number" value="4a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Private Investigator"/>
+            <property name="Traits" value="Detective."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Willpower" value="2"/>
+            <property name="Intellect" value="4"/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="7"/>
+            <property name="Sanity" value="7"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After you successfully investigate: Draw 1 card. (Limit once per round.)&#10;ε effect: +1. If you succeed, draw 1 card and gain 1 resource."/>
+            <alternate name="Joe Diamond" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="4b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Private Investigator"/>
+                <property name="Class" value="Seeker"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Seeker cards (λ) level 0–5, Guardian cards (κ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Detective&apos;s Intuition, Dead Ends, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="552dfd25-30de-441a-ad37-8b4e6633e177" name="Detective&apos;s Intuition">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Joe Diamond deck only.&#10;Gain 2 resources and heal 1 damage or 1 horror.&#10;ι After you draw Detective&apos;s Intuition during your turn: Reveal it and draw 2 additional cards."/>
+        </card>
+        <card id="d849d673-d106-46a8-9858-10e0ae0bd1b3" name="Dead Ends">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Event"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Blunder."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="5"/>
+            <property name="Text" value="Forced – When you search your deck and Dead Ends is among the searched cards: Draw it, cancel the effects of the search, and shuffle your deck.&#10;Forced – When the game ends or you are eliminated, if this card is in your hand: You earn 2 fewer experience."/>
+        </card>
+        <card id="18f4080e-11b2-43bf-aa94-e1fe2c8d7a2f" name="Trish Scarborough" size="InvestigatorCard">
+            <property name="Card Number" value="7a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Former Spy"/>
+            <property name="Traits" value="Agency. Criminal."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Willpower" value="2"/>
+            <property name="Intellect" value="4"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Sanity" value="6"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You may take an additional action during your turn, which can only be used to evade.&#10;ε effect: +0. After this test resolves, you may disengage from each enemy and move to a connecting location."/>
+            <alternate name="Trish Scarborough" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="7b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Former Spy"/>
+                <property name="Class" value="Rogue"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Rogue cards (ν) level 0–5, Seeker cards (λ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Covert Ops, Black Chamber Operative, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="efc722bf-71fd-42ab-961b-64a28a249764" name="Covert Ops">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="In the Shadows"/>
+            <property name="Traits" value="Talent. Illicit."/>
+            <property name="Skill Icons" value="έίΰ"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Trish Scaborough deck only.&#10;ι After you evade an enemy, exhaust Covert Ops: Either draw 1 card, or move to a connecting location.&#10;"/>
+        </card>
+        <card id="d2c05d68-944c-430b-81b8-af544fe2ca81" name="Black Chamber Operative">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Humanoid. Coterie."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Hunter. Prey (Trish Scaborough only).&#10;Forced – After you evade Black Chamber Operative: Place 1 of your clues on your location. If you cannot, this enemy readies, engages you, and makes an immediate attack."/>
+        </card>
+        <card id="e3f96708-97b6-48e1-a26b-c4bb4e96905d" name="Dexter Drake" size="InvestigatorCard">
+            <property name="Card Number" value="10a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Magician"/>
+            <property name="Traits" value="Performer. Sorcerer."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Willpower" value="5"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="6"/>
+            <property name="Sanity" value="8"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After you play an asset: Either return another non-story asset you control to your hand, or play a different asset from your hand (paying its cost). (Limit once per round.)&#10;ε effect: +1. You may return a non-story asset at your location to its owner&apos;s hand."/>
+            <alternate name="Dexter Drake" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="10b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Magician"/>
+                <property name="Class" value="Mystic"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Mystic cards (μ) level 0–5, Rogue cards (ν) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): &quot;For my next trick...&quot;, The Necronomicon (Drake Translation), 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="3f5db02a-6326-427e-95f2-571b810bd8b5" name="&quot;For my next trick...&quot;">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Trick."/>
+            <property name="Skill Icons" value="άίΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Dexter Drake deck only.&#10;Search your deck for a Spell or Item asset and play it, reducing its cost by 2 (shuffle your deck). This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="6fe2dbe0-2023-4dfc-a633-171754bc518e" name="The Necronomicon">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Subtitle" value="Drake Translation"/>
+            <property name="Traits" value="Item. Tome. Cursed."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Revelation – Put The Necronomicon into play in your threat area. It cannot leave play except by the η ability below.&#10;You cannot play assets or trigger abilities on other assets you control.&#10;η: Test ά (5). If you succeed, discard The Necronomicon. If you fail, shuffle it into your deck and take 1 horror."/>
+        </card>
+        <card id="21462f51-ec45-4243-9562-585445be1ee0" name="Isabelle Barnes" size="InvestigatorCard">
+            <property name="Card Number" value="13a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Returned"/>
+            <property name="Traits" value="Chosen. Hunter."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Willpower" value="4"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="5"/>
+            <property name="Sanity" value="9"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="θ During a skill test you are perfroming, take 1 direct horror: Commit an eligible skill from your discard pile to this test. After this test resolves, shuffle that card into your deck. (Limit once per round.)&#10;ε effect: +1. If you succeed, heal 1 horror."/>
+            <alternate name="Isabelle Barnes" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="13b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Returned"/>
+                <property name="Class" value="Survivor"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Survivor cards (ξ) level 0–5, Mystic cards (μ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Isabelle&apos;s Twin .45s, Breaking Point, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="24e7b3fc-0052-43f7-b1b3-f72be556a236" name="Isabelle&apos;s Twin .45s">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Loaded with Vengeance"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="4"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Isabellle Barnes deck only. Uses (6 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +1 ή and deal +1 damage for this attack.&#10;ι After you resolve the above ability, spend 1 ammo and exhaust Isabelle&apos;s Twin .45s: Fight (ί). You get +1 ί and deal +1 damage for this attack."/>
+        </card>
+        <card id="a8c0583a-0390-4907-9f0a-44518f9ae5ff" name="Breaking Point">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Hardship."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Take 1 direct damage. Then, if you have 6 or fewer remaining sanity, take 1 direct damage. Then, if you have 3 or fewer remaning sanity, take 1 direct damage."/>
+        </card>
+        <card id="a487ce13-b5f6-47a8-999d-4e77a264ecdd" name="Bodyguard">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Combat" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="Bodyguard may be assigned damage dealt to other investigators at your location.&#10;ι When Bodyguard is defeated: Deal 1 damage to an enemy at your location."/>
+        </card>
+        <card id="18bc576f-4328-4551-ac43-f6c64ec00fcc" name="Endurance">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 ή for this skill test (+2 ή instead if this is an attack or evasion).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is an attack or evasion)."/>
+        </card>
+        <card id="fed0c721-1213-487c-9c12-c798c6bf84b2" name="Logan Hastings">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Bounty Hunter"/>
+            <property name="Traits" value="Ally. Hunter."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Combat" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ή.&#10;ι After you defeat an enemy, exhaust Logan Hastings: Gain 1 resource."/>
+        </card>
+        <card id="2d9600de-85b4-4392-bf67-c0c036e2bcb3" name="M1911">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (4 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +1 ή and deal +1 damage for this attack."/>
+        </card>
+        <card id="ffe051a3-0fd2-4526-b4fc-8a47a2ec4b67" name="Machete">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +1 ή for this attack. If the attacked enemy is the only enemy engaged with you, you may exhaust Machete to deal +1 damage for this attack."/>
+        </card>
+        <card id="0eb07f2b-bcf1-49cc-8cfd-eb0cf8483fa7" name="Resilience">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+        </card>
+        <card id="417742f4-f33e-4626-97ed-3e83e1df3bae" name="Lesson Learned">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Spirit."/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Fast. Play after an enemy attacks you:&#10;Discover 1 clue at your location."/>
+        </card>
+        <card id="ca8f38a5-0e2b-456d-8b9d-eb1dd50a1e06" name="Right Tool for the Job">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Search the top 9 cards of your deck for a Tool or Weapon asset and add it to your hand. Shuffle your deck."/>
+        </card>
+        <card id="13733959-7f6b-4565-9b82-353e486a8df5" name="Scene of the Crime">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Bold."/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Play only as your first action.&#10;Discover 1 clue at your location (2 clues instead if there is an enemy at that location). This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="f2549985-7b81-4f68-9c20-10d742ad9e86" name="Vicious Blow">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="If this skill test is successful during an attack, that attack deas +1 damage."/>
+        </card>
+        <card id="e474c0ca-5f3e-487d-8fab-96f2601c79c2" name="Counterattack">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spirit. Tactic."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play when an enemy attacks an investigator at your location (before resolving that attack).&#10;Cancel that attack. Deal 1 damage to that enemy."/>
+        </card>
+        <card id="151d5667-79df-47ef-a003-bf7384e5919b" name="Bodyguard">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally."/>
+            <property name="Skill Icons" value="ήΰ"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="2"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Bodyguard may be assigned damage dealt to other investigators at your location.&#10;ι When Bodyguard is defeated: Deal 2 damage to an enemy at your location."/>
+        </card>
+        <card id="7ec3236f-6e9d-4eea-b200-98ad3c3d692a" name="Sledgehammer">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Weapon. Melee."/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Combat" value="2"/>
+            <property name="Text" value="η: Fight (ή). This attack deals +1 damage.&#10;ηη: Fight (ή). You get +3 ή for this attack. If you succeed, you may exhaust Sledgehammer for this attack to deal +2 damage."/>
+        </card>
+        <card id="cefcc8f5-2470-481a-be05-40935d0f2637" name="Winchester Model 12">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item .Weapon. Firearm."/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="5"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Combat" value="2"/>
+            <property name="Text" value="Uses (3 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +3 ή for this attack. If you succeed, this attack deals +1 damage for each point you succeed by (to a maximum of +4). If you fail and would deal damage to another investigator, this attack deas 1 damage for each point you fail by (to a maximum of 5 damage)."/>
+        </card>
+        <card id="f7ba18ce-096a-4c1c-a87d-c2146ddf0db1" name="Dorothy Simmons">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Straight-A Student"/>
+            <property name="Traits" value="Ally. Miskatonic."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Intellect" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 έ.&#10;ι After you successfully investigate by exactly 1 or 3, exhaust Dorothy Simmons: Gain 1 resource."/>
+        </card>
+        <card id="ada41da3-1c7f-43ec-b482-74490515dc5d" name="Fingerprint Kit">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Uses (3 supplies).&#10;η Exhaust Fingerprint Kit and spend 1 supply: Investigate (έ). You get +1 έ for this investigation. If you succeed, discover 1 additional clue at your location."/>
+        </card>
+        <card id="06d9271a-9062-4212-8f01-20f01d224e9f" name="Laboratory Assistant">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Miskatonic. Science."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="2"/>
+            <property name="Text" value="Your maximum hand size is increased by 2.&#10;ι After you play Laboratory Assistant: Draw 2 cards."/>
+        </card>
+        <card id="fce063a9-aaf8-497f-a30e-c31d1ef7ba53" name="Local Map">
+            <property name="Card Number" value="33"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (4 secrets).&#10;η Spend 1 secret: Investigate (έ). Investigate a revealed connecting location. If you succeed, you may exhaust Local Map to move to that location."/>
+        </card>
+        <card id="a4f964eb-53a8-4e1f-a658-29724474c4b3" name="Magnifying Glass">
+            <property name="Card Number" value="34"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Fast.&#10;You get +1 έ whie investigating."/>
+        </card>
+        <card id="58ad6d0b-6a9b-4d52-85b2-fb5734927927" name="Sharp Rhetoric">
+            <property name="Card Number" value="35"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 έ for this skill test (+2 έ instead if this is an investigation or parley).&#10;θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is an investigation or parley)."/>
+        </card>
+        <card id="019c418f-3e5b-4917-9321-9d75e47c8886" name="Gather Intel">
+            <property name="Card Number" value="36"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play when an enemy enters your location.&#10;Draw 2 cards."/>
+        </card>
+        <card id="9530508c-f37f-4acb-95e7-baef87b78b79" name="Through the Cracks">
+            <property name="Card Number" value="37"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Trick."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Evade (ί). You get +1 ί for this evasion for each clue you control (to a maximum of +3). If you succeed, you may disengage from each enemy engaged with you and move to a revealed connecting location."/>
+        </card>
+        <card id="aa7df2ff-4348-4260-bd49-218e4e4a4529" name="Working a Hunch">
+            <property name="Card Number" value="38"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Discover 1 clue at your location.."/>
+        </card>
+        <card id="4bd08987-a634-476f-a22a-0fd36afcb974" name="Deduction">
+            <property name="Card Number" value="39"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="If this skill test is successful while investigating a location, discover 1 additional clue at that location."/>
+        </card>
+        <card id="811356af-dc5f-4e37-9b8f-2d0effa931b9" name="Mysterious Grimoire">
+            <property name="Card Number" value="40"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tome."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="2"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Uses (4 secrets).&#10;θ During your turn, spend 1 or 2 secrets and exhaust Mysterious Grimoire: Search the top 3 cards (or 6 cards instead if you spent 2 secrets) of your deck for a card and draw it. If 1 or more weaknesses are among the searched cards, draw them as well. Shuffle your deck."/>
+        </card>
+        <card id="cc1e16a3-132d-42ce-87c7-8079d539e0dd" name="Through the Cracks">
+            <property name="Card Number" value="41"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Trick."/>
+            <property name="Skill Icons" value="ίΰ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Evade (ί). You get +2 ί for this evasion for each clue you control (to a maximum of +6). If you succeed, you may disengage from each enemy engaged with you and move to a revealed connecting location."/>
+        </card>
+        <card id="75b0a03d-d433-417f-98d7-e1751ee133a7" name="Studious">
+            <property name="Card Number" value="42"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You begin each game with 1 additional card in your opening hand."/>
+        </card>
+        <card id="0a03d067-fdf9-4aa0-8bf3-7eb9db27a271" name="Unbridled Knowledge">
+            <property name="Card Number" value="43"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έέΰ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="5"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Reveal the top 5 cards of your deck (8 cards instead if you control 2 or more clues). Draw 3 of them and place the rest of those cards on the top and/or bottom of your deck in any order."/>
+        </card>
+        <card id="84588194-701b-41ad-acc7-f3a805ac8a5b" name="Lucky Cigarette Case">
+            <property name="Card Number" value="44"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Willpower" value="1"/>
+            <property name="Text" value="ι After you succeed at a skill test by 2 or more, exhaust Lucky Cigarette Case: Draw 1 card."/>
+        </card>
+        <card id="0f2e48c8-b4ee-43a7-af99-ef1e1a9f8ff2" name="M1903 Hammerless">
+            <property name="Card Number" value="45"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (4 ammo).&#10;η Spend 1 ammo: Fight (ί). If the targeted enemy is exhausted, this attack deals +1 damage."/>
+        </card>
+        <card id="83a5291f-2202-4637-9ddb-ebfe2790b61d" name="Olivier Bishop">
+            <property name="Card Number" value="46"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Haughty Art &quot;Collector&quot;"/>
+            <property name="Traits" value="Ally. Criminal. Socialite."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ί.&#10;θ During your turn, exhaust Olivier Biship: Move to a connecting location."/>
+        </card>
+        <card id="f50c1246-d9ab-4071-a701-657da8eddcf2" name="Silver Tongue">
+            <property name="Card Number" value="47"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 έ for this skill test (+2 έ instead if this is an evasion or parley).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is an evasion or parley)."/>
+        </card>
+        <card id="0d796a90-436c-4b1f-a554-9425a2956c3e" name="Sticky Fingers">
+            <property name="Card Number" value="48"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Limit 1 per investigator.&#10;ι After you successfully evade an enemy, exhaust Sticky Fingers: Gain 1 resource."/>
+        </card>
+        <card id="2d7af538-f1b5-4f96-a15e-560e3a81e057" name="Thieves&apos; Kit">
+            <property name="Card Number" value="49"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Illicit."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Uses (6 supplies).&#10;η Spend 1 supply: Investigate (έ or ί). If you succeed, gain 1 resource."/>
+        </card>
+        <card id="e4661944-4aee-4644-b6c5-4117985a162b" name="Breaking and Entering">
+            <property name="Card Number" value="50"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trick."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Investigate (έ). Add your ί to your έ for this investigation. If you succeed by 2 or more, you may automatically evade an enemy at this location. This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="945edbf3-434d-495e-b602-422cb92bd308" name="Paint the Town Red">
+            <property name="Card Number" value="51"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune. Gambit."/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Parley. Search the top 9 cards of the encounter deck for a non-Elite enemy, draw it, and gain resources equal to that enemy&apos;s printed health. Shuffle the encounter deck."/>
+        </card>
+        <card id="31b264fa-ced4-484d-8cd6-c1624f676874" name="Prestidigitation">
+            <property name="Card Number" value="52"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trick."/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Play an Item asset from your hand, reducing its cost by 2. When your turn ends, return an Item asset you control to your hand."/>
+        </card>
+        <card id="7f2cdf18-a71a-4445-8549-6a1bc510747a" name="Out of Sight">
+            <property name="Card Number" value="53"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this skill test is successful by 2 or more, the performing investigator may disengage from each enemy and move to a revealed connecting location."/>
+        </card>
+        <card id="5bd3b647-0b0e-4a06-8b66-55cc2a23279a" name="Sticky Fingers">
+            <property name="Card Number" value="54"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Trick."/>
+            <property name="Skill Icons" value="ίί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Text" value="Fast. Limit 1 per investigator.&#10;ι After you successfully evade an enemy, exhaust Sticky Fingers: Gain 1 resource."/>
+        </card>
+        <card id="65fa4308-bb49-40f5-836f-d285b7b790d9" name="Decisive Strike">
+            <property name="Card Number" value="55"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Gambit."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fight (ή). You get +2 ή and deal +1 damage for this attack. If this attack defeats an enemy, gain 5 resources."/>
+        </card>
+        <card id="954c3b27-4a92-401e-9870-81120d6f972c" name="Another Day, Another Dollar">
+            <property name="Card Number" value="56"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You begin each game with 2 additional resources."/>
+        </card>
+        <card id="12531181-4820-4279-a459-d56c94075d28" name="Out of Sight">
+            <property name="Card Number" value="57"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ίίί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this skill test is successful by 1 or more, the performing investigator may disengage from each enemy and move to a revealed location up to 2 connections away."/>
+        </card>
+        <card id="87e9a8a1-98b9-498d-9e09-12ca8238ec16" name="Cloak of Resonance">
+            <property name="Card Number" value="58"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Clothing. Alchemy."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Body"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="–"/>
+            <property name="Sanity" value="3"/>
+            <property name="Text" value="ι When horror is placed on Cloak of Resonance, exhaust it: Deal 1 damage to an enemy at your location."/>
+        </card>
+        <card id="ee57c305-ecf4-4440-8bf2-90f93342d6a5" name="Cosmic Flame">
+            <property name="Card Number" value="59"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Uses (3 charges).&#10;η: Fight (ά). If you succeed, you may spend 1 charge to deal +1 damage for this attack. If you reveal a α token during this test, remove 1 charge from Cosmic Fame (if you cannot, take 1 damage and discard this card)."/>
+        </card>
+        <card id="4a8880b3-60ac-44ab-9215-77585bb88e24" name="Jim Culver">
+            <property name="Card Number" value="60"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Haunted Musician"/>
+            <property name="Traits" value="Ally. Performer."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ά.&#10;ι After you take damage and/or horror, exhaust Jim Culver: Draw 1 card."/>
+        </card>
+        <card id="0fa80aa0-ce3d-49aa-9b87-a201b71c2999" name="Lucky Charm">
+            <property name="Card Number" value="61"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm. Blessed."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="–"/>
+            <property name="Sanity" value="2"/>
+            <property name="Text" value="Uses (4 charges).&#10;θ Spend 1 charge and exhaust Lucky Charm: Move 1 damage or 1 horror from a card at your location to a card you control (with a health or sanity value)."/>
+        </card>
+        <card id="cd1cc641-74e3-4098-8cae-5ab0d4e796ec" name="Second Sight">
+            <property name="Card Number" value="62"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Uses (3 charges).&#10;η: Investigate (ά). If you succeed, you may spend 1 charge to discover 1 additional clue at your location. If you reveal a β token during this test, remove 1 charge from Second Sight (if you cannot, take 1 horror and discard this card)."/>
+        </card>
+        <card id="89de04b4-196f-4965-8a5e-6d61d4172dc9" name="Spiritual Intuition">
+            <property name="Card Number" value="63"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="άή"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is test on a Spell or Ritual card).&#10;θ Spend 1 resource: You get +1 ή for this skill test (+2 ή instead if this is test on a Spell or Ritual card)."/>
+        </card>
+        <card id="d507f2e6-13d5-4afb-8ac9-c167b0364186" name="Premonition">
+            <property name="Card Number" value="64"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Augury."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play during any θ window.&#10;Put Premonition into play and seal a random token from the chaos bag on Premonition.&#10;Forced – When a token would be revealed from the chaos bag: Resolve the token sealed here as if it were just revealed, instead. Then, release that token and discard Premonition."/>
+        </card>
+        <card id="4b67e433-916b-4fc6-85a4-b5c2d23a54ee" name="Ward of Protection">
+            <property name="Card Number" value="65"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Spirit."/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Fast. Play when you draw a non-weakness treachery card.&#10;Cancel that card&apos;s revelation effect and take 1 horror."/>
+        </card>
+        <card id="7a68370b-9ab1-4382-ad6b-d1a4369fd7f1" name="Will of the Cosmos">
+            <property name="Card Number" value="66"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Augury."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Place 1 doom on a player card you control. Then, discover 1 clue at your location and 1 clue at another revealed location."/>
+        </card>
+        <card id="6938e505-b17a-4a87-a31e-bfb2bedfbb56" name="Soul Link">
+            <property name="Card Number" value="67"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate. Spell."/>
+            <property name="Skill Icons" value="ΰΰΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="As an additional cost to commit Soul Link, take 1 horror."/>
+        </card>
+        <card id="0aee2b86-ddd2-45c8-9c09-c8b2a2c8b5fc" name="Mask of Silenus">
+            <property name="Card Number" value="68"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Face of the Void"/>
+            <property name="Traits" value="Item. Mask. Relic. Cursed."/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="1"/>
+            <property name="Slot" value="Head"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Uses (3 charges).&#10;ι When you would reveal a chaos token, spend 1 charge: Reveal 1 additional token. Choose 1 of those tokens to resolve and ignore the other. If you resolved a token with a symbol, take 1 horror."/>
+        </card>
+        <card id="a8347297-bc61-4ca7-90ba-afe8febfb8c9" name="Fearless">
+            <property name="Card Number" value="69"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate. Developed."/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="2"/>
+            <property name="Willpower" value="2"/>
+            <property name="Text" value="If this skill test is successful, heal 1 horror (2 horror instead if it succeeds by 2 or more)."/>
+        </card>
+        <card id="ceb7d294-ccfa-48b3-a267-da54d8a52889" name="Augur of Elokoss">
+            <property name="Card Number" value="70"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Augury."/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Willpower" value="1"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Investigate (έ). Add your ά to your έ for this investigation. If you succeed by and a token with a symbol was revealed during this test, you may discard a Terror or Hex treachery from any investigator&apos;s threat area."/>
+        </card>
+        <card id="f7080dcd-6c2a-42fe-a1a2-2c55a3cdeb1c" name="Cosmic Flame">
+            <property name="Card Number" value="71"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="5"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Willpower" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Uses (4 charges).&#10;η: Fight (ά). You get +2 ά and deal +1 damage for this attack. If you succeed, you may spend 1 charge to deal 1 damage to an enemy at your location. If you reveal a α token during this test, remove 1 charge from Cosmic Fame (if you cannot, take 1 damage and discard this card)."/>
+        </card>
+        <card id="3217e14a-179e-46ab-93a9-f60a37f7d3f3" name="Aleksey Saburov">
+            <property name="Card Number" value="72"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Always on the Mend"/>
+            <property name="Traits" value="Ally."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι When your turn begins: Heal 1 damage or horror from Aleksey Saburov."/>
+        </card>
+        <card id="49dcba2a-1335-4e11-bc66-018908dca8b1" name="Bandages">
+            <property name="Card Number" value="73"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (3 supplies). If there are no supplies on Bandages, discard it.&#10;ι After an investigator or Ally asset at your location takes 1 or more damage, spend 1 supply: Heal 1 damage from that card."/>
+        </card>
+        <card id="995f7428-57de-4d31-b240-700770109fcc" name="Hunter&apos;s Instinct">
+            <property name="Card Number" value="74"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Limit 1 per investigator. Uses (3 supplies). If there are no supplies on Hunter&apos;s Instinct, discard it.&#10;ι After you engage an enemy, spend 1 supply and exhaust Hunter&apos;s Instinct: Add a level 0 event in your discard pile to your hand."/>
+        </card>
+        <card id="e581a9ef-e9d8-47fd-84d2-23a5dac7a8f1" name="Jumpsuit">
+            <property name="Card Number" value="75"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Clothing."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Body"/>
+            <property name="Combat" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="–"/>
+            <property name="Text" value="θ During your turn, discard Jumpsuit: Choose a Tool or Weapon asset in your discard pile and add it to your hand."/>
+        </card>
+        <card id="923637e8-2c9c-4080-8725-3341a15dd737" name="Levelheaded">
+            <property name="Card Number" value="76"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is test on a scenario card).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is test on a scenario card)."/>
+        </card>
+        <card id="4dbaaa6f-5541-46d7-8091-7f0694a1019f" name="Meat Cleaver">
+            <property name="Card Number" value="77"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Willpower" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +1 ή for this attack (+2 ή instead if you have 3 or fewer remaning sanity). If this attack defeats an enemy, you may heal 1 horror.&#10;ι When you trigger the above η ability, take 1 horror: This attack deals +1 damage."/>
+        </card>
+        <card id="c06d996f-5af2-44a6-92ab-09b1cb51e243" name="&quot;Look what I found!&quot;">
+            <property name="Card Number" value="78"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Fast. Play after you fail a skill test by 2 or less while investigating.&#10;Discover 2 clues at your location."/>
+        </card>
+        <card id="2a1562e4-d4cb-4d91-8a68-6acb44f83c68" name="&quot;Shove off!&quot;">
+            <property name="Card Number" value="79"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Evade (ί). If you succeed, deal 1 damage to the evaded enemy. If you fail, return &quot;Shove off!&quot; to your hand at the end of your turn."/>
+        </card>
+        <card id="24dc6aa4-59a1-434e-af39-a4a88fb9927c" name="Slippery">
+            <property name="Card Number" value="80"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="If this skill test is successful while evading a non-Elite enemy, that enemy does not ready during the next upkeep phase."/>
+        </card>
+        <card id="085e2a5a-35d5-4533-85b0-89278206896f" name="Timely Intervention">
+            <property name="Card Number" value="81"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Skill Icons" value="άίΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;You may commit Timely Intervention from your hand after revealing chaos tokens during a skill test you are performing."/>
+        </card>
+        <card id="785bc214-fb7e-4ea2-9c8b-3605ed2ed312" name="Scrape By">
+            <property name="Card Number" value="82"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="1"/>
+            <property name="Text" value="Fast. Play when you would fail a skill test during which a non-[Autofail] token was revealed.&#10;You succeed at that skill test instead. If a token with a symbol was revealed during that skill test, take 1 horror."/>
+        </card>
+        <card id="cb3411c5-c4ee-44cf-81f7-3be08fe6fb5c" name="Old Compass">
+            <property name="Card Number" value="83"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="η: Investigate (έ). Your location gets –1 shroud for this investigation. If you fai, you may exhaust Old Compass to attempt this test again. If you do, your location gets –2 shroud for this investigation, instead."/>
+        </card>
+        <card id="ebe87e14-8376-42f0-968e-51144fb25eaf" name="On the Brink">
+            <property name="Card Number" value="84"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Gambit. Desperate."/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test fails, return each other card committed to this test to its owner&apos;s hand and draw 1 card."/>
+        </card>
+        <card id="89ae4fa4-f566-4f13-81f6-1edb150f0fa0" name="Meat Cleaver">
+            <property name="Card Number" value="85"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Willpower" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +2 ή for this attack (+3 ή instead if you have 3 or fewer remaning sanity). If this attack defeats an enemy, you may heal 1 horror.&#10;ι When you trigger the above η ability, take 1 horror: This attack deals +1 damage."/>
+        </card>
+        <card id="5a46cbce-6475-4c97-87e2-d2ce120083e9" name="Broken Bottle">
+            <property name="Card Number" value="86"/>
+            <property name="Quantity" value="8"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee. Improvised."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +1 ή for this attack. If you succeed, you may discard Broken Bottle to deal +1 damage for this attack."/>
+        </card>
+        <card id="c1be8b16-17c6-4ce2-b78a-9bfffd385d88" name="Fedora">
+            <property name="Card Number" value="87"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Apparel. Headwear."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Head"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+        </card>
+        <card id="49e622a9-90d0-425a-9e12-467b1eb644e8" name="Hand-Crank Flashlight">
+            <property name="Card Number" value="88"/>
+            <property name="Quantity" value="10"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="η: Investigate (έ). You get +1 έ for this test. If you succeed, you may discard Hand-Crank Flashlight for your location to get –1 shroud until the end of the round."/>
+        </card>
+        <card id="c22d599f-876a-4d60-bed2-fe0756f50341" name="Emergency Cache">
+            <property name="Card Number" value="89"/>
+            <property name="Quantity" value="10"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Supply."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Gain 3 resources."/>
+        </card>
+        <card id="f3d01703-a743-47d1-a214-6981860cda51" name="Guts">
+            <property name="Card Number" value="90"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="5db636b5-08ca-468d-a6e7-c49789d1a2e0" name="Manual Dexterity">
+            <property name="Card Number" value="91"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Skill Icons" value="ίί"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="17a3dcd2-d3d5-454c-a6f0-7d4e4d83a02d" name="Overpower">
+            <property name="Card Number" value="92"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="9d1c85b8-ca42-486a-9eac-0d878e41ea9a" name="Perception">
+            <property name="Card Number" value="93"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="e2a811fa-3658-4f73-a330-ad7ee85b2eed" name="Unexpected Courage">
+            <property name="Card Number" value="94"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Max 1 committed per skill test."/>
+        </card>
+        <card id="ac4b4046-4ef1-4ae8-8506-5ca147aa753d" name="Charisma">
+            <property name="Card Number" value="95"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You have 1 additional ally slot."/>
+        </card>
+        <card id="3ab6ab0c-446f-49b5-b6d2-0dfa27cfe11d" name="Relic Hunter">
+            <property name="Card Number" value="96"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You have 1 additional accessory slot."/>
+        </card>
+        <card id="4b00f39e-9617-46ea-b3d0-4d6c55fd6b98" name="Amnesia">
+            <property name="Card Number" value="97"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Madness."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Choose and discard all but 1 card from your hand."/>
+        </card>
+        <card id="90a84bde-9215-4651-8a0b-535b466f9f2c" name="The Gold Bug">
+            <property name="Card Number" value="98"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Item. Relic. Alchemy. Cursed."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Text" value="Revelation – Put The Gold Bug into play in your threat area. It cannot leave play except by the η ability below.&#10;You get –1 health and –1 sanity.&#10;η: Shuffle the Gold Bug into your deck."/>
+        </card>
+        <card id="57f25daa-2604-4717-968c-9f5f84ac09a5" name="The Nameless Lurker">
+            <property name="Card Number" value="99"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="1"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Aloof.&#10;Spawn – Farthest empty location.&#10;Forced – When the investigation phase ends, if The Nameless Lurker is ready and has no doom on it: Place 1 doom on it."/>
+        </card>
+        <card id="323a7cb4-1f13-4c36-9087-091d9f760fe1" name="Overzealous">
+            <property name="Card Number" value="100"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Draw the top card of the encounter deck. That card gains surge."/>
+        </card>
+        <card id="9ec505d7-4a49-4c4a-b7df-4e42d9972e0d" name="Paranoia">
+            <property name="Card Number" value="101"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Madness."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Lose all of your resources."/>
+        </card>
+        <card id="1052e07a-4f0e-4bea-b6d9-76e008529f79" name="Pursued">
+            <property name="Card Number" value="102"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put Pursued into play in your threat area.&#10;Forced – After an enemy enters (moves into or spawns at) your location: Take 1 horror.&#10;ηη: Discard Pursued."/>
+        </card>
+        <card id="9f8596f6-bad9-4699-92a0-d6496a2c8c9d" name="Syndicate Obligations">
+            <property name="Card Number" value="103"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Pact. Syndicate."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put Syndicate Obligations into play in your threat area.&#10;Forced – After you spend 1 or more resources: Take 1 damage.&#10;ηη: Discard Syndicate Obligations."/>
+        </card>
+        <card id="1976bc1c-ae1b-452d-8f66-d93e58b3a96b" name="Wounded">
+            <property name="Card Number" value="104"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Injury."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put Wounded into play in your threat area.&#10;Forced – The first time you move each turn: Take 1 damage.&#10;ηη: Discard Wounded."/>
+        </card>
+        <card id="95466f05-a0e1-4428-9f85-73e8157db8f6" name="Daniela Reyes" size="MiniCard">
+            <property name="Card Number" value="105a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Guardian"/>
+            <alternate name="Daniela Reyes" size="MiniCard" type="B">
+                <property name="Card Number" value="105b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Guardian"/>
+            </alternate>
+        </card>
+        <card id="6ea3f32e-ca8c-4ce6-ad70-541fcd5a83fe" name="Joe Diamond" size="MiniCard">
+            <property name="Card Number" value="106a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Seeker"/>
+            <alternate name="Joe Diamond" size="MiniCard" type="B">
+                <property name="Card Number" value="106b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Seeker"/>
+            </alternate>
+        </card>
+        <card id="3da56ddb-25cd-4e83-b20f-b464614edd7b" name="Trish Scarborough" size="MiniCard">
+            <property name="Card Number" value="107a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Rogue"/>
+            <alternate name="Trish Scarborough" size="MiniCard" type="B">
+                <property name="Card Number" value="107b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Rogue"/>
+            </alternate>
+        </card>
+        <card id="fcdcbc5b-b129-4ebc-bf44-96654f09bd89" name="Dexter Drake" size="MiniCard">
+            <property name="Card Number" value="108a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Mystic"/>
+            <alternate name="Dexter Drake" size="MiniCard" type="B">
+                <property name="Card Number" value="108b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Mystic"/>
+            </alternate>
+        </card>
+        <card id="5fda9f11-b62a-4925-bed8-ad6c60e62122" name="Isabelle Barnes" size="MiniCard">
+            <property name="Card Number" value="109a"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Survivor"/>
+            <alternate name="Isabelle Barnes" size="MiniCard" type="B">
+                <property name="Card Number" value="109b"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Survivor"/>
+            </alternate>
+        </card>
+    </cards>
+</set>
