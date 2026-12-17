@@ -1,0 +1,2663 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Core Set (2026)" id="fc331184-c941-40cd-8367-059ee39feeb6" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="b3f8eb98-403b-47e6-8f92-3888dc7ae300" name="Daniela Reyes" size="InvestigatorCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Mechanic"/>
+            <property name="Traits" value="Warden. Worker."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Willpower" value="3"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="5"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="9"/>
+            <property name="Sanity" value="5"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After an enemy attacks an investigator at your location: Fight that enemy (using either a basic fight action or a Fight ability on a card). (Limit once per round.)&#10;ε effect: +1. Deal 1 damage to an enemy at your location."/>
+            <alternate name="Daniela Reyes" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="1"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Mechanic"/>
+                <property name="Class" value="Guardian"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Guardian cards (κ) level 0–5, Survivor cards (ξ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Daniela&apos;s Wrench, In Harm&apos;s Way, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="a34e23cd-2425-433d-8e60-85fb43a2b014" name="Daniela&apos;s Wrench">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="New and Improved"/>
+            <property name="Traits" value="Item. Tool. Weapon. Melee."/>
+            <property name="Skill Icons" value="ήΰ"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Combat" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Daniela Reyes deck only.&#10;θ Exhaust Daniela&apos;s Wrench: Choose an enemy at your location. That enemy engages you and makes an immediate attack.&#10;η: Fight (ή). You get +2 ή for this attack. If this enemy attacked you this round, this attack deas +1 damage."/>
+        </card>
+        <card id="6bfdb6f5-015a-4f9f-ba6a-0fdcb0166063" name="In Harm&apos;s Way">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put In Harm&apos;s Way into play in your threat area.&#10;As an additional cost for you to play an event, take 1 horror.&#10;Forced – After you dea damage to an enemy: Take 1 damage and place 1 damage on In Harm&apos;s Way. If there is 3 or more damage on this card, discard it.&#10;Forced – When the game ends: Suffer 1 physical trauma"/>
+        </card>
+        <card id="f7012563-579f-4ebd-abfe-05bae65710f2" name="Joe Diamond" size="InvestigatorCard">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Private Investigator"/>
+            <property name="Traits" value="Detective."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Willpower" value="2"/>
+            <property name="Intellect" value="4"/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="7"/>
+            <property name="Sanity" value="7"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After you successfully investigate: Draw 1 card. (Limit once per round.)&#10;ε effect: +1. If you succeed, draw 1 card and gain 1 resource."/>
+            <alternate name="Joe Diamond" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="4"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Private Investigator"/>
+                <property name="Class" value="Seeker"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Seeker cards (λ) level 0–5, Guardian cards (κ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Detective&apos;s Intuition, Dead Ends, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="552dfd25-30de-441a-ad37-8b4e6633e177" name="Detective&apos;s Intuition">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Joe Diamond deck only.&#10;Gain 2 resources and heal 1 damage or 1 horror.&#10;ι After you draw Detective&apos;s Intuition during your turn: Reveal it and draw 2 additional cards."/>
+        </card>
+        <card id="d849d673-d106-46a8-9858-10e0ae0bd1b3" name="Dead Ends">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Event"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Blunder."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="5"/>
+            <property name="Text" value="Forced – When you search your deck and Dead Ends is among the searched cards: Draw it, cancel the effects of the search, and shuffle your deck.&#10;Forced – When the game ends or you are eliminated, if this card is in your hand: You earn 2 fewer experience."/>
+        </card>
+        <card id="18f4080e-11b2-43bf-aa94-e1fe2c8d7a2f" name="Trish Scarborough" size="InvestigatorCard">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Former Spy"/>
+            <property name="Traits" value="Agency. Criminal."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Willpower" value="2"/>
+            <property name="Intellect" value="4"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Sanity" value="6"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You may take an additional action during your turn, which can only be used to evade.&#10;ε effect: +0. After this test resolves, you may disengage from each enemy and move to a connecting location."/>
+            <alternate name="Trish Scarborough" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="7"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Former Spy"/>
+                <property name="Class" value="Rogue"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Rogue cards (ν) level 0–5, Seeker cards (λ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Covert Ops, Black Chamber Operative, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="efc722bf-71fd-42ab-961b-64a28a249764" name="Covert Ops">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="In the Shadows"/>
+            <property name="Traits" value="Talent. Illicit."/>
+            <property name="Skill Icons" value="έίΰ"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Trish Scaborough deck only.&#10;ι After you evade an enemy, exhaust Covert Ops: Either draw 1 card, or move to a connecting location.&#10;"/>
+        </card>
+        <card id="d2c05d68-944c-430b-81b8-af544fe2ca81" name="Black Chamber Operative">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Humanoid. Coterie."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Hunter. Prey (Trish Scaborough only).&#10;Forced – After you evade Black Chamber Operative: Place 1 of your clues on your location. If you cannot, this enemy readies, engages you, and makes an immediate attack."/>
+        </card>
+        <card id="e3f96708-97b6-48e1-a26b-c4bb4e96905d" name="Dexter Drake" size="InvestigatorCard">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Magician"/>
+            <property name="Traits" value="Performer. Sorcerer."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Willpower" value="5"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="6"/>
+            <property name="Sanity" value="8"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After you play an asset: Either return another non-story asset you control to your hand, or play a different asset from your hand (paying its cost). (Limit once per round.)&#10;ε effect: +1. You may return a non-story asset at your location to its owner&apos;s hand."/>
+            <alternate name="Dexter Drake" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="10"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Magician"/>
+                <property name="Class" value="Mystic"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Mystic cards (μ) level 0–5, Rogue cards (ν) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): &quot;For my next trick...&quot;, The Necronomicon (Drake Translation), 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="3f5db02a-6326-427e-95f2-571b810bd8b5" name="&quot;For my next trick...&quot;">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Trick."/>
+            <property name="Skill Icons" value="άίΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Dexter Drake deck only.&#10;Search your deck for a Spell or Item asset and play it, reducing its cost by 2 (shuffle your deck). This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="6fe2dbe0-2023-4dfc-a633-171754bc518e" name="The Necronomicon">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Subtitle" value="Drake Translation"/>
+            <property name="Traits" value="Item. Tome. Cursed."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Revelation – Put The Necronomicon into play in your threat area. It cannot leave play except by the η ability below.&#10;You cannot play assets or trigger abilities on other assets you control.&#10;η: Test ά (5). If you succeed, discard The Necronomicon. If you fail, shuffle it into your deck and take 1 horror."/>
+        </card>
+        <card id="21462f51-ec45-4243-9562-585445be1ee0" name="Isabelle Barnes" size="InvestigatorCard">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Returned"/>
+            <property name="Traits" value="Chosen. Hunter."/>
+            <property name="Class" value="Survivor"/>
+            <property name="Willpower" value="4"/>
+            <property name="Intellect" value="2"/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="5"/>
+            <property name="Sanity" value="9"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="θ During a skill test you are perfroming, take 1 direct horror: Commit an eligible skill from your discard pile to this test. After this test resolves, shuffle that card into your deck. (Limit once per round.)&#10;ε effect: +1. If you succeed, heal 1 horror."/>
+            <alternate name="Isabelle Barnes" size="InvestigatorCard" type="B">
+                <property name="Card Number" value="13"/>
+                <property name="Quantity" value="1"/>
+                <property name="Type" value="Investigator"/>
+                <property name="Subtitle" value="The Returned"/>
+                <property name="Class" value="Survivor"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Survivor cards (ξ) level 0–5, Mystic cards (μ) level 0–2, Neutral cards level 0–5&#10;Deckbuilding Requirements (do not count toward deck size): Isabelle&apos;s Twin .45s, Breaking Point, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="24e7b3fc-0052-43f7-b1b3-f72be556a236" name="Isabelle&apos;s Twin .45s">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Loaded with Vengeance"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="4"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Isabellle Barnes deck only. Uses (6 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +1 ή and deal +1 damage for this attack.&#10;ι After you resolve the above ability, spend 1 ammo and exhaust Isabelle&apos;s Twin .45s: Fight (ί). You get +1 ί and deal +1 damage for this attack."/>
+        </card>
+        <card id="a8c0583a-0390-4907-9f0a-44518f9ae5ff" name="Breaking Point">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Hardship."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Take 1 direct damage. Then, if you have 6 or fewer remaining sanity, take 1 direct damage. Then, if you have 3 or fewer remaning sanity, take 1 direct damage."/>
+        </card>
+        <card id="a487ce13-b5f6-47a8-999d-4e77a264ecdd" name="Bodyguard">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Combat" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="Bodyguard may be assigned damage dealt to other investigators at your location.&#10;ι When Bodyguard is defeated: Deal 1 damage to an enemy at your location."/>
+        </card>
+        <card id="18bc576f-4328-4551-ac43-f6c64ec00fcc" name="Endurance">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 ή for this skill test (+2 ή instead if this is an attack or evasion).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is an attack or evasion)."/>
+        </card>
+        <card id="fed0c721-1213-487c-9c12-c798c6bf84b2" name="Logan Hastings">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Bounty Hunter"/>
+            <property name="Traits" value="Ally. Hunter."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Combat" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ή.&#10;ι After you defeat an enemy, exhaust Logan Hastings: Gain 1 resource."/>
+        </card>
+        <card id="2d9600de-85b4-4392-bf67-c0c036e2bcb3" name="M1911">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (4 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +1 ή and deal +1 damage for this attack."/>
+        </card>
+        <card id="ffe051a3-0fd2-4526-b4fc-8a47a2ec4b67" name="Machete">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +1 ή for this attack. If the attacked enemy is the only enemy engaged with you, you may exhaust Machete to deal +1 damage for this attack."/>
+        </card>
+        <card id="0eb07f2b-bcf1-49cc-8cfd-eb0cf8483fa7" name="Resilience">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+        </card>
+        <card id="417742f4-f33e-4626-97ed-3e83e1df3bae" name="Lesson Learned">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Spirit."/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Fast. Play after an enemy attacks you:&#10;Discover 1 clue at your location."/>
+        </card>
+        <card id="ca8f38a5-0e2b-456d-8b9d-eb1dd50a1e06" name="Right Tool for the Job">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Search the top 9 cards of your deck for a Tool or Weapon asset and add it to your hand. Shuffle your deck."/>
+        </card>
+        <card id="13733959-7f6b-4565-9b82-353e486a8df5" name="Scene of the Crime">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Bold."/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Play only as your first action.&#10;Discover 1 clue at your location (2 clues instead if there is an enemy at that location). This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="f2549985-7b81-4f68-9c20-10d742ad9e86" name="Vicious Blow">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="If this skill test is successful during an attack, that attack deas +1 damage."/>
+        </card>
+        <card id="e474c0ca-5f3e-487d-8fab-96f2601c79c2" name="Counterattack">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spirit. Tactic."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play when an enemy attacks an investigator at your location (before resolving that attack).&#10;Cancel that attack. Deal 1 damage to that enemy."/>
+        </card>
+        <card id="151d5667-79df-47ef-a003-bf7384e5919b" name="Bodyguard">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally."/>
+            <property name="Skill Icons" value="ήΰ"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="2"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Bodyguard may be assigned damage dealt to other investigators at your location.&#10;ι When Bodyguard is defeated: Deal 2 damage to an enemy at your location."/>
+        </card>
+        <card id="7ec3236f-6e9d-4eea-b200-98ad3c3d692a" name="Sledgehammer">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Weapon. Melee."/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Combat" value="2"/>
+            <property name="Text" value="η: Fight (ή). This attack deals +1 damage.&#10;ηη: Fight (ή). You get +3 ή for this attack. If you succeed, you may exhaust Sledgehammer for this attack to deal +2 damage."/>
+        </card>
+        <card id="cefcc8f5-2470-481a-be05-40935d0f2637" name="Winchester Model 12">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item .Weapon. Firearm."/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="5"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Combat" value="2"/>
+            <property name="Text" value="Uses (3 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +3 ή for this attack. If you succeed, this attack deals +1 damage for each point you succeed by (to a maximum of +4). If you fail and would deal damage to another investigator, this attack deas 1 damage for each point you fail by (to a maximum of 5 damage)."/>
+        </card>
+        <card id="f7ba18ce-096a-4c1c-a87d-c2146ddf0db1" name="Dorothy Simmons">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Straight-A Student"/>
+            <property name="Traits" value="Ally. Miskatonic."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Intellect" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 έ.&#10;ι After you successfully investigate by exactly 1 or 3, exhaust Dorothy Simmons: Gain 1 resource."/>
+        </card>
+        <card id="ada41da3-1c7f-43ec-b482-74490515dc5d" name="Fingerprint Kit">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Uses (3 supplies).&#10;η Exhaust Fingerprint Kit and spend 1 supply: Investigate (έ). You get +1 έ for this investigation. If you succeed, discover 1 additional clue at your location."/>
+        </card>
+        <card id="06d9271a-9062-4212-8f01-20f01d224e9f" name="Laboratory Assistant">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Miskatonic. Science."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="2"/>
+            <property name="Text" value="Your maximum hand size is increased by 2.&#10;ι After you play Laboratory Assistant: Draw 2 cards."/>
+        </card>
+        <card id="fce063a9-aaf8-497f-a30e-c31d1ef7ba53" name="Local Map">
+            <property name="Card Number" value="33"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (4 secrets).&#10;η Spend 1 secret: Investigate (έ). Investigate a revealed connecting location. If you succeed, you may exhaust Local Map to move to that location."/>
+        </card>
+        <card id="a4f964eb-53a8-4e1f-a658-29724474c4b3" name="Magnifying Glass">
+            <property name="Card Number" value="34"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Fast.&#10;You get +1 έ whie investigating."/>
+        </card>
+        <card id="58ad6d0b-6a9b-4d52-85b2-fb5734927927" name="Sharp Rhetoric">
+            <property name="Card Number" value="35"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 έ for this skill test (+2 έ instead if this is an investigation or parley).&#10;θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is an investigation or parley)."/>
+        </card>
+        <card id="019c418f-3e5b-4917-9321-9d75e47c8886" name="Gather Intel">
+            <property name="Card Number" value="36"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play when an enemy enters your location.&#10;Draw 2 cards."/>
+        </card>
+        <card id="9530508c-f37f-4acb-95e7-baef87b78b79" name="Through the Cracks">
+            <property name="Card Number" value="37"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Trick."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Evade (ί). You get +1 ί for this evasion for each clue you control (to a maximum of +3). If you succeed, you may disengage from each enemy engaged with you and move to a revealed connecting location."/>
+        </card>
+        <card id="aa7df2ff-4348-4260-bd49-218e4e4a4529" name="Working a Hunch">
+            <property name="Card Number" value="38"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Discover 1 clue at your location.."/>
+        </card>
+        <card id="4bd08987-a634-476f-a22a-0fd36afcb974" name="Deduction">
+            <property name="Card Number" value="39"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="If this skill test is successful while investigating a location, discover 1 additional clue at that location."/>
+        </card>
+        <card id="811356af-dc5f-4e37-9b8f-2d0effa931b9" name="Mysterious Grimoire">
+            <property name="Card Number" value="40"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tome."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="2"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Uses (4 secrets).&#10;θ During your turn, spend 1 or 2 secrets and exhaust Mysterious Grimoire: Search the top 3 cards (or 6 cards instead if you spent 2 secrets) of your deck for a card and draw it. If 1 or more weaknesses are among the searched cards, draw them as well. Shuffle your deck."/>
+        </card>
+        <card id="cc1e16a3-132d-42ce-87c7-8079d539e0dd" name="Through the Cracks">
+            <property name="Card Number" value="41"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Trick."/>
+            <property name="Skill Icons" value="ίΰ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Evade (ί). You get +2 ί for this evasion for each clue you control (to a maximum of +6). If you succeed, you may disengage from each enemy engaged with you and move to a revealed connecting location."/>
+        </card>
+        <card id="75b0a03d-d433-417f-98d7-e1751ee133a7" name="Studious">
+            <property name="Card Number" value="42"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You begin each game with 1 additional card in your opening hand."/>
+        </card>
+        <card id="0a03d067-fdf9-4aa0-8bf3-7eb9db27a271" name="Unbridled Knowledge">
+            <property name="Card Number" value="43"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight."/>
+            <property name="Skill Icons" value="έέΰ"/>
+            <property name="Class" value="Seeker"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="5"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Reveal the top 5 cards of your deck (8 cards instead if you control 2 or more clues). Draw 3 of them and place the rest of those cards on the top and/or bottom of your deck in any order."/>
+        </card>
+        <card id="84588194-701b-41ad-acc7-f3a805ac8a5b" name="Lucky Cigarette Case">
+            <property name="Card Number" value="44"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Willpower" value="1"/>
+            <property name="Text" value="ι After you succeed at a skill test by 2 or more, exhaust Lucky Cigarette Case: Draw 1 card."/>
+        </card>
+        <card id="0f2e48c8-b4ee-43a7-af99-ef1e1a9f8ff2" name="M1903 Hammerless">
+            <property name="Card Number" value="45"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (4 ammo).&#10;η Spend 1 ammo: Fight (ί). If the targeted enemy is exhausted, this attack deals +1 damage."/>
+        </card>
+        <card id="83a5291f-2202-4637-9ddb-ebfe2790b61d" name="Olivier Bishop">
+            <property name="Card Number" value="46"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Haughty Art &quot;Collector&quot;"/>
+            <property name="Traits" value="Ally. Criminal. Socialite."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ί.&#10;θ During your turn, exhaust Olivier Biship: Move to a connecting location."/>
+        </card>
+        <card id="f50c1246-d9ab-4071-a701-657da8eddcf2" name="Silver Tongue">
+            <property name="Card Number" value="47"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 έ for this skill test (+2 έ instead if this is an evasion or parley).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is an evasion or parley)."/>
+        </card>
+        <card id="0d796a90-436c-4b1f-a554-9425a2956c3e" name="Sticky Fingers">
+            <property name="Card Number" value="48"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Limit 1 per investigator.&#10;ι After you successfully evade an enemy, exhaust Sticky Fingers: Gain 1 resource."/>
+        </card>
+        <card id="2d7af538-f1b5-4f96-a15e-560e3a81e057" name="Thieves&apos; Kit">
+            <property name="Card Number" value="49"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Illicit."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Uses (6 supplies).&#10;η Spend 1 supply: Investigate (έ or ί). If you succeed, gain 1 resource."/>
+        </card>
+        <card id="e4661944-4aee-4644-b6c5-4117985a162b" name="Breaking and Entering">
+            <property name="Card Number" value="50"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trick."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Investigate (έ). Add your ί to your έ for this investigation. If you succeed by 2 or more, you may automatically evade an enemy at this location. This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="945edbf3-434d-495e-b602-422cb92bd308" name="Paint the Town Red">
+            <property name="Card Number" value="51"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune. Gambit."/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Parley. Search the top 9 cards of the encounter deck for a non-Elite enemy, draw it, and gain resources equal to that enemy&apos;s printed health. Shuffle the encounter deck."/>
+        </card>
+        <card id="31b264fa-ced4-484d-8cd6-c1624f676874" name="Prestidigitation">
+            <property name="Card Number" value="52"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trick."/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Play an Item asset from your hand, reducing its cost by 2. When your turn ends, return an Item asset you control to your hand."/>
+        </card>
+        <card id="7f2cdf18-a71a-4445-8549-6a1bc510747a" name="Out of Sight">
+            <property name="Card Number" value="53"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this skill test is successful by 2 or more, the performing investigator may disengage from each enemy and move to a revealed connecting location."/>
+        </card>
+        <card id="5bd3b647-0b0e-4a06-8b66-55cc2a23279a" name="Sticky Fingers">
+            <property name="Card Number" value="54"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Trick."/>
+            <property name="Skill Icons" value="ίί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Text" value="Fast. Limit 1 per investigator.&#10;ι After you successfully evade an enemy, exhaust Sticky Fingers: Gain 1 resource."/>
+        </card>
+        <card id="65fa4308-bb49-40f5-836f-d285b7b790d9" name="Decisive Strike">
+            <property name="Card Number" value="55"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Gambit."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fight (ή). You get +2 ή and deal +1 damage for this attack. If this attack defeats an enemy, gain 5 resources."/>
+        </card>
+        <card id="954c3b27-4a92-401e-9870-81120d6f972c" name="Another Day, Another Dollar">
+            <property name="Card Number" value="56"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You begin each game with 2 additional resources."/>
+        </card>
+        <card id="12531181-4820-4279-a459-d56c94075d28" name="Out of Sight">
+            <property name="Card Number" value="57"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ίίί"/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this skill test is successful by 1 or more, the performing investigator may disengage from each enemy and move to a revealed location up to 2 connections away."/>
+        </card>
+        <card id="87e9a8a1-98b9-498d-9e09-12ca8238ec16" name="Cloak of Resonance">
+            <property name="Card Number" value="58"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Clothing. Alchemy."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Body"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="–"/>
+            <property name="Sanity" value="3"/>
+            <property name="Text" value="ι When horror is placed on Cloak of Resonance, exhaust it: Deal 1 damage to an enemy at your location."/>
+        </card>
+        <card id="ee57c305-ecf4-4440-8bf2-90f93342d6a5" name="Cosmic Flame">
+            <property name="Card Number" value="59"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Uses (3 charges).&#10;η: Fight (ά). If you succeed, you may spend 1 charge to deal +1 damage for this attack. If you reveal a α token during this test, remove 1 charge from Cosmic Fame (if you cannot, take 1 damage and discard this card)."/>
+        </card>
+        <card id="4a8880b3-60ac-44ab-9215-77585bb88e24" name="Jim Culver">
+            <property name="Card Number" value="60"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Haunted Musician"/>
+            <property name="Traits" value="Ally. Performer."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ά.&#10;ι After you take damage and/or horror, exhaust Jim Culver: Draw 1 card."/>
+        </card>
+        <card id="0fa80aa0-ce3d-49aa-9b87-a201b71c2999" name="Lucky Charm">
+            <property name="Card Number" value="61"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm. Blessed."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="–"/>
+            <property name="Sanity" value="2"/>
+            <property name="Text" value="Uses (4 charges).&#10;θ Spend 1 charge and exhaust Lucky Charm: Move 1 damage or 1 horror from a card at your location to a card you control (with a health or sanity value)."/>
+        </card>
+        <card id="cd1cc641-74e3-4098-8cae-5ab0d4e796ec" name="Second Sight">
+            <property name="Card Number" value="62"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Uses (3 charges).&#10;η: Investigate (ά). If you succeed, you may spend 1 charge to discover 1 additional clue at your location. If you reveal a β token during this test, remove 1 charge from Second Sight (if you cannot, take 1 horror and discard this card)."/>
+        </card>
+        <card id="89de04b4-196f-4965-8a5e-6d61d4172dc9" name="Spiritual Intuition">
+            <property name="Card Number" value="63"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="άή"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is test on a Spell or Ritual card).&#10;θ Spend 1 resource: You get +1 ή for this skill test (+2 ή instead if this is test on a Spell or Ritual card)."/>
+        </card>
+        <card id="d507f2e6-13d5-4afb-8ac9-c167b0364186" name="Premonition">
+            <property name="Card Number" value="64"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Augury."/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Fast. Play during any θ window.&#10;Put Premonition into play and seal a random token from the chaos bag on Premonition.&#10;Forced – When a token would be revealed from the chaos bag: Resolve the token sealed here as if it were just revealed, instead. Then, release that token and discard Premonition."/>
+        </card>
+        <card id="4b67e433-916b-4fc6-85a4-b5c2d23a54ee" name="Ward of Protection">
+            <property name="Card Number" value="65"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Spirit."/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Fast. Play when you draw a non-weakness treachery card.&#10;Cancel that card&apos;s revelation effect and take 1 horror."/>
+        </card>
+        <card id="7a68370b-9ab1-4382-ad6b-d1a4369fd7f1" name="Will of the Cosmos">
+            <property name="Card Number" value="66"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Insight. Augury."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Place 1 doom on a player card you control. Then, discover 1 clue at your location and 1 clue at another revealed location."/>
+        </card>
+        <card id="6938e505-b17a-4a87-a31e-bfb2bedfbb56" name="Soul Link">
+            <property name="Card Number" value="67"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate. Spell."/>
+            <property name="Skill Icons" value="ΰΰΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="As an additional cost to commit Soul Link, take 1 horror."/>
+        </card>
+        <card id="0aee2b86-ddd2-45c8-9c09-c8b2a2c8b5fc" name="Mask of Silenus">
+            <property name="Card Number" value="68"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Face of the Void"/>
+            <property name="Traits" value="Item. Mask. Relic. Cursed."/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="1"/>
+            <property name="Slot" value="Head"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Uses (3 charges).&#10;ι When you would reveal a chaos token, spend 1 charge: Reveal 1 additional token. Choose 1 of those tokens to resolve and ignore the other. If you resolved a token with a symbol, take 1 horror."/>
+        </card>
+        <card id="a8347297-bc61-4ca7-90ba-afe8febfb8c9" name="Fearless">
+            <property name="Card Number" value="69"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate. Developed."/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="2"/>
+            <property name="Willpower" value="2"/>
+            <property name="Text" value="If this skill test is successful, heal 1 horror (2 horror instead if it succeeds by 2 or more)."/>
+        </card>
+        <card id="ceb7d294-ccfa-48b3-a267-da54d8a52889" name="Augur of Elokoss">
+            <property name="Card Number" value="70"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Augury."/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Willpower" value="1"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="Investigate (έ). Add your ά to your έ for this investigation. If you succeed by and a token with a symbol was revealed during this test, you may discard a Terror or Hex treachery from any investigator&apos;s threat area."/>
+        </card>
+        <card id="f7080dcd-6c2a-42fe-a1a2-2c55a3cdeb1c" name="Cosmic Flame">
+            <property name="Card Number" value="71"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="5"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Willpower" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="Uses (4 charges).&#10;η: Fight (ά). You get +2 ά and deal +1 damage for this attack. If you succeed, you may spend 1 charge to deal 1 damage to an enemy at your location. If you reveal a α token during this test, remove 1 charge from Cosmic Fame (if you cannot, take 1 damage and discard this card)."/>
+        </card>
+        <card id="3217e14a-179e-46ab-93a9-f60a37f7d3f3" name="Aleksey Saburov">
+            <property name="Card Number" value="72"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Always on the Mend"/>
+            <property name="Traits" value="Ally."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Willpower" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι When your turn begins: Heal 1 damage or horror from Aleksey Saburov."/>
+        </card>
+        <card id="49dcba2a-1335-4e11-bc66-018908dca8b1" name="Bandages">
+            <property name="Card Number" value="73"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Uses (3 supplies). If there are no supplies on Bandages, discard it.&#10;ι After an investigator or Ally asset at your location takes 1 or more damage, spend 1 supply: Heal 1 damage from that card."/>
+        </card>
+        <card id="995f7428-57de-4d31-b240-700770109fcc" name="Hunter&apos;s Instinct">
+            <property name="Card Number" value="74"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Limit 1 per investigator. Uses (3 supplies). If there are no supplies on Hunter&apos;s Instinct, discard it.&#10;ι After you engage an enemy, spend 1 supply and exhaust Hunter&apos;s Instinct: Add a level 0 event in your discard pile to your hand."/>
+        </card>
+        <card id="e581a9ef-e9d8-47fd-84d2-23a5dac7a8f1" name="Jumpsuit">
+            <property name="Card Number" value="75"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Clothing."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Body"/>
+            <property name="Combat" value="1"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="–"/>
+            <property name="Text" value="θ During your turn, discard Jumpsuit: Choose a Tool or Weapon asset in your discard pile and add it to your hand."/>
+        </card>
+        <card id="923637e8-2c9c-4080-8725-3341a15dd737" name="Levelheaded">
+            <property name="Card Number" value="76"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this is test on a scenario card).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is test on a scenario card)."/>
+        </card>
+        <card id="4dbaaa6f-5541-46d7-8091-7f0694a1019f" name="Meat Cleaver">
+            <property name="Card Number" value="77"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Willpower" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +1 ή for this attack (+2 ή instead if you have 3 or fewer remaning sanity). If this attack defeats an enemy, you may heal 1 horror.&#10;ι When you trigger the above η ability, take 1 horror: This attack deals +1 damage."/>
+        </card>
+        <card id="c06d996f-5af2-44a6-92ab-09b1cb51e243" name="&quot;Look what I found!&quot;">
+            <property name="Card Number" value="78"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Fast. Play after you fail a skill test by 2 or less while investigating.&#10;Discover 2 clues at your location."/>
+        </card>
+        <card id="2a1562e4-d4cb-4d91-8a68-6acb44f83c68" name="&quot;Shove off!&quot;">
+            <property name="Card Number" value="79"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Evade (ί). If you succeed, deal 1 damage to the evaded enemy. If you fail, return &quot;Shove off!&quot; to your hand at the end of your turn."/>
+        </card>
+        <card id="24dc6aa4-59a1-434e-af39-a4a88fb9927c" name="Slippery">
+            <property name="Card Number" value="80"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="If this skill test is successful while evading a non-Elite enemy, that enemy does not ready during the next upkeep phase."/>
+        </card>
+        <card id="085e2a5a-35d5-4533-85b0-89278206896f" name="Timely Intervention">
+            <property name="Card Number" value="81"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Skill Icons" value="άίΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;You may commit Timely Intervention from your hand after revealing chaos tokens during a skill test you are performing."/>
+        </card>
+        <card id="785bc214-fb7e-4ea2-9c8b-3605ed2ed312" name="Scrape By">
+            <property name="Card Number" value="82"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="1"/>
+            <property name="Text" value="Fast. Play when you would fail a skill test during which a non-[Autofail] token was revealed.&#10;You succeed at that skill test instead. If a token with a symbol was revealed during that skill test, take 1 horror."/>
+        </card>
+        <card id="cb3411c5-c4ee-44cf-81f7-3be08fe6fb5c" name="Old Compass">
+            <property name="Card Number" value="83"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="η: Investigate (έ). Your location gets –1 shroud for this investigation. If you fai, you may exhaust Old Compass to attempt this test again. If you do, your location gets –2 shroud for this investigation, instead."/>
+        </card>
+        <card id="ebe87e14-8376-42f0-968e-51144fb25eaf" name="On the Brink">
+            <property name="Card Number" value="84"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Gambit. Desperate."/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Level" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test fails, return each other card committed to this test to its owner&apos;s hand and draw 1 card."/>
+        </card>
+        <card id="89ae4fa4-f566-4f13-81f6-1edb150f0fa0" name="Meat Cleaver">
+            <property name="Card Number" value="85"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Class" value="Survivor"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Willpower" value="1"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +2 ή for this attack (+3 ή instead if you have 3 or fewer remaning sanity). If this attack defeats an enemy, you may heal 1 horror.&#10;ι When you trigger the above η ability, take 1 horror: This attack deals +1 damage."/>
+        </card>
+        <card id="5a46cbce-6475-4c97-87e2-d2ce120083e9" name="Broken Bottle">
+            <property name="Card Number" value="86"/>
+            <property name="Quantity" value="8"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee. Improvised."/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Combat" value="1"/>
+            <property name="Text" value="η: Fight (ή). You get +1 ή for this attack. If you succeed, you may discard Broken Bottle to deal +1 damage for this attack."/>
+        </card>
+        <card id="c1be8b16-17c6-4ce2-b78a-9bfffd385d88" name="Fedora">
+            <property name="Card Number" value="87"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Apparel. Headwear."/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Head"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+        </card>
+        <card id="49e622a9-90d0-425a-9e12-467b1eb644e8" name="Hand-Crank Flashlight">
+            <property name="Card Number" value="88"/>
+            <property name="Quantity" value="10"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool."/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Intellect" value="1"/>
+            <property name="Text" value="η: Investigate (έ). You get +1 έ for this test. If you succeed, you may discard Hand-Crank Flashlight for your location to get –1 shroud until the end of the round."/>
+        </card>
+        <card id="c22d599f-876a-4d60-bed2-fe0756f50341" name="Emergency Cache">
+            <property name="Card Number" value="89"/>
+            <property name="Quantity" value="10"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Supply."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Gain 3 resources."/>
+        </card>
+        <card id="f3d01703-a743-47d1-a214-6981860cda51" name="Guts">
+            <property name="Card Number" value="90"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Willpower" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="5db636b5-08ca-468d-a6e7-c49789d1a2e0" name="Manual Dexterity">
+            <property name="Card Number" value="91"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Skill Icons" value="ίί"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Agility" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="17a3dcd2-d3d5-454c-a6f0-7d4e4d83a02d" name="Overpower">
+            <property name="Card Number" value="92"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Combat" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="9d1c85b8-ca42-486a-9eac-0d878e41ea9a" name="Perception">
+            <property name="Card Number" value="93"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Intellect" value="2"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, the performing investigator draws 1 card."/>
+        </card>
+        <card id="e2a811fa-3658-4f73-a330-ad7ee85b2eed" name="Unexpected Courage">
+            <property name="Card Number" value="94"/>
+            <property name="Quantity" value="4"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Max 1 committed per skill test."/>
+        </card>
+        <card id="ac4b4046-4ef1-4ae8-8506-5ca147aa753d" name="Charisma">
+            <property name="Card Number" value="95"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You have 1 additional ally slot."/>
+        </card>
+        <card id="3ab6ab0c-446f-49b5-b6d2-0dfa27cfe11d" name="Relic Hunter">
+            <property name="Card Number" value="96"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Level" value="3"/>
+            <property name="Text" value="Permanent.&#10;You have 1 additional accessory slot."/>
+        </card>
+        <card id="4b00f39e-9617-46ea-b3d0-4d6c55fd6b98" name="Amnesia">
+            <property name="Card Number" value="97"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Madness."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Choose and discard all but 1 card from your hand."/>
+        </card>
+        <card id="90a84bde-9215-4651-8a0b-535b466f9f2c" name="The Gold Bug">
+            <property name="Card Number" value="98"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Item. Relic. Alchemy. Cursed."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="–"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Text" value="Revelation – Put The Gold Bug into play in your threat area. It cannot leave play except by the η ability below.&#10;You get –1 health and –1 sanity.&#10;η: Shuffle the Gold Bug into your deck."/>
+        </card>
+        <card id="57f25daa-2604-4717-968c-9f5f84ac09a5" name="The Nameless Lurker">
+            <property name="Card Number" value="99"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="1"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Aloof.&#10;Spawn – Farthest empty location.&#10;Forced – When the investigation phase ends, if The Nameless Lurker is ready and has no doom on it: Place 1 doom on it."/>
+        </card>
+        <card id="323a7cb4-1f13-4c36-9087-091d9f760fe1" name="Overzealous">
+            <property name="Card Number" value="100"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Draw the top card of the encounter deck. That card gains surge."/>
+        </card>
+        <card id="9ec505d7-4a49-4c4a-b7df-4e42d9972e0d" name="Paranoia">
+            <property name="Card Number" value="101"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Madness."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Lose all of your resources."/>
+        </card>
+        <card id="1052e07a-4f0e-4bea-b6d9-76e008529f79" name="Pursued">
+            <property name="Card Number" value="102"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put Pursued into play in your threat area.&#10;Forced – After an enemy enters (moves into or spawns at) your location: Take 1 horror.&#10;ηη: Discard Pursued."/>
+        </card>
+        <card id="9f8596f6-bad9-4699-92a0-d6496a2c8c9d" name="Syndicate Obligations">
+            <property name="Card Number" value="103"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Pact. Syndicate."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put Syndicate Obligations into play in your threat area.&#10;Forced – After you spend 1 or more resources: Take 1 damage.&#10;ηη: Discard Syndicate Obligations."/>
+        </card>
+        <card id="1976bc1c-ae1b-452d-8f66-d93e58b3a96b" name="Wounded">
+            <property name="Card Number" value="104"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Injury."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation – Put Wounded into play in your threat area.&#10;Forced – The first time you move each turn: Take 1 damage.&#10;ηη: Discard Wounded."/>
+        </card>
+
+
+
+        <card id="92432d4a-2406-4800-8c10-e87b55ee1843" name="Spreading Flames" size="EncounterCard">
+            <property name="Card Number" value="105"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Scenario"/>
+            <property name="Subtitle" value="EASY / STANDARD"/>
+            <property name="Text" value="α: -X. X is the current act number.&#10;γ: -1. Reveal another token. If you fail, take 1 damage.&#10;δ: -3. If you fail by 2 or more, draw the topmost copy of Fire! in the encounter discard pile, if able."/>
+            <alternate name="Spreading Flames" size="EncounterCard" type="B">
+                <property name="Subtitle" value="HARD / EXPERT"/>
+                <property name="Text" value="α: -X. X is 1 more than the current act number.&#10;γ: -2. Reveal another token. If you fail, take 1 damage.&#10;δ: -4. If you fail, draw the topmost copy of Fire! in the encounter discard pile, if able."/>
+            </alternate>
+        </card>
+        <card id="89cea4fc-c2aa-491e-9aa1-fb7c2598c1e6" name="Past Curfew" size="HorizCard">
+            <property name="Card Number" value="106"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="3"/>
+            <property name="Text" value="η: Parley. Test έ (2). If you succeed, discard a Bystander enemy at your location."/>
+            <alternate name="Smoke on the Wind" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Text" value="In player order, each investigator tests ά (3). Each investigator who fails takes 1 horror."/>
+            </alternate>
+        </card>
+        <card id="ee6cbdb9-c0a8-4bd1-bcec-be4d04f272b6" name="Lit Up" size="HorizCard">
+            <property name="Card Number" value="107"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="5"/>
+            <property name="Text" value="η: Parley. Test έ (2). If you succeed, discard a Bystander enemy at your location."/>
+            <alternate name="Uncontrollable Fire" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Text" value="If they are still set aside, place 4 set-aside copies of Fire! in the encounter discard pile.&#10;In player order, each investigator tests ί (3). Each investigator who fails takes 1 damage."/>
+            </alternate>
+        </card>
+        <card id="971fbf5b-5bd6-4766-aa09-25d398d3b325" name="Wild Flames" size="HorizCard">
+            <property name="Card Number" value="108"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 3a"/>
+            <property name="Doom" value="10"/>
+            <property name="Text" value="η: Parley. Test έ (2). If you succeed, discard a Bystander enemy at your location.&#10;Forced - After doom is placed on the agenda: The lead investigator draws the topmost copy of Fire! in the encounter discard pile."/>
+            <alternate name="Up in Flames" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 3b"/>
+                <property name="Text" value="Each surviving investigator who has not resigned is defeated and suffers 1 physical trauma."/>
+            </alternate>
+        </card>
+        <card id="2e353528-2199-46ec-9866-455e4cd026ad" name="Where There&apos;s Smoke..." size="HorizCard">
+            <property name="Card Number" value="109"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 1a"/>
+            <property name="Clues" value="2π"/>
+            <property name="Text" value="Objective - At the end of the round, investigators may spend the requisite clues, as a group, to advance."/>
+            <alternate name="...There&apos;s Fire" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 1b"/>
+                <property name="Text" value="Discard each enemy in play.&#10;Put the set-aside Dormitories and Miskatonic Quad locations into play. Spawn the set-aside Servant of Flame enemy at the Dormitories.&#10;Attach 1 set-aside copy of Fire! to Your Friend&apos;s Room. Place each other set-aside copy of Fire! in the encounter discard pile."/>
+            </alternate>
+        </card>
+        <card id="aff5755b-76a5-4216-a14b-fca4e512e86b" name="Escape the Dorms" size="HorizCard">
+            <property name="Card Number" value="110"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 2a"/>
+            <property name="Text" value="Objective – If each undefeated investigator is at Miskatonic Quad, advance. (Hint: Sometimes it&apos;s better to run than to fight!)"/>
+            <alternate name="In the Open" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 2b"/>
+                <property name="Text" value="Search all in-play and all out-of-play areas for the Servant of Flame, heal all damage from them, and set them aside, out of play.&#10;Discard each enemy in play.&#10;Discard all tokens and attachments from Your Friend&apos;s Room and remove it from the game. Put each remaining set-aside location (Orne Library, Science Hall, Warren Observatory) into play."/>
+            </alternate>
+        </card>
+        <card id="abc000f8-b248-4247-a0fc-e17a1ef9879d" name="Searching for Dr. Armitage" size="HorizCard">
+            <property name="Card Number" value="111"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 3a"/>
+            <property name="Clues" value="3π"/>
+            <property name="Text" value="Objective - At the end of the round, investigators at Orne Library may spend the requisite clues, as a group, to advance."/>
+            <alternate name="The Servant Unleashed" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 3b"/>
+                <property name="Text" value="Put the set-aside Dr. Henry Armitage story asset into play under any investigator&apos;s control. He does not take up an ally slot during this scenario.&#10;Put the set-aside Servant of Flame enemy into play at Miskatonic Quad. Place 3 π clues on Miskatonic Quad.&#10;The lead investigator must search the encounter deck and discard pile for 1 π copies of Fire! and draw them. (Shuffle the encounter deck if it was searched.)"/>
+            </alternate>
+        </card>
+        <card id="24b8750e-9d5a-4e27-9697-25bab0e08c4d" name="Blaze of Glory" size="HorizCard">
+            <property name="Card Number" value="112"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 4a"/>
+            <property name="Text" value="θ Spend 1 π clues, as a group: Deal 1 π damage to an enemy at your location.&#10;η: Resign. You flee the burning campus. (This does not provoke attacks of opportunity.)&#10;Objective - If the Servant of Flame is defeated: Advance."/>
+            <alternate name="A Flame, Doused" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 4b"/>
+                <property name="Text" value="(→R1) (page 4)"/>
+            </alternate>
+        </card>
+        <card id="55a51941-bc3a-423e-bdd7-cd2842a32435" name="Your Friend&apos;s Room" size="EncounterCard">
+            <property name="Card Number" value="113"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Miskatonic."/>
+            <alternate name="Your Friend&apos;s Room" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Miskatonic."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="η: Engage. Choose an enemy at a connecting location. That enemy moves to this location and engages you. This action does not provoke attacks of opportunity."/>
+            </alternate>
+        </card>
+        <card id="4310f17c-3f31-41c2-bf86-eecaa7f6e640" name="Servant of Flame" size="EncounterCard">
+            <property name="Card Number" value="114"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Raging Fury"/>
+            <property name="Traits" value="Humanoid. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="5π"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Hunter. Prey (lowest ί). Retaliate."/>
+        </card>
+        <card id="ad656062-dd64-40bc-bce0-4ad70c96e364" name="Dr. Henry Armitage">
+            <property name="Card Number" value="115"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Spreading Flames"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Head Librarian"/>
+            <property name="Traits" value="Ally. Miskatonic."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="3"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="3"/>
+            <property name="Sanity" value="3"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ά and +1 έ.&#10;The first action you perform each round does not provoke attacks of opportunity."/>
+        </card>
+
+
+
+
+        <card id="a6e75342-34c8-49e6-b57a-6ddbb5509d1d" name="Miskatonic Quad" size="EncounterCard">
+            <property name="Card Number" value="116"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Miskatonic University"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Miskatonic. Central."/>
+            <alternate name="Miskatonic Quad" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Miskatonic. Central."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="0"/>
+                <property name="Text" value="θ During your turn, if there are exactly 1 or 2 investigators in the game: Move to a connecting location. (Group limit once per round.)"/>
+            </alternate>
+        </card>
+        <card id="1a58ba8d-324e-4d02-a259-14207fafc4a1" name="Dormitories" size="EncounterCard">
+            <property name="Card Number" value="117"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Miskatonic University"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Miskatonic."/>
+            <alternate name="Dormitories" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Miskatonic."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η: Heal 1 damage and 1 horror. (Limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="0ccdad5e-e969-4f2a-ac57-f7485562b26e" name="Science Hall" size="EncounterCard">
+            <property name="Card Number" value="118"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Miskatonic University"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Miskatonic."/>
+            <alternate name="Science Hall" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Miskatonic."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="Forced - After you discover 1 or more clues at Science Hall: Choose and discard 1 card from your hand."/>
+            </alternate>
+        </card>
+        <card id="6c93a22f-33b3-43e2-975d-0f1af4ce99f3" name="Warren Observatory" size="EncounterCard">
+            <property name="Card Number" value="119"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Miskatonic University"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Miskatonic."/>
+            <alternate name="Warren Observatory" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Miskatonic."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="ι After you discover 1 or more clues at this location: Draw 1 card. (Limit once per round.)"/>
+            </alternate>
+        </card>
+        <card id="1371e63c-3f2d-40a4-9c94-a55a7763054f" name="Orne Library" size="EncounterCard">
+            <property name="Card Number" value="120"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Miskatonic University"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Miskatonic."/>
+            <alternate name="Orne Library" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Miskatonic."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="ηη: Draw 3 cards. (Limit once per game.)"/>
+            </alternate>
+        </card>
+
+
+        <card id="34d40602-02ce-428b-9729-41fe76c547fa" name="Cantor of Flame" size="EncounterCard">
+            <property name="Card Number" value="121"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Ashen Pilgrims"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Cultist."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Retaliate."/>
+        </card>
+        <card id="1487c21b-046e-40aa-a80b-9b4a9522300b" name="Hellhound" size="EncounterCard">
+            <property name="Card Number" value="122"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Ashen Pilgrims"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Creature. Monster."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Hunter.&#10;Forced - After Hellhound attacks you during the enemy phase: Choose and discard 1 asset you control."/>
+        </card>
+
+
+
+        <card id="97465bf4-6186-4b75-8fc3-9e0046715845" name="Bystander" size="EncounterCard">
+            <property name="Card Number" value="123"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Bystanders"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Civilian."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Doomed. (When this enemy is defeated, place 1 doom on the current agenda. This effect can cause the current agenda to advance.)"/>
+        </card>
+
+
+
+        <card id="c74f04cb-ab67-4b0b-bef7-58c9c7a5aac2" name="Cosmic Evils" size="EncounterCard">
+            <property name="Card Number" value="124"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Cosmic Evils"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Omen."/>
+            <property name="Text" value="Peril.&#10;Revelation - You must either (choose one):&#10;- Place 1 doom on the current agenda. This effect can cause the agenda to advance.&#10;- Take 1 direct damage and 1 direct horror. Cosmic Evils gains surge."/>
+        </card>
+
+
+
+
+        <card id="113706cc-6893-48c8-b795-d165d2596996" name="Unspeakable Truths" size="EncounterCard">
+            <property name="Card Number" value="125"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Eldritch Lore"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Text" value="Revelation - Put Unspeakable Truths into play in your threat area. Limit 1 per investigator.&#10;Forced - After you discover 1 or more clues: Take 1 horror.&#10;ηη: Discard Unspeakable Truths."/>
+        </card>
+        <card id="1607fee3-2112-4862-b631-5ff9e0ffff6f" name="Forbidden Secrets" size="EncounterCard">
+            <property name="Card Number" value="126"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Eldritch Lore"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Pact."/>
+            <property name="Text" value="Revelation - If you have no clues, Forbidden Secrets gains surge. Otherwise, test έ (3). For each point you fail by, you must either place 1 of your clues on your location, or take 1 horror."/>
+        </card>
+
+
+
+
+        <card id="c6907ba2-dcb1-43e2-95cd-e168747a254a" name="Extraplanar Visions" size="EncounterCard">
+            <property name="Card Number" value="127"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Hallucinations"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Power."/>
+            <property name="Text" value="Revelation - Test ά or έ (X), where X is the number of cards in your hand. If you fail, take 1 damage and discard 1 card at random from your hand."/>
+        </card>
+        <card id="0fd119db-ea24-40b6-8801-92e81f7c2b97" name="Wild Compulsion" size="EncounterCard">
+            <property name="Card Number" value="128"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Hallucinations"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Madness. Bane."/>
+            <property name="Text" value="Revelation - Test ά (3). For each point you fail by, you must either discard 1 card at random from your hand, or lose 1 resource."/>
+        </card>
+
+
+
+
+        <card id="1deb9805-7dcc-4f47-864b-c517e904e29e" name="Fire!" size="EncounterCard">
+            <property name="Card Number" value="129"/>
+            <property name="Quantity" value="5"/>
+            <property name="Encounter Set" value="Fire!"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Attach Fire! to the nearest location without Fire! attached.&#10;Forced - When the investigation phase ends: Each non-Elite card with health at this location takes 1 direct damage.&#10;η: Test ί (3). If you succeed, discard Fire!"/>
+        </card>
+        <card id="e72219d3-9fce-42f4-9f7d-ff7db65aa83a" name="Noxious Smoke" size="EncounterCard">
+            <property name="Card Number" value="130"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Fire!"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Test ά or ί (3). Take 1 damage for each point you fail by."/>
+        </card>
+
+
+
+        <card id="e029d6e7-d76a-4981-b77b-1b492ca7c941" name="Mutated!" size="EncounterCard">
+            <property name="Card Number" value="131"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Mad Science"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Mutation."/>
+            <property name="Text" value="Revelation - Test ά (2). This test gets +2 difficulty if there is an enemy at your location. If you fail, you must either take 2 damage, or each investigator at your location takes 1 horror."/>
+        </card>
+        <card id="cd2a75d8-b84c-4832-a9e3-9fedc669c0e4" name="Mutated Experiment" size="EncounterCard">
+            <property name="Card Number" value="132"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Mad Science"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Creature. Mutated."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Forced - When this enemy is defeated: Each investigator at its location takes 1 horror."/>
+        </card>
+
+
+
+
+
+        <card id="049f5b9a-b36f-42de-b6bc-8530b53ce27f" name="Smoke and Mirrors" size="EncounterCard">
+            <property name="Card Number" value="133"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Smoke and Mirrors"/>
+            <property name="Type" value="Scenario"/>
+            <property name="Subtitle" value="EASY / STANDARD"/>
+            <property name="Text" value="α: -X. X is the total number of Elite enemies in the victory display and under the act.&#10;β: -1. If this is a test targeting an Elite enemy, reveal another token.&#10;γ: -3. If you fail, place 1 of your clues on your location.&#10;δ: -1 for each clue you control."/>
+            <alternate name="Smoke and Mirrors" size="EncounterCard" type="B">
+            <property name="Subtitle" value="HARD / EXPERT"/>
+                <property name="Text" value="α: -X. X is 2 more than the total number of Elite enemies in the victory display and under the act.&#10;β: -3. If this is a test targeting an Elite enemy, reveal another token.&#10;γ: -4. If you fail, place 1 of your clues on your location.&#10;δ: -2 for each clue you control."/>
+            </alternate>
+        </card>
+        <card id="89e99e62-6565-456d-987a-e3a8acd1bb44" name="Arkham Alive" size="HorizCard">
+            <property name="Card Number" value="134"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Smoke and Mirrors"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="10"/>
+            <property name="Text" value="η: Resign. You return to compare notes with Dr. Armitage on your friend&apos;s whereabouts."/>
+            <alternate name="Growing Flames" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Text" value="One at a time, each investigator draws 1 copy of the set-aside Mark of Elokoss weakness. Each investigator is now the bearer of that weakness. (Add that card to that investigator&apos;s deck, ignoring deckbuilding restrictions. It does not count toward that investigator&apos;s deck size.)"/>
+            </alternate>
+        </card>
+        <card id="afd5cb1a-afad-46dd-8cf9-171cc3411f05" name="Emergent Evils" size="HorizCard">
+            <property name="Card Number" value="135"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Smoke and Mirrors"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="8"/>
+            <property name="Text" value="η: Resign. You return to compare notes with Dr. Armitage on your friend&apos;s whereabouts."/>
+            <alternate name="Outta Time" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Text" value="Each investigator immediately resigns."/>
+            </alternate>
+        </card>
+        <card id="5e4e72a4-1d23-4d64-8762-b748d6eb4d83" name="Augurs of Flame" size="HorizCard">
+            <property name="Card Number" value="136"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Smoke and Mirrors"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 1a"/>
+            <property name="Text" value="η Spend 2 π clues, as a group: Draw the facedown card beneath your location.&#10;Objective - If there are a total of 6 Elite enemies in the victory display and/or under the act, advance. (Hint: Either defeat the suspects by force or resolve their codex entries to generate leads for your investigation!)"/>
+            <alternate name="Back to Velma&apos;s" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 1b"/>
+                <property name="Text" value="(→R1) (page 10)"/>
+            </alternate>
+        </card>
+        <card id="5eb27774-5ead-44e6-ac82-361c30e5b15c" name="Mark of Elokoss">
+            <property name="Card Number" value="137"/>
+            <property name="Quantity" value="4"/>
+            <property name="Encounter Set" value="Smoke and Mirrors"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Curse."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put Mark of Elokoss into play in your threat area.&#10;Forced - When your turn ends: Take 1 damage. Assign that damage to an asset you control, if able.&#10;ηη: Discard Mark of Elokoss."/>
+        </card>
+        <card id="0772eede-0634-46f7-9b3e-52793e4404f9" name="Servant of Flame" size="EncounterCard">
+            <property name="Card Number" value="138"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Smoke and Mirrors"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="On the Run"/>
+            <property name="Traits" value="Humanoid. Cultist. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="5π"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Elusive. Hunter. Retaliate.&#10;Forced - When Servant of Flame is defeated: ([Codex] Φ)"/>
+        </card>
+
+
+
+        <card id="8250ca87-2ff8-403b-b7ca-ec392b3277e0" name="David Renfield" size="EncounterCard">
+            <property name="Card Number" value="139"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="People of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Disillusioned Eschatologist"/>
+            <property name="Traits" value="Humanoid. Silver Twilight. Elite."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="5"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Aloof. (This enemy does not automatically engage investigators at its location.)&#10;ι After you successfully investigate David Renfield&apos;s location: ([Codex] 1)."/>
+        </card>
+        <card id="b1cf5848-8aeb-4467-bc29-274b8ab1664c" name="Cornelia Akely" size="EncounterCard">
+            <property name="Card Number" value="140"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="People of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Exhausted Supervisor"/>
+            <property name="Traits" value="Humanoid. Worker. Elite."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Alert. (After you fail a skill test while evading this enemy, it attacks you.)&#10;ι After you successfully evade Cornelia Akely: Ready her. ([Codex] 2)."/>
+        </card>
+        <card id="38a13827-e137-4081-9b8b-b4664eb2efab" name="Naomi O&apos;Bannion" size="EncounterCard">
+            <property name="Card Number" value="141"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="People of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Runs This Town"/>
+            <property name="Traits" value="Humanoid. Syndicate. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="5"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Retaliate. (After you fail a skill test while fighting this enemy, it attacks you.)&#10;η Spend 1 π resources: Parley. ([Codex] 3)."/>
+        </card>
+        <card id="14542f85-363c-4a51-9981-030480cb5a9f" name="Sgt. Earl Monroe" size="EncounterCard">
+            <property name="Card Number" value="142"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="People of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Dirty Cop"/>
+            <property name="Traits" value="Humanoid. Police. Elite."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Elusive. (After this enemy attacks or is attacked while it is ready, it moves to a connecting location with no investigators and exhausts.)&#10;η: Parley. Test ή (4). Decrease the difficulty for this test by 1 for each damage on Sgt. Earl Monroe. If you succeed, ([Codex] 4)."/>
+        </card>
+        <card id="191398e1-09d0-408b-8d05-3734c3584893" name="Abigail Foreman" size="EncounterCard">
+            <property name="Card Number" value="143"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="People of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Wary Librarian"/>
+            <property name="Traits" value="Humanoid. Miskatonic. Elite."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="4"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Aloof. (This enemy does not automatically engage investigators at its location.)&#10;η: Parley. Test έ (X), where X is the number of clues on Abigail Foreman&apos;s location. If you succeed, place 1 clue (from the token pool) on Abigail Foreman&apos;s location. ([Codex] 5)."/>
+        </card>
+        <card id="fe77327c-02db-477f-a648-0a30c70b6e74" name="Margaret Liu" size="EncounterCard">
+            <property name="Card Number" value="144"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="People of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Beguiling Lounge Singer"/>
+            <property name="Traits" value="Humanoid. Socialite. Elite."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="5"/>
+            <property name="Health" value="3"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Aloof. (This enemy does not automatically engage investigators at its location.)&#10;ι After you succeed at a skill test by 2 or more at Margaret Liu&apos;s location: ([codex] 6)."/>
+        </card>
+
+
+
+
+
+        <card id="f23d4430-4d2c-4b73-89e6-65faa44fe340" name="Downtown" size="EncounterCard">
+            <property name="Card Number" value="145"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Downtown" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="First Bank of Arkham"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="ι After you discover 1 or more clues at this location: Gain 1 resource."/>
+            </alternate>
+        </card>
+        <card id="3ba7b79e-b619-4af8-9dec-585c6712744f" name="Downtown" size="EncounterCard">
+            <property name="Card Number" value="146"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Downtown" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Arkham Sanatorium"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="ι After you discover 1 or more clues at this location: Heal 1 horror from an investigator or Ally asset at this location."/>
+            </alternate>
+        </card>
+        <card id="9fb0b5e7-d50b-4dd2-a5e7-7364665058b0" name="Uptown" size="EncounterCard">
+            <property name="Card Number" value="147"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Uptown" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="St. Mary&apos;s Hospital"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="η: Heal up to 2 damage from among investigators and/or Ally assets at this location. (Limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="0a82dd52-ef5a-4a15-ad82-ffde977019d3" name="Uptown" size="EncounterCard">
+            <property name="Card Number" value="148"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Uptown" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Ye Olde Magick Shoppe"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="η: Search the top 9 cards of your deck for a Spell or Ritual asset and add it to your hand. Shuffle your deck. If no card was added in this way, draw 1 card."/>
+            </alternate>
+        </card>
+        <card id="225251df-641f-41c2-9334-94a3b5142f40" name="Northside" size="EncounterCard">
+            <property name="Card Number" value="149"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Northside" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="η Spend 5 resources: Discover 1 clue from any revealed Arkham location. (Limit once per round.)"/>
+            </alternate>
+        </card>
+        <card id="116d70f2-5f94-42a0-b79b-b4d2467f408c" name="Easttown" size="EncounterCard">
+            <property name="Card Number" value="150"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Easttown" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="ι After you discover the last clue from Easttown: Search your deck for an Ally asset and play it (paying its cost). Shuffle your deck. (Limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="77799297-3209-4d85-a3b4-862f34c77aad" name="Merchant District" size="EncounterCard">
+            <property name="Card Number" value="151"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Central."/>
+            <alternate name="Merchant District" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Central."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="θ During your turn, if there are exactly 1 or 2 investigators in the game: Move to a connecting location. (Limit once per round.)"/>
+            </alternate>
+        </card>
+        <card id="9108f3d5-13b2-45ae-a307-13aab8d1e3e3" name="Waterfront District" size="EncounterCard">
+            <property name="Card Number" value="152"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Waterfront District" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="As an additional cost to investigate Waterfront District, you must spend 1 action."/>
+            </alternate>
+        </card>
+        <card id="962900bc-907e-4625-83f9-e18972537b6a" name="Southside" size="EncounterCard">
+            <property name="Card Number" value="153"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Southside" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="ηη: Investigators at this location draw a combined total of 3 cards, divided as they choose. (Group limit once per round.)"/>
+            </alternate>
+        </card>
+        <card id="b73a3575-8980-4c9c-b4ee-aeebc248ca25" name="French Hill" size="EncounterCard">
+            <property name="Card Number" value="154"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="French Hill" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="η Choose and discard 1 card from your hand: Place 1 charge or secret on an asset you control. (Limit once per round.)"/>
+            </alternate>
+        </card>
+        <card id="6001b123-e051-4772-a18f-566d22c41182" name="Miskatonic University" size="EncounterCard">
+            <property name="Card Number" value="155"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Miskatonic University" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="In Flames"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="Forced - When the investigation phase ends: Deal 1 direct damage to each player card with health at Miskatonic University."/>
+            </alternate>
+        </card>
+        <card id="f8de9339-7355-4c86-946c-1c83803bd41f" name="Miskatonic University" size="EncounterCard">
+            <property name="Card Number" value="156"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Arkham"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham."/>
+            <alternate name="Miskatonic University" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Quiet Campus"/>
+                <property name="Traits" value="Arkham."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="η: Play a Tome or Spell asset from your discard pile, reducing its cost by 2. (Limit once per game.)"/>
+            </alternate>
+        </card>
+
+
+
+
+
+        <card id="8aa412c3-1c78-4a8c-add0-337cbb24255f" name="Arcane Lock" size="EncounterCard">
+            <property name="Card Number" value="157"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Arcane Lock"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hex. Obstacle."/>
+            <property name="Text" value="Revelation - Attach Arcane Lock to your location. Limit 1 per location.&#10;As an additional cost to enter or leave attached location, you must spend 1 action.&#10;η: Test ά or έ (4). If you succeed, discard Arcane Lock."/>
+        </card>
+
+
+
+
+        <card id="c4a21bbb-2c78-4241-b8cc-9891e1b420c7" name="Downpour" size="EncounterCard">
+            <property name="Card Number" value="158"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Bad Weather"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Test ί (3). For each point you fail by, you must either lose 1 action or place 1 of your clues on your location."/>
+        </card>
+        <card id="e8bd3c0c-d03b-46dd-bbfe-7bce36a7eca6" name="Flash Flood" size="EncounterCard">
+            <property name="Card Number" value="159"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Bad Weather"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Attach Flash Flood to your location.&#10;Attached location gets +4 shroud.&#10;Forced - When the round ends: Discard Flash Flood."/>
+        </card>
+
+
+
+
+        <card id="8cfd1619-6fcc-4d5f-8743-792b4eaa1bcf" name="Raising Suspicions" size="EncounterCard">
+            <property name="Card Number" value="160"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Dead Ends"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Blunder."/>
+            <property name="Text" value="Revelation - Place 1 doom on the nearest enemy with no doom on it. If no doom was placed by this effect, Raising Suspicions gains surge."/>
+        </card>
+        <card id="80be8ec5-83d9-474e-b89c-6c5900fa6d6d" name="Red Herring" size="EncounterCard">
+            <property name="Card Number" value="161"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Dead Ends"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Scheme."/>
+            <property name="Text" value="Revelation - Test έ (2). This test gets +2 difficulty if you control 2 or more clues. If you fail, take 1 horror and place 1 of your clues on your location."/>
+        </card>
+
+
+
+
+        <card id="f9ba4df8-c783-4d35-a848-3aa33943cdfd" name="Bat Horror" size="EncounterCard">
+            <property name="Card Number" value="162"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Flying Terrors"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Monster."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Elusive. Hunter."/>
+        </card>
+        <card id="6175162b-82a9-4c78-9941-7f586b5216f7" name="Aerial Pursuit" size="EncounterCard">
+            <property name="Card Number" value="163"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Flying Terrors"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Scheme."/>
+            <property name="Text" value="Surge.&#10;Revelation - The nearest non-Elite enemy moves once toward your location. If it engages an investigator, it makes an immediate attack."/>
+        </card>
+
+
+
+
+        <card id="78feb7c7-1b1f-4ec2-a211-83d78c3bcdcd" name="Rogue Gangster" size="EncounterCard">
+            <property name="Card Number" value="164"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Gangs of Arkham"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Syndicate."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Hunter. Prey (most resources). Retaliate.&#10;Forced - After Rogue Gangster engages you: Lose 1 resource. If you cannot, this enemy attacks you."/>
+        </card>
+        <card id="ff6e5e6f-4b66-4990-99ba-7d274254e920" name="Crossfire" size="EncounterCard">
+            <property name="Card Number" value="165"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Gangs of Arkham"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Test ί (3). If you fail, each investigator at your location takes 1 damage."/>
+        </card>
+        <card id="4433e503-84ca-4903-aad4-169c2ea8c385" name="Whippoorwill" size="EncounterCard">
+            <property name="Card Number" value="166"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Whippoorwills"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Creature."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Aloof. Hunter.&#10;Each investigator at Whippoorwill&apos;s location gets -1 ά, -1 έ, -1 ή, and -1 ί."/>
+        </card>
+        <card id="e6cbf813-ea26-451e-a2f5-afeacbc70cdb" name="Eager for Death" size="EncounterCard">
+            <property name="Card Number" value="167"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Whippoorwills"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Omen."/>
+            <property name="Text" value="Revelation - Test ά (2). Increase this skill test&apos;s difficulty by 1 for each damage on you. If you fail, take 2 horror."/>
+        </card>
+
+
+
+
+        <card id="b0de651c-0d72-4715-bfe7-ac1d650d33da" name="Queen of Ash" size="EncounterCard">
+            <property name="Card Number" value="168"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Scenario"/>
+            <property name="Subtitle" value="EASY / STANDARD"/>
+            <property name="Text" value="α: -X. X is the number of Fire! treacheries in play.&#10;β: -2. If this is an attack or evasion targeting a [β] enemy, reveal another token.&#10;γ: -2 (-4 instead if you are at a Ritual Site location).&#10;δ: -3. If you fail, draw the topmost copy of Fire! in the encounter discard pile."/>
+            <alternate name="Queen of Ash" size="EncounterCard" type="B">
+            <property name="Subtitle" value="HARD / EXPERT"/>
+                <property name="Text" value="α: -X. X is twice the number of Fire! treacheries in play.&#10;β: -3. If this is an attack or evasion targeting a [β] enemy, reveal another token.&#10;γ: -4. If you are at a Ritual Site location, you automatically fail instead.&#10;δ: -5. If you fail, draw the topmost copy of Fire! in the encounter discard pile."/>
+            </alternate>
+        </card>
+        <card id="5346ac57-5ea1-4d6e-abb1-d324b33f0b19" name="A Gathering" size="HorizCard">
+            <property name="Card Number" value="169"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="6"/>
+            <property name="Text" value="Each enemy at a location with a copy of Fire! attached cannot be damaged."/>
+            <alternate name="Flame in the Dark" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Text" value="If the Servant of Flame enemy is set aside, spawn it at Underground Cistern.&#10;Each investigator must test ά (4). Each investigator who fails takes 1 direct horror."/>
+            </alternate>
+        </card>
+        <card id="0dd31cba-ee5d-4796-b84b-952471476894" name="A Ritual" size="HorizCard">
+            <property name="Card Number" value="170"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="10"/>
+            <property name="Text" value="Each enemy at a location with a copy of Fire! attached cannot be damaged."/>
+            <alternate name="The Mother Arrives" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Text" value="If it is act 1:&#10;Hungry flames spread through the tunnels, and the chants below intensify. You were too late to stop the summoning.&#10;Reveal Underground Cistern and spawn Elokoss at it, (Mother of Flame) side faceup. Replace the current act and agenda with special agenda 3a: Brethren of Ash. It is both the current act and the current agenda.&#10;Otherwise:&#10;The ancient queen of ash awakens with a horrific wail.&#10;Flip Elokoss to her (Mother of Flame) side, keeping all damage and attachments on her.&#10;Replace the current act and agenda with special agenda 3a: Brethren of Ash. It is both the current act and the current agenda."/>
+            </alternate>
+        </card>
+        <card id="2382ba38-6685-4d8c-8f84-6220d3f09fe4" name="Brethren of Ash" size="HorizCard">
+            <property name="Card Number" value="171"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 3a"/>
+            <property name="Text" value="Forced - When doom would be placed on a card: Each investigator takes 1 direct damage, instead.&#10;Forced - If each remaining investigator is defeated: Advance.&#10;Objective - If Elokoss is defeated, (→R1) (page 13)."/>
+            <alternate name="Out Like a Light" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 3b"/>
+                <property name="Text" value="Each investigator is killed."/>
+            </alternate>
+        </card>
+        <card id="3db235e2-8b9a-416e-bdda-6b94ac09fb22" name="Search the Sewers" size="HorizCard">
+            <property name="Card Number" value="172"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 1a"/>
+            <property name="Text" value="Objective - When an investigator enters Underground Cistern, advance."/>
+            <alternate name="The Ritual Site" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 1b"/>
+                <property name="Text" value="Spawn the set-aside Elokoss enemy at Underground Cistern, (Faint Embers) side faceup.&#10;The investigator at Underground Cistern draws one of the set-aside Fire! treacheries.&#10;Shuffle each other copy of Fire! into the encounter deck, along with the set-aside Queen&apos;s Knight and Herald of Flame enemies.&#10;Put the set-aside Sluice Control location into play."/>
+            </alternate>
+        </card>
+        <card id="51d1ef99-94c0-4f41-855d-ca284039e0f7" name="Stop the Rite" size="HorizCard">
+            <property name="Card Number" value="173"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 2a"/>
+            <property name="Text" value="θ Spend 1 π clues, as a group: Discard a copy of Fire! at your location.&#10;Forced - When the round ends: Each [β] enemy moves once toward Underground Cistern.&#10;Objective - If Elokoss is defeated, advance."/>
+            <alternate name="Crisis Averted" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 2b"/>
+                <property name="Text" value="(→R1) (page 13)."/>
+            </alternate>
+        </card>
+        <card id="a5bfc18f-2f0e-4beb-b0ca-810a2b82d834" name="Underground Cistern" size="EncounterCard">
+            <property name="Card Number" value="174"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Ritual Site."/>
+            <property name="Text" value="As an additional cost to enter Underground Cistern, investigators must spend 3 π clues, as a group."/>
+            <alternate name="Underground Cistern" size="EncounterCard" type="B">
+                <property name="Card Number" value="174"/>
+                <property name="Quantity" value="1"/>
+                <property name="Encounter Set" value="Queen of Ash"/>
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Ritual Site."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="Forced - If there are no clues on Underground Cistern: Place clues (from the token pool) on it up to its clue value.&#10;Forced - When the investigation phase ends: Discard each ready non-Elite [β] enemy at this location. Place 1 doom on the agenda for each enemy discarded in this way."/>
+            </alternate>
+        </card>
+        <card id="d8c3c145-fd72-436c-ae76-1fbf1aced370" name="Sluice Control" size="EncounterCard">
+            <property name="Card Number" value="175"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer."/>
+            <property name="Text" value="As an additional cost to enter Sluice Control, investigators must spend 1 π clues, as a group."/>
+            <alternate name="Sluice Control" size="EncounterCard" type="B">
+                <property name="Card Number" value="175"/>
+                <property name="Quantity" value="1"/>
+                <property name="Encounter Set" value="Queen of Ash"/>
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Sewer."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="η: &quot;Stop them at all costs!&quot; You try to open the sluice valve. Test ί or ή (5). If you succeed, each enemy is defeated and each investigator that has not resigned is killed (→R3) (page 14)."/>
+            </alternate>
+        </card>
+        <card id="4c3b1632-a734-42fb-95d5-237b0c693253" name="Ashen Rebirth" size="EncounterCard">
+            <property name="Card Number" value="176"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Power."/>
+            <property name="Text" value="Revelation - Test ά (4). If you fail, you must either take 2 direct damage or 2 direct horror (whichever you have more of)."/>
+        </card>
+        <card id="5a20e115-c964-49b4-b5f2-72b1a2ab5366" name="Queen&apos;s Knight" size="EncounterCard">
+            <property name="Card Number" value="177"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Cultist."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="5"/>
+            <property name="Damage" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Hunter.&#10;Forced - When Queen&apos;s Knight takes 1 or more damage: Deal 1 damage to Elokoss."/>
+        </card>
+        <card id="ad8044af-c749-4d45-a6ec-ab50cba1079e" name="Herald of Flame" size="EncounterCard">
+            <property name="Card Number" value="178"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Monster."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="5"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Hunter.&#10;Forced - After this enemy attacks: Heal 1 damage from each enemy at its location."/>
+        </card>
+        <card id="f03f7932-9031-4410-a3c1-abfbe244d30b" name="Elokoss" size="EncounterCard">
+            <property name="Card Number" value="179"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Faint Embers"/>
+            <property name="Traits" value="Ancient One. Flora. Elite."/>
+            <property name="Combat" value="5"/>
+            <property name="Agility" value="5"/>
+            <property name="Health" value="5"/>
+            <property name="Damage" value="3"/>
+            <property name="Horror" value="3"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="5"/>
+            <property name="Text" value="Massive. Retaliate.&#10;Elokoss gets +5 π health, cannot move, and cannot make attacks of opportunity.&#10;θ Spend 1 π clues: Place 1 clue on Elokoss. If Elokoss has 5 clues on her, (→R2) (page 14)."/>
+            <alternate name="Elokoss" size="EncounterCard" type="B">
+                <property name="Card Number" value="179"/>
+                <property name="Quantity" value="1"/>
+                <property name="Encounter Set" value="Queen of Ash"/>
+                <property name="Type" value="Enemy"/>
+                <property name="Subtitle" value="Mother of Flame"/>
+                <property name="Traits" value="Ancient One. Flora. Elite."/>
+                <property name="Combat" value="5"/>
+                <property name="Agility" value="5"/>
+                <property name="Health" value="5"/>
+                <property name="Damage" value="3"/>
+                <property name="Horror" value="3"/>
+                <property name="Unique" value="ο"/>
+                <property name="Victory Points" value="5"/>
+                <property name="Text" value="Hunter. Massive. Retaliate.Elokoss gets +5  health.Forced - After you evade Elokoss: Ready her. She cannot attack you for the remainder of the round."/>
+            </alternate>
+        </card>
+        <card id="e6bcca65-9b60-4271-894d-1a5c8489fbcf" name="Servant of Flame" size="EncounterCard">
+            <property name="Card Number" value="180"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="A Willing Sacrifice"/>
+            <property name="Traits" value="Humanoid. Cultist. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="5π"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Hunter. Retaliate.&#10;Forced - When Servant of Flame is defeated: ([Codex] Φ)"/>
+        </card>
+        <card id="b78ef343-48f1-49fe-86e4-736f7e1ef825" name="Collector">
+            <property name="Card Number" value="181"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Queen of Ash"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Permanent. Reward. Limit 1 per deck. Purchase only at deck creation.&#10;You get +5 deck size.&#10;Your investigator&apos;s Deckbuilding Options gains: &quot;one other Relic or Charm asset of any class (κ, λ, ν, μ, ξ) level 0-3.&quot;"/>
+        </card>
+
+
+
+
+        <card id="457663a3-2539-4a66-b3ad-a81146b5188f" name="Sewer Culvert" size="EncounterCard">
+            <property name="Card Number" value="182"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sewers"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer. Central."/>
+            <property name="Text" value="Sewer Culvert is connected to each Sewer Tunnels location, and vice versa."/>
+            <alternate name="Sewer Culvert" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Sewer. Central."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="0"/>
+                <property name="Text" value="Sewer Culvert is connected to each Sewer Tunnels location, and vice versa.&#10;η: Resign. &quot;I can&apos;t take it any more!&quot; You flee the sewers."/>
+            </alternate>
+        </card>
+        <card id="f71bdf11-fb98-4762-9b64-b7ba4cf060ce" name="Sewer Tunnels" size="EncounterCard">
+            <property name="Card Number" value="183"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sewers"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer."/>
+            <alternate name="Sewer Tunnels" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Infested Pipes"/>
+                <property name="Traits" value="Sewer."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you enter this location: Discard cards from the top of the encounter deck until an enemy is discarded and draw it."/>
+            </alternate>
+        </card>
+        <card id="ea4d48b9-dd01-4321-9e28-e921ac73a617" name="Sewer Tunnels" size="EncounterCard">
+            <property name="Card Number" value="184"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sewers"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer."/>
+            <alternate name="Sewer Tunnels" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Overgrown Tunnels"/>
+                <property name="Traits" value="Sewer."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you enter this location: Lose 1 action."/>
+            </alternate>
+        </card>
+        <card id="29a474a4-41ce-4a27-b71e-3cb38c5da4c0" name="Sewer Tunnels" size="EncounterCard">
+            <property name="Card Number" value="185"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sewers"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer."/>
+            <alternate name="Sewer Tunnels" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Flooded Crypt"/>
+                <property name="Traits" value="Sewer."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="Forced - When you end your turn at this location: Take 1 horror."/>
+            </alternate>
+        </card>
+        <card id="0426ebc7-32c6-48be-959d-70475e048d47" name="Sewer Tunnels" size="EncounterCard">
+            <property name="Card Number" value="186"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sewers"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer."/>
+            <alternate name="Sewer Tunnels" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Smuggler&apos;s Cache"/>
+                <property name="Traits" value="Sewer."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="0"/>
+                <property name="Text" value="ι When you end your turn at this location: Gain 1 resource."/>
+            </alternate>
+        </card>
+        <card id="aba5a0a0-9304-4575-8984-31a356a8cb38" name="Sewer Tunnels" size="EncounterCard">
+            <property name="Card Number" value="187"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sewers"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Sewer."/>
+            <alternate name="Sewer Tunnels" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Toxic Waste Pit"/>
+                <property name="Traits" value="Sewer."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="Forced - When you end your turn at this location: Choose and discard 1 card from your hand."/>
+            </alternate>
+        </card>
+
+
+
+
+
+        <card id="89e53e15-ec79-4860-9924-478c53cdf901" name="Zealot" size="EncounterCard">
+            <property name="Card Number" value="188"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Cultists"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Cultist."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Aloof.&#10;Forced - After this enemy enters play: Place 1 doom on it."/>
+        </card>
+        <card id="f4b17544-339f-4127-b6ae-a846cbfe1a2b" name="Dark Magician" size="EncounterCard">
+            <property name="Card Number" value="189"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Cultists"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Cultist."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Hunter. Retaliate.&#10;Forced - When the round ends: Place 1 doom on the enemy with no doom on it nearest to Dark Magician."/>
+        </card>
+        <card id="bba364c6-8e49-4ce2-9b6c-633310c27ed7" name="Blasphemous Invocation" size="EncounterCard">
+            <property name="Card Number" value="190"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Cultists"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hex."/>
+            <property name="Text" value="Revelation - Test ά (3). For each point you fail by, place 1 doom on a [β] enemy with no doom on it. If you fail and no doom was placed, search the encounter deck and discard pile for a [β] enemy and draw it. (Shuffle the encounter deck if it was searched.)"/>
+        </card>
+
+
+
+
+        <card id="733b9ac8-f5f7-4d8b-b2be-eeba8efcaa8b" name="Unnatural Decay" size="EncounterCard">
+            <property name="Card Number" value="191"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Reeking Decay"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Curse."/>
+            <property name="Text" value="Revelation - Test ά (4). If you fail, you must either place 1 doom on an asset you control, or take 2 damage."/>
+        </card>
+        <card id="b291de3e-afef-4f86-8fd6-a2a3f07436f2" name="Putrid Vapors" size="EncounterCard">
+            <property name="Card Number" value="192"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Reeking Decay"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Test ί (3). If you fail, take 1 horror and discard a non-story asset you control."/>
+        </card>
+
+
+
+        <card id="d9c199e3-f67c-4c5f-a3d5-02700d9f7de3" name="Languor" size="EncounterCard">
+            <property name="Card Number" value="193"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Torment"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hex. Bane."/>
+            <property name="Text" value="Revelation - Put Languor into play in your threat area. Limit 1 per investigator.&#10;Forced - After your turn begins: Discard the top card of your deck. If it is a weakness, draw it. Otherwise, you cannot play or commit cards of that type (asset, event, or skill) this round.&#10;ηη: Discard Languor."/>
+        </card>
+        <card id="ce961774-0642-4e01-b990-d02ef4c99fa2" name="Dissonance" size="EncounterCard">
+            <property name="Card Number" value="194"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Torment"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Curse. Bane."/>
+            <property name="Text" value="Revelation - Test ά (3). If you fail, lose 1 action and choose a cardtype (asset, event, or skill). Discard all non-weakness cards of the chosen type from your hand."/>
+        </card>
+        <card id="cffdc236-5995-44d4-a494-12408459fbbf" name="Torment" size="EncounterCard">
+            <property name="Card Number" value="195"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Torment"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Power. Bane."/>
+            <property name="Text" value="Peril.&#10;Revelation - Test ά (3). If you fail, name a cardtype (asset, event, or skill). Each investigator discards 1 card of the named type from their hand."/>
+        </card>
+
+
+
+
+        <card id="95466f05-a0e1-4428-9f85-73e8157db8f6" name="Daniela Reyes" size="MiniCard">
+            <property name="Card Number" value="901"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Guardian"/>
+            <alternate name="Daniela Reyes" size="MiniCard" type="B">
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Guardian"/>
+            </alternate>
+        </card>
+        <card id="6ea3f32e-ca8c-4ce6-ad70-541fcd5a83fe" name="Joe Diamond" size="MiniCard">
+            <property name="Card Number" value="902"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Seeker"/>
+            <alternate name="Joe Diamond" size="MiniCard" type="B">
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Seeker"/>
+            </alternate>
+        </card>
+        <card id="3da56ddb-25cd-4e83-b20f-b464614edd7b" name="Trish Scarborough" size="MiniCard">
+            <property name="Card Number" value="903"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Rogue"/>
+            <alternate name="Trish Scarborough" size="MiniCard" type="B">
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Rogue"/>
+            </alternate>
+        </card>
+        <card id="fcdcbc5b-b129-4ebc-bf44-96654f09bd89" name="Dexter Drake" size="MiniCard">
+            <property name="Card Number" value="904"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Mystic"/>
+            <alternate name="Dexter Drake" size="MiniCard" type="B">
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Mystic"/>
+            </alternate>
+        </card>
+        <card id="5fda9f11-b62a-4925-bed8-ad6c60e62122" name="Isabelle Barnes" size="MiniCard">
+            <property name="Card Number" value="905"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Survivor"/>
+            <alternate name="Isabelle Barnes" size="MiniCard" type="B">
+                <property name="Type" value="Mini"/>
+                <property name="Class" value="Survivor"/>
+            </alternate>
+        </card>
+
+    </cards>
+</set>

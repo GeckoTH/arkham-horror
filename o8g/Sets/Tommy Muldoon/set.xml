@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Tommy Muldoon" id="da6bf839-281f-4342-abdd-9cb4fca0a4b1" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="fb2d29bc-0c2f-4e17-b4ed-710c94d63901" name="Tommy Muldoon" size="InvestigatorCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Officer"/>
+            <property name="Traits" value="Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Willpower" value="3"/>
+            <property name="Intellect" value="3"/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="9"/>
+            <property name="Sanity" value="6"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="η Spend 1 resource, or discard a Firearm asset you control from play: Play a Firearm asset from your hand, paying its cost. It enters play with 2 additional ammo on it.&#10;ε effect: +1. Place 1 ammo on an asset you control with uses (ammo)."/>
+            <alternate name="Tommy Muldoon" size="InvestigatorCard" type="B">
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Guardian cards (κ) level 0-5, Neutral cards level 0-5.&#10;Deckbuilding Requirements (do not count toward deck size): Becky, Loose Cannon, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="64a31251-7a0d-43b0-a8e8-ff704cf3c072" name="Becky">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Custom Marlin Model 1894"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Tommy Muldoon deck only. Uses (2 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +2 ή and deal +1 damage for this attack.&#10;ι When you trigger the above η ability, exhaust Becky: This attack ignores the aloof and retaliate keywords."/>
+        </card>
+        <card id="866f9706-0ccd-445c-8fd9-24cda8bc5687" name="Loose Cannon">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - You must either discard each Firearm asset you control or lose 5 resources."/>
+        </card>
+        <card id="2f24e851-b8de-4de5-9e4b-df51829f900f" name="Overconfident">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put Overconfident into play in your threat area.&#10;Forced - After you fail a skill test: Take 1 damage.&#10;ηη: Discard Overconfident."/>
+        </card>
+        <card id="f9e7e462-5767-43df-abc1-3094449885c2" name="M1911">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Uses (4 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +1 ή and deal +1 damage for this attack."/>
+        </card>
+        <card id="5df46b85-d5bf-4ef5-bc92-929dd98c6ba2" name="Police Dog">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Creature. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="θ During an attack or investigation at your location, exhaust Police Dog: The performing investigator gets +1 skill value for this test."/>
+        </card>
+        <card id="3865cb06-a73b-4dec-ba76-e031ccb4e6dd" name="Rookie Cop">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Text" value="Rookie Cop may be assigned damage and/or horror dealt to other investigators at your location.&#10;ι When Rookie Cop is defeated: Discover 1 clue at your location."/>
+        </card>
+        <card id="9e8a9e94-fa55-448a-8e18-16b498e46164" name="Service Revolver">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Uses (3 ammo).&#10;ι After an enemy attacks you, spend 1 ammo: Fight (ή). This attack targets that enemy. You get +1 ή and deal +1 damage for this attack."/>
+        </card>
+        <card id="9854cd08-077e-463d-9ba7-374605ac6540" name="Protective Vest">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Armor."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Body"/>
+            <property name="Health" value="2"/>
+            <property name="Text" value="ι After you play Protective Vest: Search the top 6 cards of your deck for a Firearm or Upgrade card and add it to your hand. Shuffle your deck."/>
+        </card>
+        <card id="b25ec1e2-c8b5-46c4-84d7-72b23c273a4f" name="&quot;Make &apos;em sing&quot;">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έή"/>
+            <property name="Text" value="Parley. Choose an enemy at your location and test ή (X), where X is that enemy&apos;s remaining health. If you succeed, automatically evade that enemy and discover 1 clue at your location."/>
+        </card>
+        <card id="b0dfb5fd-0f7d-4316-a40a-2dde5f0da336" name="Bounty">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Fortune."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Text" value="Fast. Play after an enemy at your location is defeated.&#10;Investigators at your location gain a total of X resources, distributed as your wish. X is that enemy&apos;s printed health (to a maximum of 6)."/>
+        </card>
+        <card id="7627e7a7-21e6-472f-b1e0-d5daf1b79d22" name="Custom Grip">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Upgrade."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Attach to a Firearm asset you control.&#10;θ During your turn, except during an action, discard Custom Grip: Return attached asset to your hand. You may play a Firearm asset from your hand (paying its cost)."/>
+        </card>
+        <card id="e2396da7-ceb6-46c7-92c4-77e4f3529b95" name="Iron Sights">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Item. Upgrade."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Attach to a Firearm asset you control.&#10;η Exhaust Iron Sights: You get +3 skill value the next time you fight using attached asset this turn. This action does not provoke attacks of opportunity."/>
+        </card>
+        <card id="3d8ad484-ac26-4279-b667-2e1b7571a5d2" name="Physical Fitness">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spirit."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Text" value="Move. After this move, heal 2 damage."/>
+        </card>
+        <card id="2a757120-c44e-4b6c-8262-dcc7cd718321" name="Restrained">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Text" value="Fast. Play after a non-Elite enemy attacks you.&#10;Automatically evade that enemy and attach Restrained to it. Attached enemy cannot ready.&#10;Forced - When the round ends, if attached enemy is not a Humanoid: Discard Restrained."/>
+        </card>
+        <card id="300421eb-aa2f-447d-8b4b-185c2f5ac9a0" name="Stakeout">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Text" value="Investigate (έ). You get +2 έ for this investigation. If you succeed, heal 1 horror."/>
+        </card>
+        <card id="d4ef662a-8056-49cc-9e32-6299f30cc3cb" name="Adapt and Overcome">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ήίΰ"/>
+            <property name="Text" value="Commit only to a skill test during an attack or evasion.&#10;The performing investigator ignores the alert and retaliate keywords during this test."/>
+        </card>
+        <card id="34bf6aa1-2abb-47e4-8781-a32c65aee50c" name="Armed to the Teeth">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άήί"/>
+            <property name="Text" value="While it is committed to a skill test on an Item asset you control, Armed to the Teeth gains ΰ ΰ."/>
+        </card>
+        <card id="bab05c45-16ef-41c1-8e42-0ebd15b173e7" name="Vicious Blow">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Text" value="If this skill test is successful during an attack, that attack deals +1 damage."/>
+        </card>
+        <card id="229ca942-0883-4181-a66c-dfb934d899e3" name="Police Dog">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Creature. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="θ During an attack or investigation at your location, exhaust Police Dog: The performing investigator gets +2 skill value for this test."/>
+        </card>
+        <card id="27d38134-3df2-46ae-a31e-e11b03ca2f25" name="M1911">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Uses (4 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +2 ή and deal +1 damage for this attack. Ignore the retaliate keyword for this attack."/>
+        </card>
+        <card id="fab58abf-3659-4889-935d-c0da6745c9c7" name="Extended Barrel">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Item. Upgrade."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Attach to a Firearm asset you control.&#10;You get +1 skill value while attacking with attached asset."/>
+        </card>
+        <card id="4383d59a-0ec1-4a06-bb61-4f730ff10f73" name="On the Beat">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Text" value="Fast. Play when your turn begins.&#10;Until the end of your turn, you get +3 skill value while investigating or parleying."/>
+        </card>
+        <card id="d57b2177-1eab-4d56-be66-4afafc047c44" name="Physical Fitness">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spirit."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Text" value="Move. After this move, heal 3 damage."/>
+        </card>
+        <card id="5f393479-3e66-4864-9eb3-4cdc48b0e7f0" name="Stock Ammo Reload">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Supply."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Text" value="Place 5 ammo, divided as you choose, among Firearm assets you control."/>
+        </card>
+        <card id="5fdea083-5c8d-4977-8199-6a36452bf32b" name="Vicious Blow">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced. Expert."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Text" value="If this skill test is successful during an attack, that attack deals +1 damage (+2 damage instead if it succeeds by 2 or more)."/>
+        </card>
+        <card id="ce3b1fe9-1a8d-4cf1-8558-8c48b65a3142" name="Detective Sherman">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Eagle Eye"/>
+            <property name="Traits" value="Ally. Detective. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="έήΰ"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="3"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ή.&#10;Detective Sherman may be assigned damage and/or horror dealt to other investigators at your location.&#10;ι After damage is placed on Detective Sherman, exhaust him: Discover 1 clue at your location."/>
+        </card>
+        <card id="a42d954b-2a68-4cea-9d6f-ccf608408cb5" name="Endurance">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Text" value="Starting. (You may begin the game with 1 copy of a starting card in your opening hand.)&#10;θ Spend 1 resource: You get +1 ή for this skill test (+2 ή instead if this is an attack or evasion).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is an attack or evasion)."/>
+        </card>
+        <card id="b3fd4990-0ff1-4724-9194-6c4464f89a57" name="Stakeout">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Text" value="Investigate (έ). You get +3 έ for this investigation. If you succeed, discover 1 additional clue at your location and heal 2 horror."/>
+        </card>
+        <card id="a1d65aee-4009-494a-931e-0033f25a571b" name="Indomitable">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate. Developed."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Text" value="If an enemy has attacked an investigator at this location this round, Indomitable gains ΰ ΰ ΰ."/>
+        </card>
+        <card id="61e54907-ff6a-4522-b134-7112104cdf78" name="Protective Vest">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Armor. Police."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="4"/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Slot" value="Body"/>
+            <property name="Health" value="3"/>
+            <property name="Text" value="You have 1 additional hand slot, which may only be used to hold a Firearm asset.&#10;ι After you play Protective Vest: Search the top 9 cards of your deck for a Firearm or Upgrade card and add it to your hand. Shuffle your deck."/>
+        </card>
+        <card id="6dacb9d4-8341-4063-8b2c-16e74cb85804" name="Thompson Submachine Gun">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Firearm."/>
+            <property name="Class" value="Guardian"/>
+            <property name="Cost" value="6"/>
+            <property name="Level" value="5"/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Slot" value="Hand x2"/>
+            <property name="Text" value="Uses (6 ammo).&#10;η Spend 1 ammo: Fight (ή). You get +3 ή and deal +1 damage for this attack.&#10;ι After you resolve the above η ability, spend 1 ammo: Fight (ή). This attack deals +1 damage."/>
+        </card>
+	<card id="38cd1ac6-ac7e-4930-8088-ecf153ae15af" name="Tommy Muldoon" size="MiniCard">
+	  <property name="Card Number" value="901"/>
+	  <property name="Quantity" value="1"/>
+	  <property name="Type" value="Mini"/>
+	  <property name="Class" value="Guardian"/>
+	  <alternate name="Tommy Muldoon" size="MiniCard" type="B">
+	    <property name="Type" value="Mini"/>
+	    <property name="Class" value="Guardian"/>
+	  </alternate>
+	</card>
+    </cards>
+</set>

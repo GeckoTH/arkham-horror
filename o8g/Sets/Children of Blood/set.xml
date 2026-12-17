@@ -1,0 +1,1689 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Children of Blood" id="0313270f-2e4c-4df8-bb51-af5bfd1d8274" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="4c3479f8-100c-4c92-919f-ef60ce09dd17" name="River of Blood" size="EncounterCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Scenario"/>
+            <property name="Subtitle" value="EASY / STANDARD"/>
+            <property name="Text" value="α: -X. X is the current agenda number.&#10;γ: -2. If you fail and are at a Lair location, take 1 horror.&#10;δ: -3. If you fail and there are 1 or more [blood] tokens sealed on your investigator, after this test resolves, release 1 of those tokens and take 1 damage."/>
+            <alternate name="River of Blood" size="EncounterCard" type="B">
+                <property name="Subtitle" value="HARD / EXPERT"/>
+                <property name="Text" value="α: -X. X is 1 more than the current agenda number.&#10;γ: -3. If you are at a Lair location, take 1 horror.&#10;δ: -4. If there are 1 or more [blood] tokens sealed on your investigator, after this test resolves, release 1 of those tokens and take 1 direct damage."/>
+            </alternate>
+        </card>
+        <card id="15ce1550-1f4d-422d-8852-e5a3ec10df95" name="The First Day" size="HorizCard">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="4"/>
+            <property name="Text" value="Forced - When the enemy phase ends: If Julia Stern is at a Lair location, flip her facedown (discarding all tokens and attachments on her) and place her beneath that location, along with the top card of the encounter deck. Otherwise, if Julia Stern is ready, she moves once toward the nearest Lair location."/>
+            <alternate name="Dusk of the First Day" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Text" value="If there are a total of 2 or more encounter cards beneath locations in play, add 1 [blood] token to the chaos bag.&#10;One at a time, reveal each facedown encounter card beneath a location. If the revealed card is a treachery, discard it. If it is an enemy, spawn it at the location at which it was revealed (if this effect fulfills the objective on the current act, finish resolving this agenda before advancing the act).&#10;If there are no Civilian enemies in play, the lead investigator draws 1 of the set-aside Waterfront Civilian enemies.&#10;Ready Julia Stern. She moves once toward the nearest Civilian enemy."/>
+            </alternate>
+        </card>
+        <card id="d7d6e51e-1b95-4ca9-b1af-f480244a1d4a" name="The First Night" size="HorizCard">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="5"/>
+            <alternate name="Dawn of the Second Day" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Doom" value="5"/>
+                <property name="Text" value="Heal all damage from Julia Stern. For every 2 damage healed this way (rounded down), place 1 damage on the scenario reference card.&#10;Shuffle the top 2 cards of the encounter deck and Julia Stern together. Place these cards facedown, at random, beneath each Lair location, distributed as evenly as possible.&#10;One at a time, each investigator draws 1 of the set-aside Waterfront Civilian enemies, until no such enemies remain set-aside."/>
+            </alternate>
+        </card>
+        <card id="0ab17da5-c0dc-4cd3-9b7f-3e0e349dc440" name="The Second Day" size="HorizCard">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 3a"/>
+            <property name="Doom" value="4"/>
+            <property name="Text" value="Forced - When the enemy phase ends: If Julia Stern is at a Lair location, flip her facedown (discarding all tokens and attachments on her) and place her beneath that location, along with the top card of the encounter deck. Otherwise, if Julia Stern is ready, she moves once toward the nearest Lair location."/>
+            <alternate name="Dusk of the Second Day" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 3b"/>
+                <property name="Doom" value="4"/>
+                <property name="Text" value="If there are a total of 2 or more encounter cards beneath locations in play, add 1 [blood] token to the chaos bag.&#10;One at a time, reveal each facedown encounter card beneath a location. If the revealed card is a treachery, discard it. If it is an enemy, spawn it at the location at which it was revealed (if this effect fulfills the objective on the current act, finish resolving this agenda before advancing the act).&#10;Move all damage from the scenario reference card to Julia Stern.&#10;If there are no Civilian enemies in play, the lead investigator draws 1 of the set-aside Waterfront Civilian enemies, until no such enemies remain set-aside.&#10;Ready Julia Stern. She moves once toward the nearest Civilian enemy."/>
+            </alternate>
+        </card>
+        <card id="b5881358-0151-4f4a-a7fa-eca0901c28a9" name="The Final Night" size="HorizCard">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 4a"/>
+            <property name="Doom" value="5"/>
+            <alternate name="Final Dawn" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 4b"/>
+                <property name="Doom" value="5"/>
+                <property name="Text" value="(→R3)"/>
+            </alternate>
+        </card>
+        <card id="c7e2a69d-da0a-4deb-8946-732a711b962c" name="Locate the Lair" size="HorizCard">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 1a"/>
+            <property name="Text" value="η Investigators at the same Lair location spend 2 clues, as a group: One at a time, draw each facedown encounter card beneath your location. If you draw Julia Stern this way, place 1 resource (from the token pool) on her, as a snare.&#10;Objective - When Julia Stern enters play, immediately advance."/>
+            <alternate name="The Monster Emerges" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 1b"/>
+                <property name="Text" value="Place clues (from the token pool) on each revealed location without victory X, up to that location&apos;s clue threshold."/>
+            </alternate>
+        </card>
+        <card id="1f629f43-0ff6-4d35-bcf8-79b71b0f8e38" name="Corner the Suspect" size="HorizCard">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 2a"/>
+            <property name="Text" value="η Investigators at Julia Stern&apos;s location spend 1 π clues, as a group: Place 1 resource (from the token pool) on Julia Stern, as a snare.&#10;Objective - After Julia Stern leaves play, immediately advance."/>
+            <alternate name="The Fate of Julia Stern" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 2b"/>
+                <property name="Text" value="If Julia Stern is not in the victory display:&#10;Julia proves to be a difficult target to pin down. Even when you think you have her, you are surprised to find that she is quick to slip away into the shadows once more.&#10;Reset the act deck to Act 1a.&#10;If Julia Stern is in the victory display:&#10;After hours - days - of struggling, you finally bring Julia down. She lies in a crumpled heap on the cobblestones, her breathing ragged as she barely clings to consciousness.&#10;The investigators must decide (choose one):&#10;- &quot;There might still be hope for her.&quot; (→R1)&#10;- &quot;We need to put an end to this monster.&quot; (→R2)"/>
+            </alternate>
+        </card>
+        <card id="5c52f27e-e0a4-4375-a113-7ad2c9ec3dfa" name="Water Street" size="EncounterCard">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dawn."/>
+            <alternate name="Water Street" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dawn."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η: You go looking for help. Search the top 9 cards of your deck for an Ally asset and add it to your hand. Shuffle your deck. (Limit once per turn.)"/>
+            </alternate>
+        </card>
+        <card id="388315bf-a644-4acc-ad65-d50286a9c446" name="Water Street" size="EncounterCard">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dusk."/>
+            <alternate name="Water Street" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dusk."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After the last clue is discovered from this location: Place 1 doom on the current agenda."/>
+            </alternate>
+        </card>
+        <card id="da5aff0d-d28d-4b3e-afca-bdd68e5d0192" name="Garrison Street" size="EncounterCard">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dawn."/>
+            <alternate name="Garrison Street" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dawn."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="θ During your turn, if there are no enemies at this location: Move to a connecting location."/>
+            </alternate>
+        </card>
+        <card id="4cd20ca7-1a0a-4b23-8b40-7d2166da7b57" name="Garrison Street" size="EncounterCard">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dusk."/>
+            <alternate name="Garrison Street" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dusk."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="While there are 1 or more enemies at Garrison Street, it gets +1 shroud."/>
+            </alternate>
+        </card>
+        <card id="387362de-cacc-4b0b-9e33-e05d368368f8" name="River Docks" size="EncounterCard">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dawn."/>
+            <alternate name="River Docks" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dawn."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η Investigators at River Docks spend 3 resources, as a group: You hire a captain to take you to the island. Each investigator at this location may move to Unvisited Isle. For the remainder of the game, River Docks is connected to Unvisited Isle."/>
+            </alternate>
+        </card>
+        <card id="d393fa6b-5ede-4952-a23f-5cd92da67907" name="River Docks" size="EncounterCard">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dusk."/>
+            <alternate name="River Docks" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dusk."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η Investigators at River Docks spend 5 resources, as a group: You hire a captain to take you to the island. Each investigator at this location may move to Unvisited Isle. For the remainder of the game, River Docks is connected to Unvisited Isle."/>
+            </alternate>
+        </card>
+        <card id="3abe9819-abbc-42f5-95d3-4450a2ca4ff8" name="Main Street" size="EncounterCard">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dawn."/>
+            <alternate name="Main Street" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dawn."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="θ During your turn, if there are no enemies at this location: Move to a connecting location."/>
+            </alternate>
+        </card>
+        <card id="7862bec0-59c7-442d-a992-4904d06af5ef" name="Main Street" size="EncounterCard">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Dusk."/>
+            <alternate name="Main Street" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Dusk."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="Forced - After you discover the last clue from Main Street: You must either draw the top card of the encounter deck, or choose the nearest Monster enemy to move once toward the nearest Civilian enemy."/>
+            </alternate>
+        </card>
+        <card id="605115ff-665c-4969-a522-ceaa6e1168ef" name="Erwin Bridge" size="EncounterCard">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Central. Dawn."/>
+            <alternate name="Erwin Bridge" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Central. Dawn."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="0"/>
+                <property name="Text" value="Forced - After you fail a fight or evade test at this location: Test ί (2). If you fail, take 1 damage, disengage from each enemy, and move to Unvisited Isle."/>
+            </alternate>
+        </card>
+        <card id="92e3b758-0634-42f7-9402-5ac2324c8d23" name="Erwin Bridge" size="EncounterCard">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Central. Dusk."/>
+            <alternate name="Erwin Bridge" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Central. Dusk."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="0"/>
+                <property name="Text" value="Forced - After you fail a fight or evade test at this location: Test ί (4). If you fail, take 1 direct damage, disengage from each enemy, and move to Unvisited Isle."/>
+            </alternate>
+        </card>
+        <card id="ad5d7191-611b-4f89-8311-150ea9aaa5cc" name="Unvisited Isle" size="EncounterCard">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Lair. Dawn."/>
+            <property name="Text" value="While enemies are moving, Unvisited Isle is considered to be connected to River Docks, and vice versa."/>
+            <alternate name="Unvisited Isle" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Lair. Dawn."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="3π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="As an additional cost to leave Unvisited Isle, you must spend 1 action.&#10;θ If there are no clues on Unvisited Isle, add 1 [blood] token to the chaos bag: Remember that &quot;the investigators found a sacrificial dagger.&quot;"/>
+            </alternate>
+        </card>
+        <card id="baf481b6-a2b9-49a2-a52e-ead27b1952cc" name="Unvisited Isle" size="EncounterCard">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Lair. Dusk."/>
+            <property name="Text" value="While enemies are moving, Unvisited Isle is considered to be connected to River Docks, and vice versa."/>
+            <alternate name="Unvisited Isle" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Lair. Dusk."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="3π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="As an additional cost to leave Unvisited Isle, you must spend 1 action.&#10;θ If there are no clues on Unvisited Isle, add 2 [blood] tokens to the chaos bag: Remember that &quot;the investigators found a sacrificial dagger.&quot;"/>
+            </alternate>
+        </card>
+        <card id="9cc4f361-a23a-4cdc-8eb9-876aa78563d9" name="Waterfront Warehouse" size="EncounterCard">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Lair. Dawn."/>
+            <alternate name="Waterfront Warehouse" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Lair. Dawn."/>
+                <property name="Shroud" value="5"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η If there are no clues on Waterfront Warehouse and no facedown encounter cards beneath it, add 1 [blood] token to the chaos bag: You set fire to the warehouse. Each investigator and enemy at this location moves to a connecting location. Add Waterfront Warehouse to the victory display."/>
+            </alternate>
+        </card>
+        <card id="140aa4b6-3df3-43bf-a60d-19b2743bcaaf" name="Waterfront Warehouse" size="EncounterCard">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Lair. Dusk."/>
+            <alternate name="Waterfront Warehouse" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Lair. Dusk."/>
+                <property name="Shroud" value="5"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η If there are no clues on Waterfront Warehouse and no facedown encounter cards beneath it, add 2 [blood] tokens to the chaos bag: You set fire to the warehouse. Each investigator and enemy at this location moves to a connecting location. Add Waterfront Warehouse to the victory display."/>
+            </alternate>
+        </card>
+        <card id="1850ea19-ac13-46a4-b2cf-24b903d98802" name="Back Alley" size="EncounterCard">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Lair. Dawn."/>
+            <alternate name="Back Alley" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Lair. Dawn."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η If there are no clues on Back Alley and no facedown encounter cards beneath it, add 1 [blood] token to the chaos bag: You perform a ritual to cleanse the alley. Each investigator and enemy at this location moves to a connecting location. Add Back Alley to the victory display."/>
+            </alternate>
+        </card>
+        <card id="098d58ed-f64f-4bb0-911c-3b4ba6959d77" name="Back Alley" size="EncounterCard">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Arkham. Lair. Dusk."/>
+            <alternate name="Back Alley" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Arkham. Lair. Dusk."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η If there are no clues on Back Alley and no facedown encounter cards beneath it, add 2 [blood] tokens to the chaos bag: You perform a ritual to cleanse the alley. Each investigator and enemy at this location moves to a connecting location. Add Back Alley to the victory display."/>
+            </alternate>
+        </card>
+        <card id="17fa0ce0-8153-4df5-a20b-f99d0f9700cd" name="Julia Stern" size="EncounterCard">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="On the Run"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="6"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Elusive. Patrol (nearest Civilian enemy). Predator.&#10;Julia Stern gets +1 π health.&#10;Forced - When damage would be dealt to Julia Stern: Remove 1 snare from her. If you cannot, reduce that damage to 0."/>
+        </card>
+        <card id="eed728b0-5f1b-4157-9249-17a3f318ae21" name="Julia Stern" size="EncounterCard">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Stalking the Streets"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Elusive. Patrol (nearest Civilian enemy). Predator. Retaliate.&#10;Julia Stern gets +1 π health.&#10;Forced - When damage would be dealt to Julia Stern: Remove 1 snare from her. If you cannot, reduce that damage to 0."/>
+        </card>
+        <card id="7dd5362e-69f4-4630-9a17-8696cff226ed" name="Julia Stern" size="EncounterCard">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Preying Upon Arkham"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Elusive. Patrol (nearest Civilian enemy). Predator. Retaliate.&#10;Julia Stern gets +2 π health.&#10;Forced - When damage would be dealt to Julia Stern: Remove 1 snare from her. If you cannot, reduce that damage to 0."/>
+        </card>
+        <card id="8eb576eb-7206-458b-8aed-d79995d29c27" name="Waterfront Civilian" size="EncounterCard">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="4"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Civilian."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Victory Points" value="0"/>
+            <property name="Text" value="Aloof. Doomed.&#10;Spawn - Any empty Arkham location.&#10;η: Parley. Test ά (2). If you succeed, set this enemy aside, out of play."/>
+        </card>
+        <card id="116ee1b5-89c5-4571-b981-01ab94e1b8e8" name="Burning Daylight" size="EncounterCard">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Scheme."/>
+            <property name="Text" value="Revelation - If the current agenda is 1a or 3a, place 1 doom on it (this can cause the current agenda to advance). Otherwise, test ά (3). If you fail, draw 1 random set-aside Monster enemy."/>
+        </card>
+        <card id="adae926e-209c-4de5-a7ee-ed54cb915160" name="Detective Reynolds">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="In Over His Head"/>
+            <property name="Traits" value="Ally. Police."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="3"/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="3"/>
+            <property name="Sanity" value="3"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 έ.&#10;ι After you discover 1 or more clues, exhaust Detective Reynolds: Draw the top card of the encounter deck. Discover 1 clue from your location or a revealed connecting location."/>
+        </card>
+        <card id="0f66f23e-0fef-422e-ab76-63dc24f8383c" name="Fang of Zburamoarte">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="River of Blood"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Relic."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="3"/>
+            <property name="Skill Icons" value="ήή"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Uses (4 charges).&#10;η: Fight (ή). You get +3 ή for this attack. As an additional cost to activate this ability, you may spend 1 charge to reveal 2 chaos tokens for this skill test instead of 1 (resolve both tokens). This attack deals +1 damage for each [blood] token revealed during this test."/>
+        </card>
+
+
+
+
+	
+        <card id="e8163566-2531-4dde-bd7d-635715c53bd5" name="New Horizons" size="EncounterCard">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Scenario"/>
+            <property name="Subtitle" value="EASY / STANDARD"/>
+            <property name="Text" value="α: -X. X is the current act number.&#10;β: -1. If there is a [blood] token sealed on your investigator, reveal an additional token. After this test resolves, release 1 [blood] token sealed on you.&#10;γ: -3 (-5 instead if there is a [blood] token sealed on your investigator. After this test resolves, release 1 [blood] token sealed on you).&#10;δ: -4. If you fail and there is a [blood] token sealed on your investigator, take 1 damage and release 1 [blood] token sealed on you."/>
+            <alternate name="New Horizons" size="EncounterCard" type="B">
+                <property name="Subtitle" value="HARD / EXPERT"/>
+                <property name="Text" value="α: -X. X is 1 more than the current act number.&#10;β: -2. If there is a [blood] token sealed on your investigator, reveal an additional token.&#10;γ: -3. If there is a [blood] token sealed on your investigator, you automatically fail instead.&#10;δ: -4. After this test resolves, if there is a [blood] token sealed on your investigator, take 1 damage and release 1 [blood] token sealed on you."/>
+            </alternate>
+        </card>
+        <card id="1aa0a9b4-92fc-47ea-b141-689650b21b93" name="Busy Day" size="HorizCard">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="5"/>
+            <alternate name="Too Much Attention" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Doom" value="5"/>
+                <property name="Text" value="Spawn the set-aside Javier Rivera enemy engaged with the investigator with the most clues."/>
+            </alternate>
+        </card>
+        <card id="6ddaf7ef-57a9-4995-8bcf-3412e03ff281" name="Quiet Night" size="HorizCard">
+            <property name="Card Number" value="33"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="6"/>
+            <alternate name="Something Has Heard You" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Doom" value="6"/>
+                <property name="Text" value="Spawn the set-aside Night Watchman enemy at the Factory Floor nearest the most investigators."/>
+            </alternate>
+        </card>
+        <card id="952404a9-45dd-4e03-a375-8a858eb34636" name="Digging Deeper (v. I)" size="HorizCard">
+            <property name="Card Number" value="34"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="12"/>
+            <alternate name="Too Deep!" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Doom" value="12"/>
+                <property name="Text" value="(→R4)"/>
+            </alternate>
+        </card>
+        <card id="883c54b8-aaa6-40da-aed6-f699d7a6b386" name="Digging Deeper (v. II)" size="HorizCard">
+            <property name="Card Number" value="35"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="14"/>
+            <alternate name="Too Deep!" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Doom" value="14"/>
+                <property name="Text" value="(→R4)"/>
+            </alternate>
+        </card>
+        <card id="fd73e140-8c3b-4eb2-a803-e753d6ccdd83" name="To New Horizons" size="HorizCard">
+            <property name="Card Number" value="36"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 1a"/>
+            <property name="Clues" value="3π"/>
+            <property name="Text" value="Objective - If each surviving investigator has resigned, (→R1).&#10;Objective - At the end of the round, investigators at Storage may spend the requisite clues, as a group, to advance."/>
+            <alternate name="The Path Below" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 1b"/>
+                <property name="Clues" value="3π"/>
+                <property name="Text" value="Put the set-aside Cavern Entrance location into play.&#10;Search all in- and out-of-play areas for all 4 copies of the Factory Worker enemy and remove them from the game.&#10;Shuffle the set-aside Flying Terrors encounter set and each copy of the set-aside Echoing in Darkness treachery into the encounter deck."/>
+            </alternate>
+        </card>
+        <card id="738a3bdf-2417-4f1f-a029-ee888fcb5367" name="The Search for Answers" size="HorizCard">
+            <property name="Card Number" value="37"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 2a"/>
+            <property name="Text" value="Objective - If each surviving investigator has resigned, (→R1).&#10;Objective - At the end of the round, if there are exactly 2 clues on this act, advance."/>
+            <alternate name="Evidence Secured" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 2b"/>
+                <property name="Text" value="Put the set-aside Descending Tunnel location into play."/>
+            </alternate>
+        </card>
+        <card id="e2306341-b75d-4166-8456-979adf75c966" name="Bring Down the Beast" size="HorizCard">
+            <property name="Card Number" value="38"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 3a"/>
+            <property name="Text" value="Objective - If each surviving investigator has resigned, (→R2).&#10;Objective - If Zburamoarte is defeated, advance."/>
+            <alternate name="Nightmare Slain" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 3b"/>
+                <property name="Text" value="(→R3)"/>
+            </alternate>
+        </card>
+        <card id="1a12e8f8-b7aa-44e2-8ac9-08ae28cf9f34" name="Factory Floor" size="EncounterCard">
+            <property name="Card Number" value="39"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="West"/>
+            <property name="Traits" value="Warehouse. Day."/>
+            <alternate name="Factory Floor" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="West"/>
+                <property name="Traits" value="Warehouse. Day."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you discover 1 or more clues at this location: Each investigator at this location loses 1 resource."/>
+            </alternate>
+        </card>
+        <card id="2ce49653-8743-48b3-943b-bdd372792a0d" name="Factory Floor" size="EncounterCard">
+            <property name="Card Number" value="40"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="East"/>
+            <property name="Traits" value="Warehouse. Day."/>
+            <alternate name="Factory Floor" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="East"/>
+                <property name="Traits" value="Warehouse. Day."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you discover 1 or more clues at this location: Each investigator at this location chooses and discards 1 card from their hand."/>
+            </alternate>
+        </card>
+        <card id="6a625208-eab1-4259-9b3f-254c17410bac" name="Manager&apos;s Office" size="EncounterCard">
+            <property name="Card Number" value="41"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Warehouse. Day."/>
+            <property name="Text" value="Investigators cannot enter Manager&apos;s Office unless &quot;the investigators stole the manager&apos;s keys.&quot;"/>
+            <alternate name="Manager&apos;s Office" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Warehouse. Day."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="η: Add one exhausted enemy at this location to the victory display. Each other enemy and investigator at this location moves to Factory Floor (West). Remove this location from the game (or, if there are no clues on it, add it to the victory display instead)."/>
+            </alternate>
+        </card>
+        <card id="bf8cdad7-3f5f-4582-8c39-d4e7bf726da4" name="Loading Dock" size="EncounterCard">
+            <property name="Card Number" value="42"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Warehouse. Day."/>
+            <alternate name="Loading Dock" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Warehouse. Day."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η: Resign. You leave the factory behind.&#10;θ If there are no clues on this location, add 1 [blood] token to the chaos bag: Remember that &quot;the investigators found forged permits.&quot; (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="8bc02f46-079e-4af3-bd84-3a212f0f8400" name="Storage" size="EncounterCard">
+            <property name="Card Number" value="43"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Warehouse. Day."/>
+            <alternate name="Storage" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Warehouse. Day."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="ι After you successfully investigate this location, instead of discovering clues: Draw 2 cards. (Limit once per phase.)"/>
+            </alternate>
+        </card>
+        <card id="c8004b20-5fec-4b91-833c-7cb4a699bb16" name="Factory Floor" size="EncounterCard">
+            <property name="Card Number" value="44"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="West"/>
+            <property name="Traits" value="Warehouse. Night."/>
+            <alternate name="Factory Floor" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="West"/>
+                <property name="Traits" value="Warehouse. Night."/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you discover the last clue from this location: You must either add 1 [blood] token to the chaos bag, or place 1 doom on the current agenda."/>
+            </alternate>
+        </card>
+        <card id="b9c871be-b748-4110-a3c0-3160d8fadbe8" name="Factory Floor" size="EncounterCard">
+            <property name="Card Number" value="45"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="East"/>
+            <property name="Traits" value="Warehouse. Night."/>
+            <alternate name="Factory Floor" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="East"/>
+                <property name="Traits" value="Warehouse. Night."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you discover the last clue from this location: You must either add 1 [blood] token to the chaos bag, or draw the top card of the encounter deck."/>
+            </alternate>
+        </card>
+        <card id="4b774a94-c76b-4063-93ef-0a70333e6aee" name="Manager&apos;s Office" size="EncounterCard">
+            <property name="Card Number" value="46"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Warehouse. Night."/>
+            <property name="Text" value="Investigators cannot enter Manager&apos;s Office unless &quot;the investigators found the manager&apos;s keys.&quot;"/>
+            <alternate name="Manager&apos;s Office" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Warehouse. Night."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="θ If there are no clues on Manager&apos;s Office, add 1 [blood] token to the chaos bag: Remember &quot;the investigators found a sheet of arcane symbols.&quot; (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="b9707b45-3ae4-4a40-b1e1-5af798d81bdf" name="Loading Dock" size="EncounterCard">
+            <property name="Card Number" value="47"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Warehouse. Night."/>
+            <alternate name="Loading Dock" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Warehouse. Night."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η: Test ή (3) to force the loading door open. You may place 1 doom on the current agenda to decrease the difficulty of this test by 2. If you succeed, for the remainder of the scenario, this location gains: &quot;η: Resign.&quot;"/>
+            </alternate>
+        </card>
+        <card id="bf16dbea-6ee7-4d2b-a066-4ca6c4bb7413" name="Storage" size="EncounterCard">
+            <property name="Card Number" value="48"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Warehouse. Night."/>
+            <alternate name="Storage" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Warehouse. Night."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="θ If there are no clues on Storage, add 1 [blood] token to the chaos bag: Remember that &quot;the investigators found the manager&apos;s keys.&quot; (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="316de27e-1e3b-4dfc-94f1-fb840f462554" name="Cavern Entrance" size="EncounterCard">
+            <property name="Card Number" value="49"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="Shallow Tunnels"/>
+            <property name="Traits" value="Cave. Central."/>
+            <alternate name="Cavern Entrance" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Shallow Tunnels"/>
+                <property name="Traits" value="Cave. Central."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - When this location is revealed: Put each set-aside copy of Side Chamber into play."/>
+            </alternate>
+        </card>
+        <card id="06363cc4-c025-4406-b788-2a2af21f572a" name="Cavern Entrance" size="EncounterCard">
+            <property name="Card Number" value="50"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="Darkest Depths"/>
+            <property name="Traits" value="Cave. Central."/>
+            <alternate name="Cavern Entrance" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Darkest Depths"/>
+                <property name="Traits" value="Cave. Central."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="η Investigators at this location spend 1 π clues, as a group: Put a set-aside Side Chamber location into play, at random."/>
+            </alternate>
+        </card>
+        <card id="4faeecbf-9cfa-4fef-a46b-ee6a8d946123" name="Descending Tunnel" size="EncounterCard">
+            <property name="Card Number" value="51"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Cave. Lair."/>
+            <alternate name="Zburamoarte&apos;s Lair" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Cave. Lair."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - When Zburamoarte&apos;s Lair is revealed: Spawn the set-aside Zburamoarte enemy here. Add 2 [blood] tokens to the chaos bag.&#10;η Investigators at this location spend 1 π clues, as a group: Fight. You attack Zburamoarte. This attack is automatically successful and deals +1 damage."/>
+            </alternate>
+        </card>
+        <card id="ec6f3f9f-c77a-4a83-82b2-37103ef16b98" name="Side Chamber" size="EncounterCard">
+            <property name="Card Number" value="52"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="Shallow Tunnels"/>
+            <property name="Traits" value="Cave. Lab."/>
+            <property name="Text" value="As an additional cost to enter Side Chamber, investigators at Cavern Entrance must spend 1 π clues, as a group."/>
+            <alternate name="Hidden Laboratory" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Shallow Tunnels"/>
+                <property name="Traits" value="Cave. Lab."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η: You learn about vile experiments using the blood of a fearsome monster. Place 1 clue (from the token pool) on the current act. Then, test έ (4). If you fail, add 1 [blood] token to the chaos bag. (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="b4c31f63-a307-445a-8d32-d1599018da70" name="Side Chamber" size="EncounterCard">
+            <property name="Card Number" value="53"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="Shallow Tunnels"/>
+            <property name="Traits" value="Cave."/>
+            <property name="Text" value="As an additional cost to enter Side Chamber, investigators at Cavern Entrance must spend 1 π clues, as a group."/>
+            <alternate name="Locked Chamber" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Shallow Tunnels"/>
+                <property name="Traits" value="Cave."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η Investigators at Locked Chamber spend 1 π clues, as a group: You learn something recently broke out of this room. Place 1 clue (from the token pool) on the current act. (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="93df7cef-40e1-42ad-b667-e89dbce15884" name="Side Chamber" size="EncounterCard">
+            <property name="Card Number" value="54"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="Shallow Tunnels"/>
+            <property name="Traits" value="Cave."/>
+            <property name="Text" value="As an additional cost to enter Side Chamber, investigators at Cavern Entrance must spend 1 π clues, as a group."/>
+            <alternate name="Secret Chamber" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Shallow Tunnels"/>
+                <property name="Traits" value="Cave."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="Forced - When Secret Chamber is revealed: Spawn 1 of the set-aside Blighted Worker enemies, exhausted, at this location (if there are 3 or 4 investigators in the game, spawn 2 of those enemies, instead). Shuffle each remaining Blighted Worker enemy into the encounter deck."/>
+            </alternate>
+        </card>
+        <card id="95b22f8e-5979-4024-8f05-88b66c98d2b0" name="Side Chamber" size="EncounterCard">
+            <property name="Card Number" value="55"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+	    <property name="Subtitle" value="Darkest Depths"/>
+            <property name="Traits" value="Cave. Lab."/>
+            <alternate name="Hidden Laboratory" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Darkest Depths"/>
+                <property name="Traits" value="Cave. Lab."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η Add 1 [blood] token to the chaos bag: You learn about vile experiments using the blood of a fearsome monster. Place 1 clue (from the token pool) on the current act. (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="09f45bdc-9a9a-4443-b4b4-ce6813d4170b" name="Side Chamber" size="EncounterCard">
+            <property name="Card Number" value="56"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+	    <property name="Subtitle" value="Darkest Depths"/>
+            <property name="Traits" value="Cave."/>
+            <alternate name="Locked Chamber" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Darkest Depths"/>
+                <property name="Traits" value="Cave."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="2"/>
+                <property name="Text" value="η Investigators at Locked Chamber spend 1 π clues, as a group: The investigators learn something broke out of this room. Place 1 clue (from the token pool) on the current act. (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="e79310c4-486d-4790-be62-10fa0cbab668" name="Side Chamber" size="EncounterCard">
+            <property name="Card Number" value="57"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Location"/>
+	    <property name="Subtitle" value="Darkest Depths"/>
+            <property name="Traits" value="Cave."/>
+            <alternate name="Secret Chamber" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Darkest Depths"/>
+                <property name="Traits" value="Cave."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="2π"/>
+                <property name="Text" value="Forced - When Secret Chamber is revealed: Spawn each set-aside Blighted Worker enemy at this location.&#10;η: Test ί (X), where X is the number of ready enemies at this location. If you succeed, disengage from each enemy and move to a connecting location. This action does not provoke attacks of opportunity."/>
+            </alternate>
+        </card>
+        <card id="1e6095c8-ba5b-4af5-8e5d-06c3b587396c" name="Zburamoarte" size="EncounterCard">
+            <property name="Card Number" value="58"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Lethargic Beast"/>
+            <property name="Traits" value="Monster. Abomination. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Massive. Predator. Retaliate.&#10;Zburamoarte gets +3 π health and cannot move.&#10;Forced - After this enemy deals damage: Heal 1 damage from it."/>
+        </card>
+        <card id="36852cf1-e6cc-4d7d-9f29-dcd427bbd394" name="Zburamoarte" size="EncounterCard">
+            <property name="Card Number" value="59"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="The Source of the Blight"/>
+            <property name="Traits" value="Monster. Abomination. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Alert. Massive. Predator. Retaliate.&#10;Zburamoarte gets +3 π health and cannot move.&#10;Forced - After this enemy deals damage: Heal 1 π damage from it."/>
+        </card>
+        <card id="f230c01f-7927-4075-9ea8-a6841e693afc" name="Zburamoarte" size="EncounterCard">
+            <property name="Card Number" value="60"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Progenitor of Monsters"/>
+            <property name="Traits" value="Monster. Abomination. Elite."/>
+            <property name="Combat" value="5"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="8"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Alert. Massive. Predator. Retaliate.&#10;Zburamoarte gets +3 π health and cannot move.&#10;Forced - After this enemy deals damage: Heal 4 damage from it."/>
+        </card>
+        <card id="975309fc-0470-4ce5-a604-43338a14c038" name="Javier Rivera" size="EncounterCard">
+            <property name="Card Number" value="61"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="New Horizons Manager"/>
+            <property name="Traits" value="Humanoid. Civilian. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Doomed. Hunter.&#10;Each investigation and parley test at this enemy&apos;s location gets +2 difficulty.&#10;η: Parley. Test ί (4). If this enemy is exhausted, this test automatically succeeds. If you succeed, remember &quot;the investigators stole the manager&apos;s keys.&quot;"/>
+        </card>
+        <card id="40036712-15b9-4ec9-9739-e0e174e8995b" name="Night Watchman" size="EncounterCard">
+            <property name="Card Number" value="62"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Bloodthirsty Butcher"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="6"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Hunter. Predator. Prey (most clues). Retaliate.&#10;Forced - After an investigator discovers 1 or more clues: If Night Watchman is exhausted, ready it. Otherwise, it disengages from each investigator and moves once toward the location at which the clue was discovered."/>
+        </card>
+        <card id="1099fbb7-d6d0-4c8b-97a7-2c66c0851662" name="Factory Worker" size="EncounterCard">
+            <property name="Card Number" value="63"/>
+            <property name="Quantity" value="4"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Civilian."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Doomed. Patrol (nearest location with no Elite enemies).&#10;Factory Worker&apos;s location gets +1 shroud.&#10;η: Parley. Test έ (2). If you succeed, discard this enemy."/>
+        </card>
+        <card id="b2044c48-f62f-4650-9788-3a9542edc970" name="Blighted Worker" size="EncounterCard">
+            <property name="Card Number" value="64"/>
+            <property name="Quantity" value="4"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Hunter.&#10;Forced - After Blighted Worker attacks you, if there are no [blood] tokens sealed on your investigator: Search the chaos bag for a [blood] token and seal it on you. If you cannot, choose and discard 1 card from your hand."/>
+        </card>
+        <card id="9d0f67bd-ee8f-4723-8e34-f90b112aa59c" name="Echoing in Darkness" size="EncounterCard">
+            <property name="Card Number" value="65"/>
+            <property name="Quantity" value="4"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Text" value="Revelation - Put Echoing in Darkness into play in your threat area. Limit 1 per investigator.&#10;Forced - After you draw and resolve another treachery from the encounter deck, discard Echoing in Darkness: Draw the top card of the encounter deck.&#10;η: Test ά (3). If you succeed, discard Echoing in Darkness."/>
+        </card>
+        <card id="625e033b-9b86-4d6d-b4ee-1a21a5879e9e" name="Sanguine Song">
+            <property name="Card Number" value="66"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="3"/>
+            <property name="Skill Icons" value="έέ"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Uses (4 charges).&#10;η: Investigate (έ). You get +3 έ for this investigation. As an additional cost to activate this ability, you may spend 1 charge to reveal 2 chaos tokens for this skill test instead of 1 (resolve both tokens). If you succeed, discover 1 additional clue for each [blood] token revealed during this test."/>
+        </card>
+        <card id="51275f18-57a2-4a26-b72f-39aa203756b7" name="Forged Permit">
+            <property name="Card Number" value="67"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="New Horizons"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Evidence. Illicit."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="1"/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Text" value="θ Discard Forged Permit: Play an Item asset from your hand, ignoring its resource cost. You may resolve an η ability on that asset, ignoring its η cost."/>
+        </card>
+
+
+
+
+	
+        <card id="bd2d8546-9fc8-4c82-a571-98134a97efb0" name="Blood Money" size="EncounterCard">
+            <property name="Card Number" value="68"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Scenario"/>
+            <property name="Subtitle" value="EASY / STANDARD"/>
+            <property name="Text" value="α: -X. X is 1 more than the number of [blood] tokens sealed on your investigator.&#10;β: -2. If you fail during an attack or evasion targeting a Monster enemy, add 1 [blood] token to the chaos bag.&#10;γ: -3. If you fail and there is a [blood] token sealed on your investigator, place 1 of your clues on your location.&#10;δ: -4. If you fail, ready the nearest exhausted Monster enemy."/>
+            <alternate name="Blood Money" size="EncounterCard" type="B">
+                <property name="Subtitle" value="HARD / EXPERT"/>
+                <property name="Text" value="α: -X. X is 2 more than the number of [blood] tokens sealed on your investigator.&#10;β: -3. If this token is revealed during an attack or evasion targeting a Monster enemy, after this test resolves, add 1 [blood] token to the chaos bag.&#10;γ: -4. If you fail and there is a [blood] token sealed on your investigator, place 1 of your clues on your location.&#10;δ: -5. If you fail, ready the nearest exhausted Monster enemy."/>
+            </alternate>
+        </card>
+        <card id="c5fe9846-cbcc-48e5-8057-fb671a1cd2b6" name="Party Without a Host" size="HorizCard">
+            <property name="Card Number" value="69"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 1a"/>
+            <property name="Doom" value="5"/>
+            <property name="Text" value="Each Ally, Civilian, and Cultist card gains victory 0."/>
+            <alternate name="The Host with the Most" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 1b"/>
+                <property name="Doom" value="5"/>
+                <property name="Text" value="If Julia Stern is set-aside, spawn her at Dining Hall (otherwise, spawn 1 of the set-aside Spawn of Zburamoarte enemies instead).&#10;Search the encounter deck, discard pile, and all in-play areas for 1 Civilian enemy and add that enemy to the victory display (2 Civilian enemies instead if playing on Hard or Expert difficulty).&#10;Search the encounter deck and discard pile for 1 π Civilian enemies. Spawn each of these enemies at a different location (with no investigators, if able)."/>
+            </alternate>
+        </card>
+        <card id="7851b9ca-9551-48c6-8bf6-6857f3519c5a" name="Feeding Frenzy (v. I)" size="HorizCard">
+            <property name="Card Number" value="70"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="2"/>
+            <property name="Text" value="Each Ally, Civilian, and Cultist card gains victory 0."/>
+            <alternate name="Violent Rebirth" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Doom" value="2"/>
+                <property name="Text" value="For each Ally, Civilian, and Cultist card in the victory display, spawn 1 of the set-aside Child of Blood enemies, exhausted, at the location with the most investigators. For each enemy you cannot spawn, add 1 [blood] token to the chaos bag instead.&#10;Shuffle the encounter discard pile and each remaining set-aside Child of Blood enemy into the encounter deck."/>
+            </alternate>
+        </card>
+        <card id="848f38c9-b084-49aa-862a-78977d8e37ec" name="Feeding Frenzy (v. II)" size="HorizCard">
+            <property name="Card Number" value="71"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 2a"/>
+            <property name="Doom" value="3"/>
+            <property name="Text" value="Each Ally, Civilian, and Cultist card gains victory 0."/>
+            <alternate name="Violent Rebirth" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 2b"/>
+                <property name="Doom" value="3"/>
+                <property name="Text" value="For each Ally, Civilian, and Cultist card in the victory display, spawn 1 of the set-aside Child of Blood enemies, exhausted, at the location with the most investigators.&#10;Shuffle the encounter discard pile and each remaining set-aside Child of Blood enemy into the encounter deck."/>
+            </alternate>
+        </card>
+        <card id="927f108a-2c4d-4b3c-989a-2b1ab59301f5" name="Under a Blood Moon" size="HorizCard">
+            <property name="Card Number" value="72"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Agenda"/>
+            <property name="Subtitle" value="Agenda 3a"/>
+            <property name="Doom" value="8"/>
+            <property name="Text" value="Forced - After a Civilian or Cultist enemy is defeated via the predator keyword: Remove the defeated enemy from the game. Search the encounter deck and discard pile for a Monster enemy and spawn it, exhausted, at the defeated enemy&apos;s former location."/>
+            <alternate name="Bleeding Out" size="HorizCard" type="B">
+                <property name="Type" value="Agenda"/>
+                <property name="Subtitle" value="Agenda 3b"/>
+                <property name="Doom" value="8"/>
+                <property name="Text" value="Each investigator who has not been eliminated is defeated."/>
+            </alternate>
+        </card>
+        <card id="aaab9564-32d3-40d0-b5b4-f56a0da46cc3" name="Deal or No Deal" size="HorizCard">
+            <property name="Card Number" value="73"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 1a"/>
+            <property name="Text" value="θ Choose a ready Suspicious Guest enemy at your location and spend either 1 clue or 2 resources: Parley. ([codex] A).&#10;Objective - At the end of the round, if Priscilla Thomas is not in play, advance."/>
+            <alternate name="First Refusal" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 1b"/>
+                <property name="Text" value="Put the set-aside Master Bedroom into play. If the Balcony is set aside, also put it into play.&#10;Place 1 π clues (from the token pool) on each revealed location without victory X, up to its clue threshold.&#10;Shuffle each set-aside Cultist enemy and each copy of the Sanguine Rebirth treachery into the encounter deck.&#10;Release each chaos token sealed on each enemy in play."/>
+            </alternate>
+        </card>
+        <card id="92751d3c-625f-4dff-a1a3-2c4c534681f1" name="Where Is Wilkes?" size="HorizCard">
+            <property name="Card Number" value="74"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 2a"/>
+            <property name="Text" value="Objective - After an investigator enters the Master Bedroom, immediately advance."/>
+            <alternate name="Howard&apos;s Arrival" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 2b"/>
+                <property name="Text" value="Spawn the set-aside Howard Wilkes enemy at the Master Bedroom.&#10;Check your campaign log. If the investigators defeated Zburamoarte, exhaust Howard Wilkes and disengage him from each investigator. Otherwise, he attacks each investigator at Master Bedroom.&#10;Place 1 π clues (from the token pool) on each revealed location without victory X, up to that location&apos;s clue threshold.&#10;Flip the Foyer to its (Bloody Night) side.&#10;If agenda 1a is in play, advance it immediately."/>
+            </alternate>
+        </card>
+        <card id="7f216a77-161e-4958-9310-caab720635c6" name="Bloodbath" size="HorizCard">
+            <property name="Card Number" value="75"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Act"/>
+            <property name="Subtitle" value="Act 3a"/>
+            <property name="Text" value="η: Parley. Test ά or έ (4). You may spend 1 π clues to automatically succeed. If you succeed, move each Civilian enemy at your location to a connecting location.&#10;Objective - If Howard Wilkes is defeated, immediately advance.&#10;Objective - If each surviving investigator has resigned, immediately advance."/>
+            <alternate name="Party&apos;s Over" size="HorizCard" type="B">
+                <property name="Type" value="Act"/>
+                <property name="Subtitle" value="Act 3b"/>
+                <property name="Text" value="If this act advanced because Howard Wilkes was defeated:&#10;After a long and bloody struggle, you manage to put Howard Wilkes down for good. You hope that this nightmare will finally be fully behind you.&#10;(→R1)&#10;If this act advanced because each surviving investigator has resigned:&#10;You manage to escape from the party with your life. You can only hope you&apos;ve saved enough of the guests and delayed Howard&apos;s plans long enough to make a difference.&#10;(→R2)"/>
+            </alternate>
+        </card>
+        <card id="30ce5ddc-438d-4ff1-8af6-f365d0353de0" name="Foyer" size="EncounterCard">
+            <property name="Card Number" value="76"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Subtitle" value="Boring Party"/>
+            <property name="Traits" value="Hall."/>
+            <property name="Shroud" value="2"/>
+            <property name="Clues" value="0"/>
+            <property name="Text" value="η: Place 1 clue (from the token pool) on each revealed location without victory X, up to its clue threshold.&#10;η: Resign. You never were a party person."/>
+            <alternate name="Foyer" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Subtitle" value="Bloody Night"/>
+                <property name="Traits" value="Hall."/>
+                <property name="Shroud" value="2"/>
+                <property name="Clues" value="0"/>
+                <property name="Text" value="η: Place a Civilian enemy at this location beneath the scenario reference card.&#10;η: Resign. You escape with your life."/>
+            </alternate>
+        </card>
+        <card id="066eee92-28a2-43eb-a602-f53f91738077" name="Dining Hall" size="EncounterCard">
+            <property name="Card Number" value="77"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Hall."/>
+            <alternate name="Dining Hall" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Hall."/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Each enemy at this location gets +1 fight and -1 evade.&#10;ι After you successfully evade an enemy by 2 or more at this location: Deal 1 damage to that enemy. (Limit once per turn.)"/>
+            </alternate>
+        </card>
+        <card id="55f32ff6-8330-42a4-a6a0-3b715719f785" name="Study" size="EncounterCard">
+            <property name="Card Number" value="78"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value=""/>
+            <alternate name="Study" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value=""/>
+                <property name="Shroud" value="3"/>
+                <property name="Clues" value="1π"/>
+                <property name="Text" value="Forced - After you fail an investigation at this location: Draw the top card of the encounter deck."/>
+            </alternate>
+        </card>
+        <card id="9708102c-eef7-4249-98a2-7c8969bcc1e1" name="Master Bedroom" size="EncounterCard">
+            <property name="Card Number" value="79"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value="Lair."/>
+            <property name="Text" value="As an additional cost to enter this location, investigators at the same connecting location must spend 3 π clues, as a group."/>
+            <alternate name="Master Bedroom" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value="Lair."/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="2π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="The first treachery drawn from the encounter deck at this location each mythos phase gains surge."/>
+            </alternate>
+        </card>
+        <card id="e3c510cf-d82c-4fe3-81c5-d455f22ba162" name="Kitchen" size="EncounterCard">
+            <property name="Card Number" value="80"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value=""/>
+            <alternate name="Kitchen" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value=""/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="Forced - After the last clue is discovered from this location: Each investigator at this location takes 1 direct horror."/>
+            </alternate>
+        </card>
+        <card id="9e0a5891-8d5c-45d6-b51a-36907d867a5b" name="Office" size="EncounterCard">
+            <property name="Card Number" value="81"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value=""/>
+            <alternate name="Office" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value=""/>
+                <property name="Shroud" value="4"/>
+                <property name="Clues" value="1π"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="ι When you would discover 1 or more clues from this location: Gain twice that many resources, instead. (Group limit once per game.)"/>
+            </alternate>
+        </card>
+        <card id="59f617d6-3c89-4eb6-bfbc-8623e883bd97" name="Balcony" size="EncounterCard">
+            <property name="Card Number" value="82"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Location"/>
+            <property name="Traits" value=""/>
+            <alternate name="Balcony" size="EncounterCard" type="B">
+                <property name="Type" value="Location"/>
+                <property name="Traits" value=""/>
+                <property name="Shroud" value="1"/>
+                <property name="Clues" value="0"/>
+                <property name="Victory Points" value="1"/>
+                <property name="Text" value="η: Choose a Humanoid enemy at this location and test έ (3). If you succeed, test ί (4). If you succeed, test ή (5). If you succeed, defeat the chosen enemy and Balcony gains the Crime Scene trait until the end of the game."/>
+            </alternate>
+        </card>
+        <card id="04c58748-4d61-4756-85d4-a87e255fffde" name="Priscilla Thomas" size="EncounterCard">
+            <property name="Card Number" value="83"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Skeptical Business Partner"/>
+            <property name="Traits" value="Humanoid. Civilian. Elite."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="2"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Aloof. Doomed. Elusive.&#10;η Spend 1 π clues: Parley. ([codex] B).&#10;Forced - After Priscilla Thomas is defeated: Remove her from the game."/>
+        </card>
+        <card id="67026c7b-69c1-45a5-b8bf-684ac507ad85" name="Howard Wilkes" size="EncounterCard">
+            <property name="Card Number" value="84"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="First Child of Zburamoarte"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Hunter. Predator.&#10;Howard Wilkes gets +2 π health.&#10;Forced - After damage is dealt to Howard Wilkes: If he is exhausted, ready him. Otherwise, each investigator at his location takes either 1 damage or 1 horror."/>
+        </card>
+        <card id="92264c16-5bf1-4f05-a8f6-99deec201212" name="Howard Wilkes" size="EncounterCard">
+            <property name="Card Number" value="85"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Too Far Gone"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="6"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Hunter. Predator. Retaliate.&#10;Howard Wilkes gets +2 π health.&#10;Forced - After damage is dealt to Howard Wilkes: If he is exhausted, ready him. Otherwise, each investigator at his location takes 1 damage and 1 horror."/>
+        </card>
+        <card id="7e4522ee-a209-4959-977d-457bd7e45d8b" name="Howard Wilkes" size="EncounterCard">
+            <property name="Card Number" value="86"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Ultimate Predator"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="6"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Hunter. Predator. Retaliate.&#10;Howard Wilkes gets +2 π health.&#10;Forced - After damage is dealt to Howard Wilkes: Ready him. Each investigator at his location takes 1 damage and 1 horror."/>
+        </card>
+        <card id="e0514695-c136-43bd-b2ec-76fd14a5508c" name="Julia Stern" size="EncounterCard">
+            <property name="Card Number" value="87"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="First Victim of New Horizons"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Elusive. Hunter.&#10;Julia Stern gets +1 π health.&#10;Forced - When the enemy phase ends, if Julia Stern is at the same location as Howard Wilkes: She deals 2 damage to Howard Wilkes. Then, Howard Wilkes deals 2 damage to Julia Stern."/>
+        </card>
+        <card id="6d3dc01e-c4ca-4d77-ad22-cec22ce7a14e" name="Julia Stern" size="EncounterCard">
+            <property name="Card Number" value="88"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Out for Blood"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="6"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Alert. Elusive. Hunter.&#10;Julia Stern gets +1 π health.&#10;Forced - When the enemy phase ends, if Julia Stern is at the same location as Howard Wilkes: She deals 2 damage to Howard Wilkes. Then, Howard Wilkes deals 2 damage to Julia Stern."/>
+        </card>
+        <card id="86d958e5-dfe0-4beb-9996-774b62eda8e1" name="Julia Stern" size="EncounterCard">
+            <property name="Card Number" value="89"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Subtitle" value="Child of Vengeance"/>
+            <property name="Traits" value="Humanoid. Monster. Elite."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="4"/>
+            <property name="Health" value="6"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="1"/>
+            <property name="Unique" value="ο"/>
+            <property name="Victory Points" value="2"/>
+            <property name="Text" value="Alert. Elusive. Hunter. Predator.&#10;Julia Stern gets +1 π health.&#10;Forced - When the enemy phase ends, if Julia Stern is at the same location as Howard Wilkes: She deals 1 damage to Howard Wilkes. Then, Howard Wilkes deals 2 damage to Julia Stern."/>
+        </card>
+        <card id="93b50ac7-d317-476f-9aac-a7355a137890" name="Suspicious Guest" size="EncounterCard">
+            <property name="Card Number" value="90"/>
+            <property name="Quantity" value="6"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Civilian."/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="1"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Aloof. Doomed.&#10;Spawn - Any empty location."/>
+        </card>
+        <card id="465a2d6e-0922-4ea0-a994-b675e44038de" name="Child of Blood" size="EncounterCard">
+            <property name="Card Number" value="91"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Hunter. Prey (most sealed [blood] tokens)."/>
+        </card>
+        <card id="98afc3c0-3c3d-4753-9584-b89028ab740a" name="Sanguine Rebirth" size="EncounterCard">
+            <property name="Card Number" value="92"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Scheme."/>
+            <property name="Text" value="Revelation - Attach Sanguine Rebirth to the nearest Cultist enemy. If there are no Cultist enemies in play, search the encounter deck for a Cultist enemy, draw it, and attach Sanguine Rebirth to that enemy.&#10;Forced - When attached enemy is defeated: Spawn 1 of the set-aside Spawn of Zburamoarte enemies at attached enemy&apos;s location, exhausted. Remove Sanguine Rebirth from the game."/>
+        </card>
+        <card id="5fd4e2dc-3a0d-4147-a161-ac9f4c9ed057" name="Chosen of Zburamoarte">
+            <property name="Card Number" value="93"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Blood Money"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Fighting the Hunger"/>
+            <property name="Traits" value="Condition. Blight."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Level" value="0"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Permanent. Reward.&#10;Chosen of Zburamoarte begins the game (Fighting the Hunger) side faceup.&#10;Forced - When the game begins: Add 5 [blood] tokens to the chaos bag for the duration of the game.&#10;Each investigator treats each [blood] token revealed during a skill test as &quot;-1. Reveal another token. After this test resolves, flip the Chosen of Zburamoarte asset, (Compelled to Feed) side faceup, and seal this token on it.&quot;"/>
+            <alternate name="Chosen of Zburamoarte" type="B">
+                <property name="Type" value="Asset"/>
+                <property name="Subtitle" value="Compelled to Feed"/>
+                <property name="Traits" value="Condition. Blight."/>
+                <property name="Class" value="Neutral"/>
+                <property name="Unique" value="ο"/>
+                <property name="Text" value="Permanent. Reward.You get +1 , and +1 .Each investigator treats each [blood] token revealed during a skill test as &quot;-1. Reveal another token. After this test resolves, seal this token on the Chosen of Zburamoarte asset.&quot; Exhaust this card and release 1 [blood] token sealed on it: Deal 1 damage to an enemy at your location and heal 1 damage. If there are no [blood] tokens sealed here, flip this card."/>
+            </alternate>
+        </card>
+
+
+
+	
+        <card id="0051d7b6-9260-43fa-9843-428c76ba9fff" name="Frenzied Hunger" size="EncounterCard">
+            <property name="Card Number" value="94"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Afflicted"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Curse."/>
+            <property name="Text" value="Revelation - If there is already a copy of Frenzied Hunger in your threat area, this card gains surge. Otherwise, put this card into play in your threat area.&#10;The first time you perform one of the following actions (draw, move, or parley) each round, it costs 1 additional action.&#10;Forced - When your turn ends: Test ά (3). If you succeed, discard Frenzied Hunger."/>
+        </card>
+        <card id="e63b0669-645d-4548-8303-9221363ace93" name="Torturous Transformation" size="EncounterCard">
+            <property name="Card Number" value="95"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Afflicted"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Power. Blight."/>
+            <property name="Text" value="Revelation - If there are...&#10;- ...no [blood] tokens sealed on your investigator: Lose 2 resources.&#10;- ...1 or 2 [blood] tokens sealed on your investigator: Take 1 damage and 1 horror.&#10;- ...3 [blood] tokens sealed on your investigator: Take 1 damage and 1 horror, and discard 1 card at random from your hand."/>
+        </card>
+        <card id="db8f2b76-b883-4da6-bd17-fd3fdfd10b17" name="Rotting Remains" size="EncounterCard">
+            <property name="Card Number" value="96"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Afflicted"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Text" value="Revelation - Test ά (3). For each point you fail by, take 1 horror."/>
+        </card>
+
+
+	
+        <card id="8c93d608-bb38-4211-b6a3-10a379bcb8d2" name="Spawn of Zburamoarte" size="EncounterCard">
+            <property name="Card Number" value="97"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Agents of Zburamoarte"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="5"/>
+            <property name="Damage" value="2"/>
+            <property name="Horror" value="1"/>
+            <property name="Victory Points" value="1"/>
+            <property name="Text" value="Hunter. Predator. Prey (most sealed [blood] tokens).&#10;Forced - After Spawn of Zburamoarte deals damage: Heal 1 damage from it."/>
+        </card>
+        <card id="be94f8b3-c521-44dc-98fb-5ae541a9ac5b" name="Unnatural Strength" size="EncounterCard">
+            <property name="Card Number" value="98"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Agents of Zburamoarte"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Power."/>
+            <property name="Text" value="Revelation - If there are no Monster enemies in play, Unnatural Strength gains surge. Otherwise, attach this card to the nearest Monster enemy.&#10;Attached enemy gets +1 fight and deals +1 damage.&#10;Forced - After attached enemy takes damage: Discard Unnatural Strength."/>
+        </card>
+
+
+
+	
+        <card id="60e0ceed-6f97-4718-9a40-8656548cd895" name="Blighted Blood" size="EncounterCard">
+            <property name="Card Number" value="99"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Blood Blight"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Curse. Blight."/>
+            <property name="Text" value="Revelation - If 1 or more [blood] tokens are sealed on your investigator, put Blighted Blood into play in your threat area. Otherwise, search the chaos bag for a [blood] token, seal it on your investigator, and discard this card.&#10;You get -1 έ and -1 sanity.&#10;η: Test ά (3). If you succeed, discard Blighted Blood."/>
+        </card>
+        <card id="477af893-6b81-477c-800a-cac5e3de691b" name="Grisly Compulsion" size="EncounterCard">
+            <property name="Card Number" value="100"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Blood Blight"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Power."/>
+            <property name="Text" value="Revelation - Test ά (2). This test gets +1 difficulty for each [blood] token sealed on your investigator. If you fail, deal 2 damage to an investigator or Ally asset at your location."/>
+        </card>
+
+
+	
+        <card id="363bc208-678a-4ae4-a6ec-81e46bdc8ac1" name="Blood Moon" size="EncounterCard">
+            <property name="Card Number" value="101"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Blood Moon"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Omen."/>
+            <property name="Text" value="Peril.&#10;Revelation - You must either add 1 [blood] token to the chaos bag or take 2 horror."/>
+        </card>
+
+
+
+	
+        <card id="6d2d0600-a644-4fa9-ac40-7119986f5f5c" name="Bloodthirst" size="EncounterCard">
+            <property name="Card Number" value="102"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Bloodthirst"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Madness."/>
+            <property name="Text" value="Revelation - Test έ (3). Seal each [blood] token revealed during this skill test on your investigator (to a limit of 3 tokens on your investigator). If you fail, discard 1 card at random from your hand."/>
+        </card>
+
+
+
+	
+        <card id="b4825d81-71fd-4a83-ab39-ff8e37c57d90" name="Child of Blood" size="EncounterCard">
+            <property name="Card Number" value="103"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Children of Blood"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Hunter. Prey (most sealed [blood] tokens)."/>
+        </card>
+        <card id="233bc78e-ace5-4488-b3e5-3cc3c5a82300" name="Grasping Hands" size="EncounterCard">
+            <property name="Card Number" value="104"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Children of Blood"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Test ί (3). For each point you fail by, take 1 damage."/>
+        </card>
+
+
+	
+        <card id="f11312ba-276a-41d0-93c1-04efb045554b" name="Charlie Kane">
+            <property name="Card Number" value="105"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Friends in Low Places"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Knows a Guy"/>
+            <property name="Traits" value="Ally. Patron."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Cost" value="3"/>
+            <property name="Skill Icons" value="ίί"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="2"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You have 2 additional ally slots.&#10;ι After Charlie Kane enters play: Play another Ally asset from your hand, reducing its cost by 2."/>
+        </card>
+
+
+
+	
+        <card id="a8a1ee6a-6947-41e1-a28b-8c0422d86f6b" name="Of the Night" size="EncounterCard">
+            <property name="Card Number" value="106"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Hunted"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Text" value="Revelation - Test ά (4). If you fail, you must either lose 3 resources or lose 2 clues."/>
+        </card>
+        <card id="81387c78-3cb4-4a44-b322-058838d47f6a" name="Nowhere to Hide" size="EncounterCard">
+            <property name="Card Number" value="107"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Hunted"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Text" value="Revelation - Test ί (4). If you fail, you must either discard an asset you control or choose and discard 2 cards from your hand."/>
+        </card>
+
+
+	
+        <card id="e40b976b-9b1d-48cf-a5e7-978ea1cc4775" name="Misinformation" size="EncounterCard">
+            <property name="Card Number" value="108"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Misinformation"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Scheme."/>
+            <property name="Text" value="Revelation - Test έ (3). For each point you fail by, you must either place 1 of your clues on your location or choose and discard 1 card from your hand."/>
+        </card>
+
+
+	
+        <card id="04008ba8-f43f-470f-992e-e1736917e4a8" name="Blood-Crazed Mongrel" size="EncounterCard">
+            <property name="Card Number" value="109"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Mongrels"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Creature. Monster."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="3"/>
+            <property name="Damage" value="2"/>
+            <property name="Text" value="Hunter. Prey (most sealed [blood] tokens)."/>
+        </card>
+
+
+
+	
+        <card id="3165d29a-078d-4e48-b4c6-55585905b810" name="Night Feeder" size="EncounterCard">
+            <property name="Card Number" value="110"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Preyed Upon"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Monster."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="4"/>
+            <property name="Damage" value="1"/>
+            <property name="Horror" value="1"/>
+            <property name="Text" value="Elusive. Hunter.&#10;Forced - After Night Feeder deals damage: Heal 1 damage from it."/>
+        </card>
+        <card id="2f011466-1e7f-4a9f-b6b9-4157ae8816af" name="Feeding Grounds" size="EncounterCard">
+            <property name="Card Number" value="111"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Preyed Upon"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hazard."/>
+            <property name="Text" value="Revelation - Test ά (3). If you reveal a [blood] token during this test, you automatically fail (do not reveal additional chaos tokens). If you fail, take 2 horror."/>
+        </card>
+
+
+
+	
+        <card id="5e6a5903-b33e-44fd-a7f9-7335dc39c467" name="Sanguine Cultist" size="EncounterCard">
+            <property name="Card Number" value="112"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Sanguine Secrets"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Cultist."/>
+            <property name="Combat" value="3"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Spawn - Any empty location.&#10;Forced - After Sanguine Cultist enters play: Place 1 doom on it. Any investigator may search the chaos bag for a [blood] token and seal it on their investigator to prevent this effect."/>
+        </card>
+        <card id="41be9ced-99bb-4b07-8bc6-e7a22448bf22" name="Blood-Crazed Zealot" size="EncounterCard">
+            <property name="Card Number" value="113"/>
+            <property name="Quantity" value="1"/>
+            <property name="Encounter Set" value="Sanguine Secrets"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Humanoid. Cultist."/>
+            <property name="Combat" value="4"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="2"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Spawn - Any empty location.&#10;Forced - After a [blood] token is sealed on an investigator: Place 1 doom on Blood-Crazed Zealot."/>
+        </card>
+        <card id="fc038a4d-da96-4b0f-8b37-ed713b1554a0" name="Morbid Rituals" size="EncounterCard">
+            <property name="Card Number" value="114"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Sanguine Secrets"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Hex."/>
+            <property name="Text" value="Revelation - Place doom on the nearest [β] enemy equal to the number of [blood] tokens sealed on your investigator. If no doom was placed by this effect, search the chaos bag for a [blood] token and seal it on you."/>
+        </card>
+
+
+
+	
+        <card id="59ee9f9b-6b5b-4d86-90af-bd26a9f07502" name="In the Shadows" size="EncounterCard">
+            <property name="Card Number" value="115"/>
+            <property name="Quantity" value="2"/>
+            <property name="Encounter Set" value="Stalked"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Scheme."/>
+            <property name="Text" value="Revelation - Test ί (3). If you fail, search the encounter deck and discard pile for a Creature or Monster enemy and draw it."/>
+        </card>
+        <card id="ba1f642b-7537-45d9-b02e-b8b181ddbd07" name="Voices in the Night" size="EncounterCard">
+            <property name="Card Number" value="116"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Stalked"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Text" value="Revelation - Put Voices in the Night into play in your threat area.&#10;Forced - After an enemy engages you, discard Voices in the Night: That enemy attacks you.&#10;η: Test ά (3). If you succeed, discard Voices in the Night."/>
+        </card>
+
+
+	
+        <card id="c42fee49-d04a-4c02-b6dc-acf0a8898e47" name="Blood-Crazed Vermin" size="EncounterCard">
+            <property name="Card Number" value="117"/>
+            <property name="Quantity" value="3"/>
+            <property name="Encounter Set" value="Vermin"/>
+            <property name="Type" value="Enemy"/>
+            <property name="Traits" value="Creature. Blight."/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="1"/>
+            <property name="Damage" value="1"/>
+            <property name="Text" value="Hunter. Prey (most sealed [blood] tokens)."/>
+        </card>
+
+
+	
+        <card id="a6919689-b11a-41cb-b71b-e9b377d21877" name="The Blood Blight">
+            <property name="Card Number" value="118"/>
+            <property name="Quantity" value="4"/>
+            <property name="Encounter Set" value="Infected"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Curse. Blight."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Permanent. Limit 1 per deck.&#10;Forced - When the round ends: Search the chaos bag for a [blood] token and seal it on your investigator.&#10;η Deal up to 3 damage to an investigator at your location: Release that many [blood] tokens from your investigator. If you dealt 3 damage by this effect, remove 1 [blood] token from the chaos bag."/>
+        </card>
+
+
+
+	
+	<card id="7e04fd57-3010-4eed-a7da-50524e4f86e0" name="Blood" size="ChaosToken">
+	  <property name="Quantity" value="12"/>
+          <property name="Type" value="Chaos Token" />
+	</card>
+
+
+	<card id="89960060-fd04-4cad-8be8-26242691bade" name="Blood Token">
+	  <property name="Card Number" value="901"/>
+	  <property name="Quantity" value="1"/>
+	  <property name="Encounter Set" value=""/>
+	  <property name="Type" value="Story"/>
+	  <property name="Subtitle" value="Reference Card"/>
+	  <property name="Traits" value="" />
+	  <property name="Text" value=""/>
+	  <alternate name="Blood Token" type="B">
+            <property name="Type" value="Story" />
+            <property name="Subtitle" value="" />
+            <property name="Traits" value="" />
+            <property name="Text" value="" />
+	  </alternate>
+	</card>
+	
+    </cards>
+</set>

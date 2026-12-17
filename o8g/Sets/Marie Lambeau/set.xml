@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="Marie Lambeau" id="ca11247e-12fe-43fb-8acf-b2604fc734ff" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="fd2ef63e-05b3-4468-8f6b-d39719306108" name="Marie Lambeau" size="InvestigatorCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Entertainer"/>
+            <property name="Traits" value="Performer. Witch."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Willpower" value="4"/>
+            <property name="Intellect" value="4"/>
+            <property name="Combat" value="1"/>
+            <property name="Agility" value="3"/>
+            <property name="Health" value="8"/>
+            <property name="Sanity" value="7"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After damage is placed on Marie Lambeau: Draw 2 cards and discard 1 of them. (Limit once per phase.)&#10;ε effect: +0. If you succeed, heal 1 damage."/>
+            <alternate name="Marie Lambeau" size="InvestigatorCard" type="B">
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Mystic cards (μ) level 0-5, Neutral cards level 0-5.&#10;Deckbuilding Requirements (do not count toward deck size): Grand-Mère&apos;s Charm, Called to Guinée, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="dee5f85f-8ecb-4176-bafe-8b9be7e69311" name="Grand-Mère&apos;s Charm">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm. Occult. Blessed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Skill Icons" value="άάΰ"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Health" value="3"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Marie Lambeau deck only.&#10;θ Take 1 direct damage and exhaust Grand-Mère&apos;s Charm: Replenish 1 charge on an asset at your location."/>
+        </card>
+        <card id="be07f1de-0148-4299-b799-89f1804b50db" name="Called to Guinée">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Curse. Pact."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put Called to Guinée into play in your threat area.&#10;You cannot heal damage.&#10;η Choose and discard 3 cards from your hand: Discard Called to Guinée."/>
+        </card>
+        <card id="eb31d5a2-a4d8-4ce4-b398-bfd7a644eb34" name="Hemophobia">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put Hemophobia into play in your threat area.&#10;Forced - The first time each round an investigator at your location takes damage: Take 1 horror.&#10;ηη: Discard Hemophobia."/>
+        </card>
+        <card id="78fe4a3d-a074-4641-b2aa-717827c60b06" name="Arcane Initiate">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Ally. Sorcerer."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="2"/>
+            <property name="Text" value="Forced - After Arcane Initiate enters play: Place 1 doom on it.&#10;θ Exhaust Arcane Initiate: Search the top 3 cards of your deck for a Spell card and draw it. Shuffle your deck."/>
+        </card>
+        <card id="d915f830-7338-4063-842b-00763143e31e" name="Offering Bowl">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Occult."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Uses (3 offerings). If there are no offerings on Offering Bowl, discard it.&#10;θ Spend 1 offering and exhaust Offering Bowl: Take 1 damage and gain 2 resources."/>
+        </card>
+        <card id="d1e6ef30-6067-46c0-a9ff-5637071aeb74" name="Bloodstone">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm. Cursed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Health" value="2"/>
+            <property name="Text" value="You get +1 ά."/>
+        </card>
+        <card id="b8c0bb4c-a51c-45bf-827f-fa177b085cd5" name="Sacrificial Doll">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm. Occult."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άή"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Health" value="1"/>
+            <property name="Text" value="While you have 3 or fewer remaining health, Sacrificial Doll does not take up a hand slot.&#10;ι After you reveal a non-[auto_fail] chaos token during a skill test, take 1 damage and exhaust Sacrificial Doll: Cancel that token and reveal tokens from the chaos bag until a symbol token is revealed. Resolve that token and ignore the rest."/>
+        </card>
+        <card id="a87f18e1-555c-4974-b288-c30cb4e3b140" name="Cosmic Flame">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ή"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Uses (3 charges).&#10;η: Fight (ά). If you succeed, you may spend 1 charge to deal +1 damage for this attack. If you reveal a α token during this test, remove 1 charge from Cosmic Flame (if you cannot, take 1 damage and discard this card)."/>
+        </card>
+        <card id="aa717738-4841-42fd-9f1d-bf43561474d4" name="Second Sight">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Uses (3 charges).&#10;η: Investigate (ά). If you succeed, you may spend 1 charge to discover 1 additional clue at your location. If you reveal a β token during this test, remove 1 charge from Second Sight (if you cannot, take 1 horror and discard this card)."/>
+        </card>
+        <card id="a254eca3-659b-408c-ae2a-b2dcfff3c412" name="Shadowmeld">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Uses (4 charges).&#10;η: Evade (ά). If you succeed, you may spend 1 charge to move to a connecting location. If you reveal a γ token during this test, remove 1 charge from Shadowmeld (if you cannot, lose 1 action and discard this card)."/>
+        </card>
+        <card id="c4c74ef8-aaef-487d-b465-847eec709175" name="Consume Life">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άή"/>
+            <property name="Text" value="Fight (ά). This attack deals +1 damage. If this attack defeats an enemy, heal 1 damage from an investigator or Ally asset at your location."/>
+        </card>
+        <card id="998f6d59-40ce-4253-b50f-bc918f69fe00" name="Favor of Baalshandor">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Ritual."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="As an additional cost to play Favor of Baalshandor, take 1 damage.&#10;Play a Spell or Ritual asset from your hand, reducing its cost by 3. Playing this card does not provoke attacks of opportunity."/>
+        </card>
+        <card id="1b258c5a-27d0-403a-874e-b932858bc196" name="Infuse Life">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Heal 3 damage from among investigators and/or Ally assets at your location."/>
+        </card>
+        <card id="13ad76dd-c0f2-450d-a5ef-390c33b3f41a" name="Mirror Form">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Text" value="Fast. Play only during your turn.&#10;Choose a Spell or Charm asset in your hand and put it into play under your control. When the round ends, shuffle that asset into your deck if it is still in play."/>
+        </card>
+        <card id="0b1944b7-e49e-491c-bc61-bb13b1c81215" name="Spiritual Charm">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Trick."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Text" value="Parley. Choose a non-Elite enemy at your location or at a connecting location. Move that enemy to your location, engage it, and gain resources equal to its combined damage/horror values."/>
+        </card>
+        <card id="e251ba79-3794-4db6-9889-6591e27c57eb" name="Blood Curse">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Spell. Cursed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰΰΰΰ"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this skill test is successful, take 1 direct damage."/>
+        </card>
+        <card id="4e8adf75-c150-485e-b96d-022d207e289d" name="Cosmic Guidance">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Augury."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ά"/>
+            <property name="Text" value="If this skill test is successful, heal 1 damage from the performing investigator."/>
+        </card>
+        <card id="544ba578-b9ae-4d4e-9157-7368761dabb2" name="Torrent of Power">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="As an additional cost to commit Torrent of Power to a skill test, spend up to 3 charges from among assets you control.&#10;For each charge spent in this way, Torrent of Power gains ά ΰ."/>
+        </card>
+        <card id="502632cd-3f00-4c48-945e-436c481e2ed0" name="Ceremonial Robes">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Clothing."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Slot" value="Body"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="1"/>
+            <property name="Text" value="Reduce the cost of the first Spell or Ritual card you play each round by 1."/>
+        </card>
+        <card id="e46e9691-6ef5-4284-8443-9a4aabf7a422" name="Eldritch Whispers">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Innate."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If a symbol token is revealed during this test, place up to 2 charges or 2 secrets among assets you control."/>
+        </card>
+        <card id="7344deff-19af-4a51-b75c-6ef03809f1b2" name="Blood Ward">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήΰ"/>
+            <property name="Text" value="Fast. Play when a non-Elite enemy attacks an investigator at your location.&#10;Cancel that attack and heal 2 damage from the targeted investigator."/>
+        </card>
+        <card id="18ec28c8-3fec-4a0f-a6ac-af629f6ee150" name="Retribution">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Spirit."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Fast. Play when an enemy attacks an investigator at your location.&#10;You take all damage and horror from this attack. For each point of damage/horror taken, deal 1 damage to an enemy at your location."/>
+        </card>
+        <card id="174ed704-033a-4f02-ad7f-70d1b9dcc6b3" name="Dread Curse of Azathoth">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell. Cursed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άή"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Exceptional.&#10;η Place 1 doom on Dread Curse of Azathoth: Fight (ά). You get +2 ά and deal +1 damage for this attack. If this attack defeats an enemy, remove 1 doom from Dread Curse of Azathoth. If a α or [elder_thing] token is revealed during this test, remove all doom from this card."/>
+        </card>
+        <card id="1cb75709-cf0e-42b5-bfc3-78fce7d3be08" name="Ritual Dagger">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee. Cursed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="η: Fight (ή). Add your ά to your ή for this attack.&#10;ι After you play a Spell event, take 1 damage and exhaust Ritual Dagger: Shuffle that event into your deck instead of discarding it."/>
+        </card>
+        <card id="4ac41739-5394-4e2d-88e4-6ccd1146d49d" name="Spiritual Intuition">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άήΰ"/>
+            <property name="Text" value="Starting. (You may begin the game with 1 copy of a starting card in your opening hand.)&#10;θ Spend 1 resource: You get +1 ά for this skill test (+2 ά instead if this test is on a Spell or Ritual card).&#10;θ Spend 1 resource: You get +1 ή for this skill test (+2 ή instead if this test is on a Spell or Ritual card)."/>
+        </card>
+        <card id="4d2491c3-f776-4c8b-bfc2-c163c909a862" name="Blood Curse">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Spell. Cursed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ΰΰΰΰΰ"/>
+            <property name="Text" value="Max 1 committed per skill test.&#10;If this test is successful, deal 1 damage to a card with health at your location."/>
+        </card>
+        <card id="4f4ad897-b4fc-4824-b73d-3245858e133b" name="Arcane Experience">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Condition."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Level" value="4"/>
+            <property name="Text" value="Permanent. Limit 1 per deck.&#10;You have 1 additional arcane slot."/>
+        </card>
+        <card id="0da79326-f41c-4d94-a15d-e157ac17bb62" name="Jim Culver">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Haunted Musician"/>
+            <property name="Traits" value="Ally. Performer."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="4"/>
+            <property name="Skill Icons" value="άά"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="3"/>
+            <property name="Sanity" value="3"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You get +1 ά.&#10;ι After you take damage and/or horror, exhaust Jim Culver: Draw 1 card and gain 1 resource."/>
+        </card>
+        <card id="6dbaa4fa-d37d-487a-a24c-1488168581ea" name="Ultimate Sacrifice">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Spirit."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="0"/>
+            <property name="Level" value="4"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Fast. Play when the investigation phase ends.&#10;Repeat the investigation phase. At the end of that phase, you are defeated and suffer 1 physical trauma. Max once per game."/>
+        </card>
+        <card id="797a378d-83b3-45d7-b1e3-6470612a6909" name="Second Sight">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="4"/>
+            <property name="Level" value="5"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Uses (4 charges).&#10;η: Investigate (ά). You get +2 ά for this investigation. If you succeed, you may spend 1 charge to discover 1 additional clue at your location or 1 clue at a connecting location. If you reveal a β token during this test, remove 1 charge from Second Sight (if you cannot, take 1 horror and discard this card)."/>
+        </card>
+        <card id="c188cc13-4828-4eb0-b66b-5a58837dffc5" name="Shadowmeld">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Spell."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="5"/>
+            <property name="Skill Icons" value="άίΰ"/>
+            <property name="Slot" value="Arcane"/>
+            <property name="Text" value="Uses (5 charges).&#10;η: Evade (ά). You get +2 ά for this evasion. If you succeed, you may spend 1 charge to move to a location up to 2 connections away. If you reveal a γ token during this test, remove 1 charge from Shadowmeld (if you cannot, lose 1 action and discard this card)."/>
+        </card>
+        <card id="38552c5e-c094-4195-a448-82fd7119d653" name="Bend Blood">
+            <property name="Card Number" value="33"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Spell. Cursed."/>
+            <property name="Class" value="Mystic"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="5"/>
+            <property name="Skill Icons" value="άάήή"/>
+            <property name="Text" value="Fight (ά). You get +3 ά and deal +1 damage for this attack. If you succeed, deal 1 damage to each other enemy at your location. Each enemy dealt damage by Bend Blood cannot attack you for the remainder of the round."/>
+        </card>
+	<card id="48b1e53b-7097-4114-89c7-ca2625bc1ad7" name="Marie Lambeau" size="MiniCard">
+	  <property name="Card Number" value=""/>
+	  <property name="Quantity" value="901"/>
+	  <property name="Type" value="Mini"/>
+	  <property name="Class" value="Mystic"/>
+	  <alternate name="Marie Lambeau" size="MiniCard" type="B">
+	    <property name="Type" value="Mini"/>
+	    <property name="Class" value="Mystic"/>
+	  </alternate>
+	</card>
+    </cards>
+</set>

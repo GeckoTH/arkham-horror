@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<set xmlns:noNamespaceSchemaLocation="CardSet.xsd" name="André Patel" id="9f09cdc7-bcdd-4ff4-8346-0790c658f69b" gameId="a6d114c7-2e2a-4896-ad8c-0330605c90bf" gameVersion="1.0.0.0" version="1.0.0">
+    <cards>
+        <card id="a6eecb8a-225b-47d4-b795-7546c0d91e74" name="André Patel" size="InvestigatorCard">
+            <property name="Card Number" value="1"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Investigator"/>
+            <property name="Subtitle" value="The Film Star"/>
+            <property name="Traits" value="Performer."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Willpower" value="2"/>
+            <property name="Intellect" value="3"/>
+            <property name="Combat" value="2"/>
+            <property name="Agility" value="5"/>
+            <property name="Health" value="7"/>
+            <property name="Sanity" value="8"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="ι After you succeed at a skill test by 2 or more during your turn: You may take an additional action this turn. (Limit once per round.)&#10;ε effect: +2. Gain 1 resource."/>
+            <alternate name="André Patel" size="InvestigatorCard" type="B">
+                <property name="Text" value="Deck Size: 30.&#10;Deckbuilding Options: Rogue cards (ν) level 0-5, Neutral cards level 0-5.&#10;Deckbuilding Requirements (do not count toward deck size): Know the Exit, Know the Line, Know the Scene, Weight of the World, 1 random basic weakness."/>
+            </alternate>
+        </card>
+        <card id="49b72f60-b9ef-4ad4-af64-e34e6750e8a9" name="Know the Exit">
+            <property name="Card Number" value="2"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="André Patel deck only.&#10;While this card is committed to an attack or an evasion, it gains ΰ ΰ."/>
+        </card>
+        <card id="6882dc25-cb1c-4ff5-ad02-e59e5a2b9617" name="Know the Line">
+            <property name="Card Number" value="3"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="André Patel deck only.&#10;While this card is committed to a skill test on a scenario card, it gains ΰ ΰ."/>
+        </card>
+        <card id="3d652904-c1af-42ec-abe5-13bbba1654f5" name="Know the Scene">
+            <property name="Card Number" value="4"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="André Patel deck only.&#10;While this card is committed to an investigation or parley, it gains ΰ ΰ."/>
+        </card>
+        <card id="8d96d498-4231-429f-891e-8b3f00167844" name="Weight of the World">
+            <property name="Card Number" value="5"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Weakness"/>
+            <property name="Traits" value="Terror."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put Weight of the World into play in your threat area.&#10;Forced - When you fail a skill test while Weight of the World is in play, take 1 horror and shuffle it back into your deck."/>
+        </card>
+        <card id="83f60282-67af-43b3-99ad-081f73de8c29" name="Unaware">
+            <property name="Card Number" value="6"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Treachery"/>
+            <property name="Subtype" value="Basic Weakness"/>
+            <property name="Traits" value="Flaw."/>
+            <property name="Class" value="Neutral"/>
+            <property name="Text" value="Revelation - Put Unaware into play in your threat area.&#10;Forced - The first time you fail a skill test during your turn: Draw the top card of the encounter deck. If that card is an enemy, discard Unaware."/>
+        </card>
+        <card id="bc8b4f0d-3b59-4347-9985-3c98fcd02784" name="Center Stage">
+            <property name="Card Number" value="7"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Text" value="Limit 1 per investigator. Uses (3 renown). If there is no renown on Center Stage, discard it.&#10;θ During a skill test, spend 1 renown and exhaust Center Stage: You get +1 skill value for each action you have spent this round (including this one, if this is triggered during one of your actions)."/>
+        </card>
+        <card id="6c79af66-9e41-4235-98b0-20bf00828dee" name="Fame">
+            <property name="Card Number" value="8"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Condition."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Text" value="Uses (4 renown). If there is no renown on Fame, discard it.&#10;η If there is an enemy at your location, spend 1 renown: Parley. Gain 2 resources."/>
+        </card>
+        <card id="c1666525-cc54-420d-92e5-b9150bb638a7" name="The Grapevine">
+            <property name="Card Number" value="9"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Connection."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Text" value="Uses (3 rumors). If there are no rumors on The Grapevine, discard it.&#10;η Spend 1 rumor and exhaust The Grapevine: Parley. Choose an enemy at a revealed location up to 2 connections away. Move (one location at a time) along the shortest path to that enemy&apos;s location and engage it."/>
+        </card>
+        <card id="80957125-22e1-4af5-964e-1db3c34450bf" name="Extravagant Ring">
+            <property name="Card Number" value="10"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Charm."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="1"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Text" value="Uses (3 renown).&#10;ι When you would succeed at a skill test, spend 1 renown and exhaust Extravagant Ring: You get +2 skill value for this test."/>
+        </card>
+        <card id="52596d87-c381-421b-988c-a769d217a778" name="Lockpicks">
+            <property name="Card Number" value="11"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Illicit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="η Exhaust Lockpicks: Investigate. Add your ί value to your skill value for this investigation. If you do not succeed by at least 2, discard Lockpicks."/>
+        </card>
+        <card id="c147d644-9efb-4266-a2df-49e089b2cd5a" name="Marcus Sengstacke">
+            <property name="Card Number" value="12"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Wealthy Benefactor"/>
+            <property name="Traits" value="Ally. Patron."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="2"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You gain 1 additional resource during the upkeep phase.&#10;Forced - After you fail a skill test: Deal 1 horror to Marcus Sengstacke."/>
+        </card>
+        <card id="7ca9d7da-ac4d-49d7-ab8a-3c5c41c3d8d3" name="Polished Cane">
+            <property name="Card Number" value="13"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Weapon. Melee."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ί"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="η: Fight (ή). Add your ί to your ή for this attack. If this attack succeeds by 2 or more against a non-Elite enemy, you may exhaust Polished Cane to automatically evade that enemy."/>
+        </card>
+        <card id="48a2ab1e-1bef-41f8-9d13-53ecc1570849" name="Clean Sweep">
+            <property name="Card Number" value="14"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trick."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Text" value="Investigate (έ). You get +2 έ for this investigation. If you discover the last clue at your location, you may move to a connecting location."/>
+        </card>
+        <card id="5a8b8217-82ce-407b-826d-45e30e1bda86" name="Pay Your Dues">
+            <property name="Card Number" value="15"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Favor."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="X"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Text" value="Parley. Choose a non-Elite enemy at your location with X remaining health. That enemy disengages from each investigator and gains aloof until the end of the round. Discover 1 clue at your location."/>
+        </card>
+        <card id="0fce974d-b450-45f3-a6e4-2e2dd7e1a489" name="Quick Exit">
+            <property name="Card Number" value="16"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trick."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άί"/>
+            <property name="Text" value="Evade (ί). You get +2 ί for this evasion. If you succeed by 2 or more and the evaded enemy is non-Elite, that enemy does not ready during the next upkeep phase."/>
+        </card>
+        <card id="fea8bb82-a7c9-40cf-9569-d206ab837bcd" name="A Sudden Fall">
+            <property name="Card Number" value="17"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trick."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ήί"/>
+            <property name="Text" value="Fight (ή). You get +2 ή for this attack. If the targeted enemy is exhausted, this attack deals +1 damage."/>
+        </card>
+        <card id="2761cf9d-41fd-4b76-b628-bcd227256215" name="Right Under Their Noses">
+            <property name="Card Number" value="18"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trick. Illicit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Text" value="Fast. Play after you successfully evade an enemy.&#10;Discover 1 clue at your location (if you succeeded by 2 or more, you may discover 1 clue at a connecting location, instead)."/>
+        </card>
+        <card id="4111348e-bea2-4986-8ae1-bc034f3d713f" name="Easy Street">
+            <property name="Card Number" value="19"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Favor."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ΰ"/>
+            <property name="Text" value="Commit only to a skill test you are performing. Max 1 committed per skill test.&#10;Easy Street gains ΰ for every 3 resources you have (to a maximum of ΰ ΰ ΰ)."/>
+        </card>
+        <card id="9a8f1c6b-3607-425b-aa8e-8696ee21ead6" name="Out the Door">
+            <property name="Card Number" value="20"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Gambit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="ίΰ"/>
+            <property name="Text" value="After Out the Door is committed to a skill test, the performing investigator gains 2 resources. If this skill test fails, that investigator loses 2 resources."/>
+        </card>
+        <card id="629e9405-894b-4559-8d99-9dd11257303c" name="&quot;Watch this!&quot;">
+            <property name="Card Number" value="21"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Gambit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="0"/>
+            <property name="Skill Icons" value="άήί"/>
+            <property name="Text" value="Commit only to a skill test you are performing. As an additional cost to commit &quot;Watch this!&quot; to a skill test, spend up to 3 resources.&#10;If you succeed by 1 or more, gain twice that many resources."/>
+        </card>
+        <card id="13614cef-b7cb-4979-a93b-810775ace187" name="Lockpicks">
+            <property name="Card Number" value="22"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Item. Tool. Illicit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="έ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Text" value="Uses (3 supplies). If Lockpicks has no supplies, discard it.&#10;η Exhaust Lockpicks: Investigate. Add your ί value to your skill value for this investigation. If you do not succeed by at least 2, remove 1 supply from Lockpicks."/>
+        </card>
+        <card id="ff0e0ea9-2e58-4de3-a1f6-620c2078676a" name="Out the Door">
+            <property name="Card Number" value="23"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Gambit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="1"/>
+            <property name="Skill Icons" value="ίΰ"/>
+            <property name="Text" value="After Out the Door is committed to a skill test, the performing investigator gains 4 resources. If this skill test fails, that investigator loses 4 resources."/>
+        </card>
+        <card id="14072431-1f27-460e-8067-dd165fb44315" name="The Grapevine">
+            <property name="Card Number" value="24"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Connection."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Text" value="Uses (3 rumors). If there are no rumors on The Grapevine, discard it.&#10;η Spend 1 rumor and exhaust The Grapevine: Parley. Choose an enemy at a revealed location up to 3 connections away. Move (one location at a time) along the shortest path to that enemy&apos;s location and engage it. Draw 1 card."/>
+        </card>
+        <card id="625f972b-560f-4a43-99b9-c97458e39b78" name="Marcus Sengstacke">
+            <property name="Card Number" value="25"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Wealthy Benefactor"/>
+            <property name="Traits" value="Ally. Patron."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="άέ"/>
+            <property name="Slot" value="Ally"/>
+            <property name="Health" value="1"/>
+            <property name="Sanity" value="3"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="You gain 1 additional resource during the upkeep phase.&#10;Forced - After you fail a skill test: Deal 1 horror to Marcus Sengstacke."/>
+        </card>
+        <card id="25bd3dfc-6d67-4a72-bb88-2a0dfb747fc1" name="Clean Sweep">
+            <property name="Card Number" value="26"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trick."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="έέΰ"/>
+            <property name="Text" value="Investigate (ί). Add your έ to your ί for this test. After this test resolves, you may move to a connecting location."/>
+        </card>
+        <card id="b83f8c77-cfba-4864-b81d-81e7f706a17f" name="Quick Exit">
+            <property name="Card Number" value="27"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trick."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="άάΰ"/>
+            <property name="Text" value="Evade (ί). Add your ά to your ί for this test. If you succeed and the evaded enemy is non-Elite, that enemy does not ready during the next upkeep phase."/>
+        </card>
+        <card id="19465792-2188-4aa9-943d-d8ab01e440de" name="A Sudden Fall">
+            <property name="Card Number" value="28"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Tactic. Trick."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="2"/>
+            <property name="Skill Icons" value="ήήΰ"/>
+            <property name="Text" value="Fight (ί). Add your ή to your ί for this test. If the targeted enemy is exhausted, this attack deals +2 damage."/>
+        </card>
+        <card id="7d9c5c71-5019-4afb-b546-543c81393f7c" name="The Black Fan">
+            <property name="Card Number" value="29"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Symbol of Power"/>
+            <property name="Traits" value="Item. Relic."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="3"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="έίΰ"/>
+            <property name="Slot" value="Hand"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Exceptional.&#10;While you have...&#10;- ...10+ resources, you get +1 health and +1 sanity.&#10;- ...15+ resources, you may take one additional action during your turn.&#10;- ...20+ resources, you get +1 to each of your skills."/>
+        </card>
+        <card id="1ef5cc3c-e73c-4476-ae13-9735e6cb3b85" name="Silver Tongue">
+            <property name="Card Number" value="30"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Talent."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="έίΰ"/>
+            <property name="Text" value="Starting. (You may begin the game with 1 copy of a starting card in your opening hand.)&#10;θ Spend 1 resource: You get +1 έ for this skill test (+2 έ instead if this is an evasion or parley).&#10;θ Spend 1 resource: You get +1 ί for this skill test (+2 ί instead if this is an evasion or parley)."/>
+        </card>
+        <card id="29b673c2-0e9e-4870-a4ba-c391fc438dc5" name="Well Connected">
+            <property name="Card Number" value="31"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Asset"/>
+            <property name="Traits" value="Condition."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="έί"/>
+            <property name="Text" value="Limit 1 per investigator.&#10;θ Exhaust Well Connected: You get +1 skill value for this skill test for every 4 resources you have.&#10;θ Spend 2 resources: Ready Well Connected. (Limit once per round.)"/>
+        </card>
+        <card id="b044ec31-b048-465e-84df-57030ac21cc1" name="Right Under Their Noses">
+            <property name="Card Number" value="32"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Event"/>
+            <property name="Traits" value="Trick. Illicit."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="άέΰ"/>
+            <property name="Text" value="Fast. Play after you successfully evade an enemy.&#10;Discover 1 clue at your location (if you succeeded by 2 or more, you may discover 1 clue at a connecting location, as well)."/>
+        </card>
+        <card id="3ee3a575-90f9-4967-ad1d-9eca8d693f0a" name="Contingency">
+            <property name="Card Number" value="33"/>
+            <property name="Quantity" value="2"/>
+            <property name="Type" value="Skill"/>
+            <property name="Traits" value="Practiced. Expert."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Level" value="3"/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Text" value="While Contingency is committed to a skill test targeting an enemy, after revealing chaos tokens, you may spend 3 resources to cancel a revealed token, return it to the chaos bag, and reveal a new one. (You may do this any number of times.)"/>
+        </card>
+        <card id="80f1ffd5-250a-4496-949b-92199cd40c40" name="The Red Clock">
+            <property name="Card Number" value="34"/>
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Asset"/>
+            <property name="Subtitle" value="Broken but Reliable"/>
+            <property name="Traits" value="Item. Relic."/>
+            <property name="Class" value="Rogue"/>
+            <property name="Cost" value="2"/>
+            <property name="Level" value="5"/>
+            <property name="Skill Icons" value="ΰΰ"/>
+            <property name="Slot" value="Accessory"/>
+            <property name="Unique" value="ο"/>
+            <property name="Text" value="Exceptional. Uses (0 charges).&#10;Forced - After your turn begins: You may take all charges here, as resources. Place 1 charge here. If it has exactly...&#10;- 1 charge, you get +4 skill value for your next skill test.&#10;- 2 charges, you may move up to 3 times.&#10;- 3 charges, you may take 2 additional actions this turn."/>
+        </card>
+        <card id="085fe8ee-c42a-4c2a-a1e8-a269fa645eb8" name="André Patel" size="MiniCard">
+          <property name="Card Number" value="901"/>
+          <property name="Quantity" value="1"/>
+          <property name="Type" value="Mini"/>
+          <property name="Class" value="Rogue"/>
+          <alternate name="André Patel" size="MiniCard" type="B">
+            <property name="Quantity" value="1"/>
+            <property name="Type" value="Mini"/>
+            <property name="Class" value="Rogue"/>
+          </alternate>
+        </card>
+    </cards>
+</set>
